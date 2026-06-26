@@ -917,35 +917,17 @@ body {
     </p>
     <div class="hot-chars" id="hotChars"></div>
   </div>
-
-  <!-- History -->
-  
-  <!-- Alphabet Cards -->
-  <div class="glass-card alpha-section" id="alphaSection">
-    <div class="alpha-grid" id="alphaGrid"></div>
-  </div>
-
   <!-- Alphabet Detail -->
   <div class="glass-card alpha-detail" id="alphaDetail">
     <div class="alpha-detail-inner" id="alphaDetailInner"></div>
   </div>
-
-  <div class="glass-card history-section" id="historySection">
-    <div class="history-header">
-      <span class="history-title">🕐 最近看过</span>
-      <button class="history-clear" id="historyClear">清空</button>
-    </div>
-    <div class="history-empty" id="historyEmpty">还没有看过汉字哦～</div>
-    <div class="history-chips" id="historyChips"></div>
   </div>
-
 </div>
 
 
 <script>
 const DATA_URL = './dict-data.json';
 const API_URL = '/api/char/';
-const HISTORY_MAX = 20;
 
 let DICT = [];
 let DICT_MAP = {};
@@ -960,9 +942,6 @@ const resultSection = $('#resultSection');
 const resultInner = $('#resultInner');
 const welcomeSection = $('#welcomeSection');
 const loadingCard = $('#loadingCard');
-const historyChips = $('#historyChips');
-const historyEmpty = $('#historyEmpty');
-const historyClearBtn = $('#historyClear');
 const hotCharsEl = $('#hotChars');
 const toastEl = $('#toast');
 const statusBadge = $('#statusBadge');
@@ -1042,7 +1021,6 @@ function onDataReady(){
   searchInput.disabled=false;
   searchInput.placeholder='输入汉字、拼音来搜索…（共'+DICT.length+'字丨支持在线查字）';
   renderHotChars();
-  renderHistory();
 }
 
 // ── Search ──
@@ -1105,7 +1083,6 @@ function selectEntry(entry){
   searchInput.value=entry.char;
   suggestionsEl.classList.remove('active');
   renderResult(entry);
-  addToHistory(entry);
   welcomeSection.style.display='none';
 }
 
@@ -1121,42 +1098,7 @@ function renderResult(entry){
   resultSection.style.animation='';
 }
 
-// ── History ──
-function loadHistory(){
-  try{return JSON.parse(localStorage.getItem('xinhua_history_v2')||'[]');}catch{return[];}
-}
-function saveHistory(h){localStorage.setItem('xinhua_history_v2',JSON.stringify(h));}
-function addToHistory(entry){
-  let h=loadHistory();
-  h=h.filter(x=>x.char!==entry.char);
-  h.unshift({char:entry.char,pinyin:entry.pinyin});
-  if(h.length>HISTORY_MAX) h.pop();
-  saveHistory(h);
-  renderHistory();
-}
-function clearHistory(){saveHistory([]);renderHistory();showToast('历史记录已清空 🧹');}
-function renderHistory(){
-  const h=loadHistory();
-  historyChips.innerHTML='';
-  if(!h.length){
-    historyEmpty.style.display='block';historyChips.style.display='none';historyClearBtn.style.display='none';
-  }else{
-    historyEmpty.style.display='none';historyChips.style.display='flex';historyClearBtn.style.display='block';
-    h.forEach((x,i)=>{
-      const chip=document.createElement('div');
-      chip.className='history-chip';
-      chip.style.animationDelay=(i*0.04)+'s';
-      chip.innerHTML='<span class="history-char">'+x.char+'</span><span class="history-pinyin">'+x.pinyin+'</span>';
-      chip.addEventListener('click',()=>{
-        const e=DICT_MAP[x.char];
-        if(e){selectEntry(e);resultSection.scrollIntoView({behavior:'smooth',block:'start'});}
-      });
-      historyChips.appendChild(chip);
-    });
-  }
-}
-
-// ── Hot chars ──
+// ── Hot chars ──// ── Hot chars ──
 function renderHotChars(){
   const hot=['水','火','龙','梦','星','花','飞','爱','月','宝','虎','竹','春','海','雪'];
   hotCharsEl.innerHTML='';
@@ -1198,7 +1140,6 @@ searchClear.addEventListener('click',()=>{
   suggestionsEl.classList.remove('active');resultSection.classList.remove('active');
   welcomeSection.style.display='block';searchInput.focus();
 });
-historyClearBtn.addEventListener('click',clearHistory);
 document.addEventListener('click',e=>{
   if(!searchWrapper.contains(e.target)&&!suggestionsEl.contains(e.target)) suggestionsEl.classList.remove('active');
 });
@@ -1405,7 +1346,6 @@ function goBackToAlpha() {
 }
 
 // ── Init ──
-renderHistory();
 loadDictionary();
 </script>
 
