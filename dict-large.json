@@ -1,0 +1,7163 @@
+[
+  {
+    "char": "的",
+    "pinyin": "dī",
+    "radical": "白",
+    "strokes": 8,
+    "meaning": "〔外〕“的士”（出租车）的简称。；真实，实在。"
+  },
+  {
+    "char": "一",
+    "pinyin": "yī",
+    "radical": "一",
+    "strokes": 1,
+    "meaning": "数名，最小的正整数（在钞票和单据上常用大写“ 壹 ”代）。；纯；专。"
+  },
+  {
+    "char": "是",
+    "pinyin": "shì",
+    "radical": "日",
+    "strokes": 9,
+    "meaning": "表示解释或分类。；表示存在。"
+  },
+  {
+    "char": "在",
+    "pinyin": "zài",
+    "radical": "土",
+    "strokes": 6,
+    "meaning": "存，居。；存留于某地点。"
+  },
+  {
+    "char": "不",
+    "pinyin": "bù",
+    "radical": "一",
+    "strokes": 4,
+    "meaning": "〈副〉用在动词、形容词和其它副词前面表示否定。；〈副〉加在名词或名词性词素前面，构成形容词。"
+  },
+  {
+    "char": "了",
+    "pinyin": "liǎo",
+    "radical": "乙",
+    "strokes": 2,
+    "meaning": "明白，知道。；完结，结束。"
+  },
+  {
+    "char": "有",
+    "pinyin": "yǒu",
+    "radical": "月",
+    "strokes": 6,
+    "meaning": "存在。；表示所属。"
+  },
+  {
+    "char": "和",
+    "pinyin": "hé",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "相安，谐调。；平静。"
+  },
+  {
+    "char": "人",
+    "pinyin": "rén",
+    "radical": "人",
+    "strokes": 2,
+    "meaning": "由类人猿进化而成的能制造和使用工具进行劳动、并能运用语言进行交际的动物。；每人；一般人。"
+  },
+  {
+    "char": "这",
+    "pinyin": "zhè",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "代词，此，指较近的时间、地点或事物，与“ 那 ”相对。；“这（ zhè ）一”二字的合音，但指数量时不限于一。"
+  },
+  {
+    "char": "中",
+    "pinyin": "zhōng",
+    "radical": "丨",
+    "strokes": 4,
+    "meaning": "和四方、上下或两端距离同等的地位。；在一定范围内，里面。"
+  },
+  {
+    "char": "大",
+    "pinyin": "dà",
+    "radical": "大",
+    "strokes": 3,
+    "meaning": "指面积、体积、容量、数量、强度、力量超过一般或超过所比较的对象，与“ 小 ”相对。；指大小的对比。"
+  },
+  {
+    "char": "为",
+    "pinyin": "wéi",
+    "radical": "丶",
+    "strokes": 4,
+    "meaning": "做，行，做事。；当做，认做。"
+  },
+  {
+    "char": "上",
+    "pinyin": "shàng",
+    "radical": "一",
+    "strokes": 3,
+    "meaning": "位置在高处的，与“ 下 ”相对。；次序或时间在前的。"
+  },
+  {
+    "char": "个",
+    "pinyin": "gè",
+    "radical": "人",
+    "strokes": 3,
+    "meaning": "量词。；单独的。"
+  },
+  {
+    "char": "国",
+    "pinyin": "guó",
+    "radical": "囗",
+    "strokes": 8,
+    "meaning": "有土地、人民、主权的政体（古代指诸侯所受封的地域）。；特指中国的。"
+  },
+  {
+    "char": "我",
+    "pinyin": "wǒ",
+    "radical": "戈",
+    "strokes": 7,
+    "meaning": "自称，自己，亦指自己一方。"
+  },
+  {
+    "char": "以",
+    "pinyin": "yǐ",
+    "radical": "人",
+    "strokes": 4,
+    "meaning": "用，拿，把，将。；依然，顺，按照。"
+  },
+  {
+    "char": "要",
+    "pinyin": "yào",
+    "radical": "覀",
+    "strokes": 9,
+    "meaning": "索取。；希望，想。"
+  },
+  {
+    "char": "他",
+    "pinyin": "tā",
+    "radical": "亻",
+    "strokes": 5,
+    "meaning": "称你、我以外的第三人，一般指男性，有时泛指，不分性别。；别的，另外的。"
+  },
+  {
+    "char": "时",
+    "pinyin": "shí",
+    "radical": "日",
+    "strokes": 7,
+    "meaning": "一切事物不断发展变化所经历的过程。；较长的时间。"
+  },
+  {
+    "char": "来",
+    "pinyin": "lái",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "由另一方面到这一方面，与“ 往 ”、“ 去 ”相对。；从过去到现在。"
+  },
+  {
+    "char": "用",
+    "pinyin": "yòng",
+    "radical": "用",
+    "strokes": 5,
+    "meaning": "使人或物发挥其功能。；可供使用的。"
+  },
+  {
+    "char": "们",
+    "pinyin": "mén",
+    "radical": "亻",
+    "strokes": 5,
+    "meaning": "加在名词或代词后，表示复数。；口语中表示类属。"
+  },
+  {
+    "char": "生",
+    "pinyin": "shēng",
+    "radical": "生",
+    "strokes": 5,
+    "meaning": "一切可以发育的物体在一定条件下具有了最初的体积和重量，并能发展长大。；造出。"
+  },
+  {
+    "char": "到",
+    "pinyin": "dào",
+    "radical": "刂",
+    "strokes": 8,
+    "meaning": "从别处来。；往。"
+  },
+  {
+    "char": "作",
+    "pinyin": "zuò",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "起，兴起，现在起。；从事，做工。"
+  },
+  {
+    "char": "地",
+    "pinyin": "dì",
+    "radical": "土",
+    "strokes": 6,
+    "meaning": "人类生长活动的所在。；地球或地球的某部分。"
+  },
+  {
+    "char": "于",
+    "pinyin": "yú",
+    "radical": "二",
+    "strokes": 3,
+    "meaning": "介词（①在，如“生～北京”；②到，如“荣誉归～老师”；③对，如“勤～学习”；④向，如“出～自愿”；⑤给，如“问道～盲”；⑥自，从，如“取之～民”；⑦表比较，如“重～泰山”；⑧表被动，如“限～水平”）。；后缀（①在形容词后，如“疏～防范”；②在动词后，如“属～未来）。"
+  },
+  {
+    "char": "出",
+    "pinyin": "chū",
+    "radical": "凵",
+    "strokes": 5,
+    "meaning": "从里面到外面。；往外拿，支付。"
+  },
+  {
+    "char": "就",
+    "pinyin": "jiù",
+    "radical": "尢",
+    "strokes": 12,
+    "meaning": "凑近，靠近。；到，从事，开始进入。"
+  },
+  {
+    "char": "分",
+    "pinyin": "fēn",
+    "radical": "刀",
+    "strokes": 4,
+    "meaning": "区划开。；由整体中取出或产生出一部分。"
+  },
+  {
+    "char": "对",
+    "pinyin": "duì",
+    "radical": "寸",
+    "strokes": 5,
+    "meaning": "答，答话，回答。；朝着。"
+  },
+  {
+    "char": "成",
+    "pinyin": "chéng",
+    "radical": "戈",
+    "strokes": 6,
+    "meaning": "做好，做完。；事物发展到一定的形态或状况。"
+  },
+  {
+    "char": "会",
+    "pinyin": "huì",
+    "radical": "人",
+    "strokes": 6,
+    "meaning": "聚合，合在一起。；多数人的集合或组成的团体。"
+  },
+  {
+    "char": "可",
+    "pinyin": "kě",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "允许。；能够。"
+  },
+  {
+    "char": "主",
+    "pinyin": "zhǔ",
+    "radical": "丶",
+    "strokes": 5,
+    "meaning": "权力或财物的所有者，家庭的首脑。；旧时臣子称君王，下级称上级，仆人称家主。"
+  },
+  {
+    "char": "发",
+    "pinyin": "fā",
+    "radical": "又",
+    "strokes": 5,
+    "meaning": "交付，送出。；放，射。"
+  },
+  {
+    "char": "年",
+    "pinyin": "nián",
+    "radical": "干",
+    "strokes": 6,
+    "meaning": "地球绕太阳一周的时间。；每年的。"
+  },
+  {
+    "char": "动",
+    "pinyin": "dòng",
+    "radical": "力",
+    "strokes": 6,
+    "meaning": "改变原来位置或脱离静止状态，与“ 静 ”相对。；使开始发生。"
+  },
+  {
+    "char": "同",
+    "pinyin": "tóng",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "一样，没有差异；相～。～一（①一致，统一；②共同的一个或一种）。～侪（同辈）。～庚（同岁）。～年。～胞。～人（①在同一单位工作的人；②同行业的人）。～仁（同人）。～仇敌忾。～工异曲。～室操戈。情～手足。；共，在一起（从事）。"
+  },
+  {
+    "char": "工",
+    "pinyin": "gōng",
+    "radical": "工",
+    "strokes": 3,
+    "meaning": "个人不占有生产资料，依靠工资收入为生的劳动者。；制造生产资料和生活资料的生产事业。"
+  },
+  {
+    "char": "也",
+    "pinyin": "yě",
+    "radical": "乙",
+    "strokes": 3,
+    "meaning": "副词，表示同样、并行的意思。；在否定句里表示语气的加强。"
+  },
+  {
+    "char": "能",
+    "pinyin": "néng",
+    "radical": "月",
+    "strokes": 10,
+    "meaning": "才干，本事。；有才干的。"
+  },
+  {
+    "char": "下",
+    "pinyin": "xià",
+    "radical": "一",
+    "strokes": 3,
+    "meaning": "位置在低处的，与“ 上 ”相对。；等级低的。"
+  },
+  {
+    "char": "过",
+    "pinyin": "guò",
+    "radical": "辶",
+    "strokes": 6,
+    "meaning": "从这儿到那儿，从此时到彼时。；经过某种处理方法。"
+  },
+  {
+    "char": "子",
+    "pinyin": "zǐ",
+    "radical": "子",
+    "strokes": 3,
+    "meaning": "古代指儿女，现专指儿子。；植物的果实、种子。"
+  },
+  {
+    "char": "说",
+    "pinyin": "shuō",
+    "radical": "讠",
+    "strokes": 9,
+    "meaning": "用话来表达意思。；介绍。"
+  },
+  {
+    "char": "产",
+    "pinyin": "chǎn",
+    "radical": "亠",
+    "strokes": 6,
+    "meaning": "人或动物生子。；制造，养种植或自然生长。"
+  },
+  {
+    "char": "种",
+    "pinyin": "zhǒng",
+    "radical": "禾",
+    "strokes": 9,
+    "meaning": "生物在生态和形态上具有不同特点的分类的基本单位。；植物果实中能长成新植物的部分，又泛指生物传代繁殖的物质。"
+  },
+  {
+    "char": "面",
+    "pinyin": "miàn",
+    "radical": "面",
+    "strokes": 9,
+    "meaning": "头的前部，脸。；用脸对着，向着。"
+  },
+  {
+    "char": "而",
+    "pinyin": "ér",
+    "radical": "而",
+    "strokes": 6,
+    "meaning": "同“；连词（①表平列，如“多～杂”。②表相承，如“取～代之”。③表递进，如“～且”。④表转折，如“似是～非”。⑤连接肯定和否定表互为补充，如“浓～不烈”。⑥连接状语和中心词表修饰，如“侃侃～谈”。⑦插在主语谓语中间表假设，如“人～无信，不知其可”）。"
+  },
+  {
+    "char": "方",
+    "pinyin": "fāng",
+    "radical": "方",
+    "strokes": 4,
+    "meaning": "四个角都是90度直角的四边形或六个面都是方形的立体；正～形.长～形；数学上指某数自乘的积。"
+  },
+  {
+    "char": "后",
+    "pinyin": "hòu",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "君主；帝王。；帝王的正妻。"
+  },
+  {
+    "char": "多",
+    "pinyin": "duō",
+    "radical": "夕",
+    "strokes": 6,
+    "meaning": "数量大，与“ 少 ”、“ 寡 ”相对。；数目在二以上。"
+  },
+  {
+    "char": "定",
+    "pinyin": "dìng",
+    "radical": "宀",
+    "strokes": 8,
+    "meaning": "不动的，不变的。；使不变动。"
+  },
+  {
+    "char": "行",
+    "pinyin": "háng",
+    "radical": "彳",
+    "strokes": 6,
+    "meaning": "行列。；兄弟姐妹的次弟；排行。"
+  },
+  {
+    "char": "学",
+    "pinyin": "xué",
+    "radical": "子",
+    "strokes": 8,
+    "meaning": "效法，钻研知识，获得知识，读书。；传授知识的地方。"
+  },
+  {
+    "char": "法",
+    "pinyin": "fǎ",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "体现统治阶级的意志，国家制定和颁布的公民必须遵守的行为规则。；处理事物的手段。"
+  },
+  {
+    "char": "所",
+    "pinyin": "suǒ",
+    "radical": "户",
+    "strokes": 8,
+    "meaning": "处，地方。；机关或其他办事的地方的名称。"
+  },
+  {
+    "char": "民",
+    "pinyin": "mín",
+    "radical": "乛",
+    "strokes": 5,
+    "meaning": "人民。；指人或人群。"
+  },
+  {
+    "char": "得",
+    "pinyin": "dé",
+    "radical": "彳",
+    "strokes": 11,
+    "meaning": "获取，接受。；适合。"
+  },
+  {
+    "char": "经",
+    "pinyin": "jīng",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "织布时用梭穿织的竖纱，编织物的纵线，与“ 纬 ”相对。；地理学上指通过南北极与赤道成直角的线（亦作“子午线”）。"
+  },
+  {
+    "char": "十",
+    "pinyin": "shí",
+    "radical": "十",
+    "strokes": 2,
+    "meaning": "数名，九加一（在钞票和单据上常用大写“ 拾 ”代）。；表示多、久。"
+  },
+  {
+    "char": "三",
+    "pinyin": "sān",
+    "radical": "一",
+    "strokes": 3,
+    "meaning": "数名，二加一（在钞票和单据上常用大写“ 叁 ”代）。；表示多次或多数。"
+  },
+  {
+    "char": "之",
+    "pinyin": "zhī",
+    "radical": "丶",
+    "strokes": 3,
+    "meaning": "助词，表示领有、连属关系。；助词，表示修饰关系。"
+  },
+  {
+    "char": "进",
+    "pinyin": "jìn",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "向前或向上移动、发展，与“ 退 ”相对。；入，往里去。"
+  },
+  {
+    "char": "着",
+    "pinyin": "zhuó",
+    "radical": "目",
+    "strokes": 11,
+    "meaning": "穿（衣）。；接触，挨上。"
+  },
+  {
+    "char": "等",
+    "pinyin": "děng",
+    "radical": "竹",
+    "strokes": 12,
+    "meaning": "古代指顿齐竹简（书）。；数量、程度相同，或地位一般高。"
+  },
+  {
+    "char": "部",
+    "pinyin": "bù",
+    "radical": "阝",
+    "strokes": 10,
+    "meaning": "全体中的一份。；机关企业按业务范围分设的单位。"
+  },
+  {
+    "char": "度",
+    "pinyin": "dù",
+    "radical": "广",
+    "strokes": 9,
+    "meaning": "计算长短的器具或单位。；事物所达到的境界。"
+  },
+  {
+    "char": "家",
+    "pinyin": "jiā",
+    "radical": "宀",
+    "strokes": 10,
+    "meaning": "共同生活的眷属和他们所住的地方。；家庭所在的地方。"
+  },
+  {
+    "char": "电",
+    "pinyin": "diàn",
+    "radical": "田",
+    "strokes": 5,
+    "meaning": "物理学现象，可通过化学的或物理的方法获得的一种能，用以使灯发光、机械转动等。；阴雨天，空中云层放电时发出的光。"
+  },
+  {
+    "char": "力",
+    "pinyin": "lì",
+    "radical": "力",
+    "strokes": 2,
+    "meaning": "人和动物筋肉的效能。；一切事物的效能。"
+  },
+  {
+    "char": "里",
+    "pinyin": "lǐ",
+    "radical": "里",
+    "strokes": 7,
+    "meaning": "居住的地方。；街坊（古代五家为邻，五邻为里）。"
+  },
+  {
+    "char": "如",
+    "pinyin": "rú",
+    "radical": "女",
+    "strokes": 6,
+    "meaning": "依照顺从。；像，相似，同什么一样。"
+  },
+  {
+    "char": "水",
+    "pinyin": "shuǐ",
+    "radical": "水",
+    "strokes": 4,
+    "meaning": "一种无色、无臭、透明的液体。；河流。"
+  },
+  {
+    "char": "化",
+    "pinyin": "huà",
+    "radical": "亻",
+    "strokes": 4,
+    "meaning": "性质或形态改变。；佛教、道教徒募集财物。"
+  },
+  {
+    "char": "高",
+    "pinyin": "gāo",
+    "radical": "高",
+    "strokes": 10,
+    "meaning": "由下到上距离大的，与“ 低 ”相对。；高度。"
+  },
+  {
+    "char": "自",
+    "pinyin": "zì",
+    "radical": "自",
+    "strokes": 6,
+    "meaning": "本人，己身。；从，由。"
+  },
+  {
+    "char": "二",
+    "pinyin": "èr",
+    "radical": "二",
+    "strokes": 2,
+    "meaning": "数名：一加一（在钞票和单据上常用大写“ 贰 ”代）。；双，比。"
+  },
+  {
+    "char": "理",
+    "pinyin": "lǐ",
+    "radical": "王",
+    "strokes": 11,
+    "meaning": "物质本身的纹路、层次，客观事物本身的次序。；事物的规律，是非得失的标准，根据。"
+  },
+  {
+    "char": "起",
+    "pinyin": "qǐ",
+    "radical": "走",
+    "strokes": 10,
+    "meaning": "由躺而坐或由坐而立等。；离开原来的位置。"
+  },
+  {
+    "char": "小",
+    "pinyin": "xiǎo",
+    "radical": "小",
+    "strokes": 3,
+    "meaning": "指面积、体积、容量、数量、强度、力量不及一般或不及所比较的对象，与“ 大 ”相对。；范围窄，程度浅，性质不重要。"
+  },
+  {
+    "char": "物",
+    "pinyin": "wù",
+    "radical": "牜",
+    "strokes": 8,
+    "meaning": "人以外的具体的东西。；内容，实质。"
+  },
+  {
+    "char": "现",
+    "pinyin": "xiàn",
+    "radical": "王",
+    "strokes": 8,
+    "meaning": "显露。；实有的，当时就有的。"
+  },
+  {
+    "char": "实",
+    "pinyin": "shí",
+    "radical": "宀",
+    "strokes": 8,
+    "meaning": "充满。；符合客观情况，真，真诚。"
+  },
+  {
+    "char": "加",
+    "pinyin": "jiā",
+    "radical": "力",
+    "strokes": 5,
+    "meaning": "增多。；把本来没有的添上去。"
+  },
+  {
+    "char": "量",
+    "pinyin": "liáng",
+    "radical": "里",
+    "strokes": 12,
+    "meaning": "用器物计算东西的多少或长短。；估量。"
+  },
+  {
+    "char": "都",
+    "pinyin": "dū",
+    "radical": "阝",
+    "strokes": 10,
+    "meaning": "大都市。；一国的最高行政机关所在的地方，京城。"
+  },
+  {
+    "char": "两",
+    "pinyin": "liǎng",
+    "radical": "一",
+    "strokes": 7,
+    "meaning": "数目，二。一般用于量词和“个、半、千、万、亿”前。；双方。"
+  },
+  {
+    "char": "体",
+    "pinyin": "tǐ",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "人、动物的全身。；身体的一部分。"
+  },
+  {
+    "char": "制",
+    "pinyin": "zhì",
+    "radical": "刂",
+    "strokes": 8,
+    "meaning": "规定。；限定，约束，管束。"
+  },
+  {
+    "char": "机",
+    "pinyin": "jī",
+    "radical": "木",
+    "strokes": 6,
+    "meaning": "事物发生的枢纽。；对事情成败有重要关系的中心环节，有保密性质的事件。"
+  },
+  {
+    "char": "当",
+    "pinyin": "dāng",
+    "radical": "彐",
+    "strokes": 6,
+    "meaning": "充任，担任。；掌管，主持。"
+  },
+  {
+    "char": "使",
+    "pinyin": "shǐ",
+    "radical": "亻",
+    "strokes": 8,
+    "meaning": "用。；派，差谴。"
+  },
+  {
+    "char": "点",
+    "pinyin": "diǎn",
+    "radical": "灬",
+    "strokes": 9,
+    "meaning": "细小的痕迹或物体。；几何学上指没有长、宽、厚而只有位置的几何图形；两条线相交处或线段的两端。"
+  },
+  {
+    "char": "从",
+    "pinyin": "cóng",
+    "radical": "人",
+    "strokes": 4,
+    "meaning": "跟随。；依顺。"
+  },
+  {
+    "char": "业",
+    "pinyin": "yè",
+    "radical": "一",
+    "strokes": 5,
+    "meaning": "国民经济中的部门。；职务，工作岗位。"
+  },
+  {
+    "char": "本",
+    "pinyin": "běn",
+    "radical": "木",
+    "strokes": 5,
+    "meaning": "草木的根。；事物的根源，与“ 末 ”相对。"
+  },
+  {
+    "char": "去",
+    "pinyin": "qù",
+    "radical": "土",
+    "strokes": 5,
+    "meaning": "离开所在的地方到别处；由自己一方到另一方，与“ 来 ”相对。；距离，差别。"
+  },
+  {
+    "char": "把",
+    "pinyin": "bǎ",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "拿，抓住。；控制，掌握。"
+  },
+  {
+    "char": "性",
+    "pinyin": "xìng",
+    "radical": "忄",
+    "strokes": 8,
+    "meaning": "人或事物的本身所具有的能力、作用等。；性质，思想、感情等方面的表现。"
+  },
+  {
+    "char": "好",
+    "pinyin": "hǎo",
+    "radical": "女",
+    "strokes": 6,
+    "meaning": "优点多或使人满意的，与“ 坏 ”相对。；身体康健，疾病消失，生活幸福。"
+  },
+  {
+    "char": "应",
+    "pinyin": "yīng",
+    "radical": "广",
+    "strokes": 7,
+    "meaning": "该，当，又引申料想理该如此。；回答。"
+  },
+  {
+    "char": "开",
+    "pinyin": "kāi",
+    "radical": "廾",
+    "strokes": 4,
+    "meaning": "启，张，把关闭的东西打开。；分割。"
+  },
+  {
+    "char": "它",
+    "pinyin": "tā",
+    "radical": "宀",
+    "strokes": 5,
+    "meaning": "代词，称人以外的事物。；姓。"
+  },
+  {
+    "char": "合",
+    "pinyin": "hé",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "闭，对拢。；聚集。"
+  },
+  {
+    "char": "还",
+    "pinyin": "huán",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "回到原处或恢复原状。；回报别人对自己的行动。～手。～击。以眼～眼。以牙～牙。"
+  },
+  {
+    "char": "因",
+    "pinyin": "yīn",
+    "radical": "囗",
+    "strokes": 6,
+    "meaning": "原故，原由，事物发生前已具备的条件。；理由。"
+  },
+  {
+    "char": "由",
+    "pinyin": "yóu",
+    "radical": "田",
+    "strokes": 5,
+    "meaning": "原因。；自，从。"
+  },
+  {
+    "char": "其",
+    "pinyin": "qí",
+    "radical": "八",
+    "strokes": 8,
+    "meaning": "第三人物代词，相当于“他（她）”、“他们（她们）”、“它（它们）”；“他（她）的”、“他们（她们）的”、“它（们）的”。；指示代词，相当于“ 那 ”、“那个”、“那些”。"
+  },
+  {
+    "char": "些",
+    "pinyin": "xiē",
+    "radical": "止",
+    "strokes": 8,
+    "meaning": "表示不定的数量。；用在形容词后表示比较的程度。"
+  },
+  {
+    "char": "然",
+    "pinyin": "rán",
+    "radical": "灬",
+    "strokes": 12,
+    "meaning": "对，是。；以为对，答应，信守。"
+  },
+  {
+    "char": "前",
+    "pinyin": "qián",
+    "radical": "刂",
+    "strokes": 9,
+    "meaning": "指空间，人面所向的一面；房屋等正门所向的一面；家具等靠外的一面，与“ 后 ”相对。；指时间，过去的，往日的，与“ 后 ”相对。"
+  },
+  {
+    "char": "外",
+    "pinyin": "wài",
+    "radical": "夕",
+    "strokes": 5,
+    "meaning": "与“ 内 ”、“ 里 ”相对。；不是自己这方面的。"
+  },
+  {
+    "char": "天",
+    "pinyin": "tiān",
+    "radical": "大",
+    "strokes": 4,
+    "meaning": "在地面以上的高空。；在上面。"
+  },
+  {
+    "char": "政",
+    "pinyin": "zhèng",
+    "radical": "攵",
+    "strokes": 9,
+    "meaning": "治理国家事务。；国家某一部门主管的业务。"
+  },
+  {
+    "char": "四",
+    "pinyin": "sì",
+    "radical": "囗",
+    "strokes": 5,
+    "meaning": "数名，三加一（在钞票和单据上常用大写“ 肆 ”代）。；中国古代乐谱的记音符号，相当于简谱中的低音“6”。"
+  },
+  {
+    "char": "日",
+    "pinyin": "rì",
+    "radical": "日",
+    "strokes": 4,
+    "meaning": "离地球最近的恒星（亦称“太阳”）。；白天，与“ 夜 ”相对。"
+  },
+  {
+    "char": "那",
+    "pinyin": "nà",
+    "radical": "阝",
+    "strokes": 6,
+    "meaning": "指较远的时间、地方或事物，与“ 这 ”相对。；同“"
+  },
+  {
+    "char": "社",
+    "pinyin": "shè",
+    "radical": "礻",
+    "strokes": 7,
+    "meaning": "古代指土地神和祭祀土地神的地方、日子以及祭礼。；团体或机构。"
+  },
+  {
+    "char": "义",
+    "pinyin": "yì",
+    "radical": "丶",
+    "strokes": 3,
+    "meaning": "公正合宜的道理或举动。；合乎正义或公益的。"
+  },
+  {
+    "char": "事",
+    "pinyin": "shì",
+    "radical": "亅",
+    "strokes": 8,
+    "meaning": "自然界和社会中的现象和活动。；变故。"
+  },
+  {
+    "char": "平",
+    "pinyin": "píng",
+    "radical": "干",
+    "strokes": 5,
+    "meaning": "不倾斜，无凹凸，像静止的水面一样。；均等。"
+  },
+  {
+    "char": "形",
+    "pinyin": "xíng",
+    "radical": "彡",
+    "strokes": 7,
+    "meaning": "实体。；样子。"
+  },
+  {
+    "char": "相",
+    "pinyin": "xiāng",
+    "radical": "目",
+    "strokes": 9,
+    "meaning": "交互，行为动作由双方来。；动作由一方来而有一定对象的。"
+  },
+  {
+    "char": "全",
+    "pinyin": "quán",
+    "radical": "人",
+    "strokes": 6,
+    "meaning": "完备，齐备，完整，不缺少。；整个，遍。"
+  },
+  {
+    "char": "表",
+    "pinyin": "biǎo",
+    "radical": "衣",
+    "strokes": 8,
+    "meaning": "外部，外面，外貌。；显示。"
+  },
+  {
+    "char": "间",
+    "pinyin": "jiān",
+    "radical": "门",
+    "strokes": 7,
+    "meaning": "中间，两段时间或两种事物相接的地方。；在一定空间或时间内。"
+  },
+  {
+    "char": "样",
+    "pinyin": "yàng",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "形状。；种类。"
+  },
+  {
+    "char": "与",
+    "pinyin": "yǔ",
+    "radical": "一",
+    "strokes": 3,
+    "meaning": "给。；交往，友好。"
+  },
+  {
+    "char": "关",
+    "pinyin": "guān",
+    "radical": "丷",
+    "strokes": 6,
+    "meaning": "闭，合拢。；拘禁。"
+  },
+  {
+    "char": "各",
+    "pinyin": "gè",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "每个，彼此不同。；方言，特别。"
+  },
+  {
+    "char": "重",
+    "pinyin": "zhòng",
+    "radical": "里",
+    "strokes": 9,
+    "meaning": "分（ fèn ）量较大，与“ 轻 ”相对。；程度深。"
+  },
+  {
+    "char": "新",
+    "pinyin": "xīn",
+    "radical": "斤",
+    "strokes": 13,
+    "meaning": "刚有的，刚经验到的；初始的，没有用过的，与“ 旧 ”、“ 老 ”相对。；性质改变得更好，与“ 旧 ”相对。"
+  },
+  {
+    "char": "线",
+    "pinyin": "xiàn",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "用丝、棉、麻、金属等制成的细长可以任意曲折的东西。；几何学上指一个点任意移动所构成的图形。"
+  },
+  {
+    "char": "内",
+    "pinyin": "nèi",
+    "radical": "冂",
+    "strokes": 4,
+    "meaning": "里面，与“ 外 ”相对。；称妻子或妻子家的亲戚。"
+  },
+  {
+    "char": "数",
+    "pinyin": "shù",
+    "radical": "攵",
+    "strokes": 13,
+    "meaning": "表示、划分或计算出来的量。；几，几个。"
+  },
+  {
+    "char": "正",
+    "pinyin": "zhèng",
+    "radical": "止",
+    "strokes": 5,
+    "meaning": "不偏斜，与“ 歪 ”相对。；合于法则的。"
+  },
+  {
+    "char": "心",
+    "pinyin": "xīn",
+    "radical": "心",
+    "strokes": 4,
+    "meaning": "人和高等动物体内主管血液循环的器官（通称“心脏”）。；中央，枢纽，主要的。"
+  },
+  {
+    "char": "反",
+    "pinyin": "fǎn",
+    "radical": "又",
+    "strokes": 4,
+    "meaning": "翻转，颠倒。；翻转的，颠倒的，与“ 正 ”相对。"
+  },
+  {
+    "char": "你",
+    "pinyin": "nǐ",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "称对方，多称指一个人，有时也指称若干人。；泛指任何人。"
+  },
+  {
+    "char": "明",
+    "pinyin": "míng",
+    "radical": "日",
+    "strokes": 8,
+    "meaning": "亮，与“ 暗 ”相对。；清楚。"
+  },
+  {
+    "char": "看",
+    "pinyin": "kàn",
+    "radical": "目",
+    "strokes": 9,
+    "meaning": "使视线接触人或物。；观察，判断。"
+  },
+  {
+    "char": "原",
+    "pinyin": "yuán",
+    "radical": "厂",
+    "strokes": 10,
+    "meaning": "最初的，开始的。；本来。"
+  },
+  {
+    "char": "又",
+    "pinyin": "yòu",
+    "radical": "又",
+    "strokes": 2,
+    "meaning": "表示重复或继续，指相同的。；表示加重语气、更进一层。"
+  },
+  {
+    "char": "么",
+    "pinyin": "ma",
+    "radical": "丿",
+    "strokes": 3,
+    "meaning": "旧同“；旧同“"
+  },
+  {
+    "char": "利",
+    "pinyin": "lì",
+    "radical": "刂",
+    "strokes": 7,
+    "meaning": "好处，与“ 害 ”“ 弊 ”相对。；使顺利、得到好处。"
+  },
+  {
+    "char": "比",
+    "pinyin": "bǐ",
+    "radical": "比",
+    "strokes": 4,
+    "meaning": "较量高低、长短、远近、好坏等。；能够相匹。"
+  },
+  {
+    "char": "或",
+    "pinyin": "huò",
+    "radical": "戈",
+    "strokes": 8,
+    "meaning": "也许，有时，表示不定的词。；某人，有的人。"
+  },
+  {
+    "char": "但",
+    "pinyin": "dàn",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "只，仅，只是。；不过，可是。"
+  },
+  {
+    "char": "质",
+    "pinyin": "zhì",
+    "radical": "贝",
+    "strokes": 8,
+    "meaning": "本体，本性。；朴素，单纯。"
+  },
+  {
+    "char": "气",
+    "pinyin": "qì",
+    "radical": "气",
+    "strokes": 4,
+    "meaning": "没有一定的形状、体积，能自由散布的物体。；呼吸。"
+  },
+  {
+    "char": "第",
+    "pinyin": "dì",
+    "radical": "竹",
+    "strokes": 11,
+    "meaning": "次序。；科举考试及格的等次。"
+  },
+  {
+    "char": "向",
+    "pinyin": "xiàng",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "对着，朝着，与“ 背 ”相对。；介词，表示动作的方向或对象。"
+  },
+  {
+    "char": "道",
+    "pinyin": "dào",
+    "radical": "辶",
+    "strokes": 12,
+    "meaning": "路，方向，途径。；指法则、规律。"
+  },
+  {
+    "char": "命",
+    "pinyin": "mìng",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "动植物的生活能力。；迷信认为生来就注定的贫富、寿数等。"
+  },
+  {
+    "char": "此",
+    "pinyin": "cǐ",
+    "radical": "止",
+    "strokes": 6,
+    "meaning": "这，这个，与“ 彼 ”相对。；这里，这儿。"
+  },
+  {
+    "char": "变",
+    "pinyin": "biàn",
+    "radical": "又",
+    "strokes": 8,
+    "meaning": "性质状态或情形和以前不同；变化；改变。；变成。"
+  },
+  {
+    "char": "条",
+    "pinyin": "tiáo",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "植物的细长枝。；泛称条形的东西。"
+  },
+  {
+    "char": "只",
+    "pinyin": "zhī",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "量词。；单独的，极少的。"
+  },
+  {
+    "char": "没",
+    "pinyin": "méi",
+    "radical": "氵",
+    "strokes": 7,
+    "meaning": "无。；不曾，未。"
+  },
+  {
+    "char": "结",
+    "pinyin": "jié",
+    "radical": "纟",
+    "strokes": 9,
+    "meaning": "系（ jì ），绾（ wǎn ）。；条状物打成的疙瘩。"
+  },
+  {
+    "char": "解",
+    "pinyin": "jiě",
+    "radical": "角",
+    "strokes": 13,
+    "meaning": "剖开，分开。；把束缚着、系着的东西打开。"
+  },
+  {
+    "char": "问",
+    "pinyin": "wèn",
+    "radical": "门",
+    "strokes": 6,
+    "meaning": "有不知道或不明白的事请人解答。；为表关切而询问。"
+  },
+  {
+    "char": "意",
+    "pinyin": "yì",
+    "radical": "音",
+    "strokes": 13,
+    "meaning": "心思。；心愿，愿望。"
+  },
+  {
+    "char": "建",
+    "pinyin": "jiàn",
+    "radical": "廴",
+    "strokes": 8,
+    "meaning": "立，设置，成立。；造，筑。"
+  },
+  {
+    "char": "月",
+    "pinyin": "yuè",
+    "radical": "月",
+    "strokes": 4,
+    "meaning": "月亮；月球。地球的卫星。；计时单位，公历一年分十二个月。"
+  },
+  {
+    "char": "公",
+    "pinyin": "gōng",
+    "radical": "八",
+    "strokes": 4,
+    "meaning": "正直无私，为大家利益。；共同的，大家承认的。"
+  },
+  {
+    "char": "无",
+    "pinyin": "wú",
+    "radical": "一",
+    "strokes": 4,
+    "meaning": "没有，与“ 有 ”相对；不。"
+  },
+  {
+    "char": "系",
+    "pinyin": "xì",
+    "radical": "糸",
+    "strokes": 7,
+    "meaning": "有联属关系的。；高等学校中按学科分的教学单位。"
+  },
+  {
+    "char": "军",
+    "pinyin": "jūn",
+    "radical": "冖",
+    "strokes": 6,
+    "meaning": "武装部队。；军队的编制单位，是“ 师 ”的上一级。"
+  },
+  {
+    "char": "很",
+    "pinyin": "hěn",
+    "radical": "彳",
+    "strokes": 9,
+    "meaning": "甚，非常，表示程度加深。；同“"
+  },
+  {
+    "char": "情",
+    "pinyin": "qíng",
+    "radical": "忄",
+    "strokes": 11,
+    "meaning": "外界事物所引起的喜、怒、爱、憎、哀、惧等心理状态。；专指男女相爱的心理状态及有关的事物。"
+  },
+  {
+    "char": "最",
+    "pinyin": "zuì",
+    "radical": "曰",
+    "strokes": 12,
+    "meaning": "极，无比的。；聚合。"
+  },
+  {
+    "char": "者",
+    "pinyin": "zhě",
+    "radical": "耂",
+    "strokes": 8,
+    "meaning": "用在名词、动词、形容词、数词、词组后，并与其相结合，指人、指事、指物、指时等。；助词，表示语气停顿并构成判断句的句式。"
+  },
+  {
+    "char": "代",
+    "pinyin": "dài",
+    "radical": "亻",
+    "strokes": 5,
+    "meaning": "替。；历史上划分的时期。"
+  },
+  {
+    "char": "立",
+    "pinyin": "lì",
+    "radical": "立",
+    "strokes": 5,
+    "meaning": "站，引申为竖起来。；做出，定出。"
+  },
+  {
+    "char": "已",
+    "pinyin": "yǐ",
+    "radical": "己",
+    "strokes": 3,
+    "meaning": "止，罢了。；表示过去。"
+  },
+  {
+    "char": "通",
+    "pinyin": "tōng",
+    "radical": "辶",
+    "strokes": 10,
+    "meaning": "没有阻碍，可以穿过，能够达到。；懂得，彻底明了。"
+  },
+  {
+    "char": "并",
+    "pinyin": "bìng",
+    "radical": "干",
+    "strokes": 6,
+    "meaning": "合在一起。；一齐，平排着。"
+  },
+  {
+    "char": "提",
+    "pinyin": "tí",
+    "radical": "扌",
+    "strokes": 12,
+    "meaning": "垂手拿着有环、柄或绳套的东西。；引领（向上或向前等）。"
+  },
+  {
+    "char": "直",
+    "pinyin": "zhí",
+    "radical": "十",
+    "strokes": 8,
+    "meaning": "不弯曲。；把弯曲的伸开。"
+  },
+  {
+    "char": "题",
+    "pinyin": "tí",
+    "radical": "页",
+    "strokes": 15,
+    "meaning": "写作或讲演内容的总名目。；练习或考试时要求解答的问题。"
+  },
+  {
+    "char": "党",
+    "pinyin": "dǎng",
+    "radical": "儿",
+    "strokes": 10,
+    "meaning": "为了政治目的结合起来的团体。；意见相合的人或由私人利害关系结成的团体。"
+  },
+  {
+    "char": "程",
+    "pinyin": "chéng",
+    "radical": "禾",
+    "strokes": 12,
+    "meaning": "规矩，法式。；进展，限度。"
+  },
+  {
+    "char": "展",
+    "pinyin": "zhǎn",
+    "radical": "尸",
+    "strokes": 10,
+    "meaning": "张开，舒张开。；延缓，放宽期限。"
+  },
+  {
+    "char": "五",
+    "pinyin": "wǔ",
+    "radical": "二",
+    "strokes": 4,
+    "meaning": "数名，四加一（在钞票和单据上常用大写“ 伍 ”代）。；中国古代乐谱的记音符号，相当于简谱“6”。"
+  },
+  {
+    "char": "果",
+    "pinyin": "guǒ",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "某些植物花落后含有种子的部分。；结局，与“ 因 ”相对。"
+  },
+  {
+    "char": "料",
+    "pinyin": "liào",
+    "radical": "斗",
+    "strokes": 10,
+    "meaning": "估计，猜想。；可供制造其他东西的物质。"
+  },
+  {
+    "char": "象",
+    "pinyin": "xiàng",
+    "radical": "豕",
+    "strokes": 11,
+    "meaning": "哺乳动物，是目前地球陆地上最大的哺乳类动物，多产在印度、非洲等热带地区，门牙极长，可用于雕刻成器皿或艺术品。；形状，样子。"
+  },
+  {
+    "char": "员",
+    "pinyin": "yuán",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "人，工作或学习的人。；指团体组织中的人。"
+  },
+  {
+    "char": "革",
+    "pinyin": "gé",
+    "radical": "革",
+    "strokes": 9,
+    "meaning": "去了毛经过加工的兽皮。；改变。"
+  },
+  {
+    "char": "位",
+    "pinyin": "wèi",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "所处的地方。；职务的高低。"
+  },
+  {
+    "char": "入",
+    "pinyin": "rù",
+    "radical": "入",
+    "strokes": 2,
+    "meaning": "进，由外到内。；适合，恰好合适。"
+  },
+  {
+    "char": "常",
+    "pinyin": "cháng",
+    "radical": "巾",
+    "strokes": 11,
+    "meaning": "长久，固定不变。；副词，经常，时时（叠），不只一次。"
+  },
+  {
+    "char": "文",
+    "pinyin": "wén",
+    "radical": "文",
+    "strokes": 4,
+    "meaning": "事物错综所造成的纹理或形象。；刺画花纹。"
+  },
+  {
+    "char": "总",
+    "pinyin": "zǒng",
+    "radical": "心",
+    "strokes": 9,
+    "meaning": "聚合，聚在一起。；概括全部，主要的。"
+  },
+  {
+    "char": "次",
+    "pinyin": "cì",
+    "radical": "欠",
+    "strokes": 6,
+    "meaning": "第二。；质量、品质较差的。"
+  },
+  {
+    "char": "品",
+    "pinyin": "pǐn",
+    "radical": "口",
+    "strokes": 9,
+    "meaning": "物件。；等级，种类。"
+  },
+  {
+    "char": "式",
+    "pinyin": "shì",
+    "radical": "弋",
+    "strokes": 6,
+    "meaning": "物体外形的样子。；特定的规格。"
+  },
+  {
+    "char": "活",
+    "pinyin": "huó",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "生存，有生命的，能生长，与“ 死 ”相对。；救活，使人活。"
+  },
+  {
+    "char": "设",
+    "pinyin": "shè",
+    "radical": "讠",
+    "strokes": 6,
+    "meaning": "布置，安排。；筹划。"
+  },
+  {
+    "char": "及",
+    "pinyin": "jí",
+    "radical": "丿",
+    "strokes": 3,
+    "meaning": "从后头跟上。；达到。"
+  },
+  {
+    "char": "管",
+    "pinyin": "guǎn",
+    "radical": "竹",
+    "strokes": 14,
+    "meaning": "吹奏的乐器。；圆而细长中空的东西。"
+  },
+  {
+    "char": "特",
+    "pinyin": "tè",
+    "radical": "牜",
+    "strokes": 10,
+    "meaning": "不平常的，超出一般的。；单，单一。"
+  },
+  {
+    "char": "件",
+    "pinyin": "jiàn",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "量词，用于个体事物。；指可以一一计算的事物。"
+  },
+  {
+    "char": "长",
+    "pinyin": "cháng",
+    "radical": "长",
+    "strokes": 4,
+    "meaning": "两端的距离。；长度大，与“ 短 ”相对，指空间，亦指时间。"
+  },
+  {
+    "char": "求",
+    "pinyin": "qiú",
+    "radical": "水",
+    "strokes": 7,
+    "meaning": "设法得到。；恳请，乞助。"
+  },
+  {
+    "char": "老",
+    "pinyin": "lǎo",
+    "radical": "耂",
+    "strokes": 6,
+    "meaning": "年纪大，时间长，有经验，陈旧的。；对年纪大的人的尊称。"
+  },
+  {
+    "char": "头",
+    "pinyin": "tóu",
+    "radical": "大",
+    "strokes": 5,
+    "meaning": "人身体的最上部分或动物身体的最前的部分。；指头发或所留头发的样式。"
+  },
+  {
+    "char": "基",
+    "pinyin": "jī",
+    "radical": "土",
+    "strokes": 11,
+    "meaning": "建筑物的根脚。；根本的，起始的。"
+  },
+  {
+    "char": "资",
+    "pinyin": "zī",
+    "radical": "贝",
+    "strokes": 10,
+    "meaning": "财物，钱财。；经营工商业的本钱和财产。"
+  },
+  {
+    "char": "边",
+    "pinyin": "biān",
+    "radical": "辶",
+    "strokes": 5,
+    "meaning": "物体的周围部分，外缘。；国家或地区交界处。"
+  },
+  {
+    "char": "流",
+    "pinyin": "liú",
+    "radical": "氵",
+    "strokes": 10,
+    "meaning": "液体移动。；像水那样流动不定。"
+  },
+  {
+    "char": "路",
+    "pinyin": "lù",
+    "radical": "足",
+    "strokes": 13,
+    "meaning": "道，往来通行的地方。；思想或行动的方向、途径。"
+  },
+  {
+    "char": "级",
+    "pinyin": "jí",
+    "radical": "纟",
+    "strokes": 6,
+    "meaning": "层次。；等次。"
+  },
+  {
+    "char": "少",
+    "pinyin": "shǎo",
+    "radical": "小",
+    "strokes": 4,
+    "meaning": "数量小的，与“ 多 ”相对。；缺，不够。"
+  },
+  {
+    "char": "图",
+    "pinyin": "tú",
+    "radical": "囗",
+    "strokes": 8,
+    "meaning": "用绘画表现出来的形象。；指地图。"
+  },
+  {
+    "char": "山",
+    "pinyin": "shān",
+    "radical": "山",
+    "strokes": 3,
+    "meaning": "地面形成的高耸的部分。；形状像山的。"
+  },
+  {
+    "char": "统",
+    "pinyin": "tǒng",
+    "radical": "纟",
+    "strokes": 9,
+    "meaning": "总括，总起来。；事物的连续关系。"
+  },
+  {
+    "char": "接",
+    "pinyin": "jiē",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "连成一体。；继续，连续。"
+  },
+  {
+    "char": "知",
+    "pinyin": "zhī",
+    "radical": "矢",
+    "strokes": 8,
+    "meaning": "晓得，明了。；使知道。"
+  },
+  {
+    "char": "较",
+    "pinyin": "jiào",
+    "radical": "车",
+    "strokes": 10,
+    "meaning": "比。；对比着显得更进一层的。"
+  },
+  {
+    "char": "将",
+    "pinyin": "jiāng",
+    "radical": "寸",
+    "strokes": 9,
+    "meaning": "快要。；带领，扶助。"
+  },
+  {
+    "char": "组",
+    "pinyin": "zǔ",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "结合，构成。；因工作和学习的需要而结合成的小单位。"
+  },
+  {
+    "char": "见",
+    "pinyin": "jiàn",
+    "radical": "见",
+    "strokes": 4,
+    "meaning": "看到。；接触，遇到。"
+  },
+  {
+    "char": "计",
+    "pinyin": "jì",
+    "radical": "讠",
+    "strokes": 4,
+    "meaning": "核算。；测量或核算度数、时间、温度等的仪器。"
+  },
+  {
+    "char": "别",
+    "pinyin": "bié",
+    "radical": "刂",
+    "strokes": 7,
+    "meaning": "分离。；差别。"
+  },
+  {
+    "char": "她",
+    "pinyin": "tā",
+    "radical": "女",
+    "strokes": 6,
+    "meaning": "代词，女性第三人称；；代称自己敬爱或珍爱的事物，如国家、国旗、山河等。"
+  },
+  {
+    "char": "手",
+    "pinyin": "shǒu",
+    "radical": "手",
+    "strokes": 4,
+    "meaning": "人使用工具的上肢前端。；拿着。"
+  },
+  {
+    "char": "角",
+    "pinyin": "jiǎo",
+    "radical": "角",
+    "strokes": 7,
+    "meaning": "牛、羊、鹿等头上长出的坚硬的东西。；形状像角的。"
+  },
+  {
+    "char": "期",
+    "pinyin": "qī",
+    "radical": "月",
+    "strokes": 12,
+    "meaning": "规定的时间，或一段时间。；量词，用于刊物或其他分期的事物。"
+  },
+  {
+    "char": "根",
+    "pinyin": "gēn",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "高等植物茎干下部长在土里的部分。；物体的基部和其他东西连着的部分。"
+  },
+  {
+    "char": "论",
+    "pinyin": "lùn",
+    "radical": "讠",
+    "strokes": 6,
+    "meaning": "分析判断事物的道理。；分析阐明事物道理的文章、理论和言论。"
+  },
+  {
+    "char": "运",
+    "pinyin": "yùn",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "循序移动。；搬送。"
+  },
+  {
+    "char": "农",
+    "pinyin": "nóng",
+    "radical": "冖",
+    "strokes": 6,
+    "meaning": "种庄稼，属于种庄稼的。；种庄稼的人。"
+  },
+  {
+    "char": "指",
+    "pinyin": "zhǐ",
+    "radical": "扌",
+    "strokes": 9,
+    "meaning": "手伸出的支体（脚趾亦作“脚指”）。；量词，一个手指的宽度。"
+  },
+  {
+    "char": "几",
+    "pinyin": "jī",
+    "radical": "几",
+    "strokes": 2,
+    "meaning": "小或矮的桌子。；将近，差一点。"
+  },
+  {
+    "char": "九",
+    "pinyin": "jiǔ",
+    "radical": "丿",
+    "strokes": 2,
+    "meaning": "数目，八加一（在钞票和单据上常用大写“ 玖 ”代）。；泛指多次或多数。"
+  },
+  {
+    "char": "区",
+    "pinyin": "qū",
+    "radical": "匚",
+    "strokes": 4,
+    "meaning": "分别。；地域。"
+  },
+  {
+    "char": "强",
+    "pinyin": "qiáng",
+    "radical": "弓",
+    "strokes": 12,
+    "meaning": "健壮，有力，与“ 弱 ”相对。；程度高。"
+  },
+  {
+    "char": "放",
+    "pinyin": "fàng",
+    "radical": "攵",
+    "strokes": 8,
+    "meaning": "解脱约束，得到自由。；散（ sàn ）。"
+  },
+  {
+    "char": "决",
+    "pinyin": "jué",
+    "radical": "冫",
+    "strokes": 6,
+    "meaning": "排除阻塞物，疏通水道。；堤岸被水冲开。"
+  },
+  {
+    "char": "西",
+    "pinyin": "xī",
+    "radical": "覀",
+    "strokes": 6,
+    "meaning": "方向，太阳落下的一边，与“ 东 ”相对。；事物的样式或方法属于西方的（多指欧美各国）。"
+  },
+  {
+    "char": "被",
+    "pinyin": "bèi",
+    "radical": "衤",
+    "strokes": 10,
+    "meaning": "睡觉时覆盖身体的东西。；盖，遮覆。"
+  },
+  {
+    "char": "干",
+    "pinyin": "gān",
+    "radical": "干",
+    "strokes": 3,
+    "meaning": "触犯，冒犯，冲犯。；追求，求取，旧指追求职位俸禄。"
+  },
+  {
+    "char": "做",
+    "pinyin": "zuò",
+    "radical": "亻",
+    "strokes": 11,
+    "meaning": "进行工作或活动。；写文。"
+  },
+  {
+    "char": "必",
+    "pinyin": "bì",
+    "radical": "心",
+    "strokes": 5,
+    "meaning": "一定。；决定，肯定。"
+  },
+  {
+    "char": "战",
+    "pinyin": "zhàn",
+    "radical": "戈",
+    "strokes": 9,
+    "meaning": "打仗。；泛指争斗，比高下。"
+  },
+  {
+    "char": "先",
+    "pinyin": "xiān",
+    "radical": "儿",
+    "strokes": 6,
+    "meaning": "时间在前的，次序在前的，与“ 后 ”相对。；家族或民族的较早的一代或几代。"
+  },
+  {
+    "char": "回",
+    "pinyin": "huí",
+    "radical": "囗",
+    "strokes": 6,
+    "meaning": "还，走向原来的地方。；掉转。"
+  },
+  {
+    "char": "则",
+    "pinyin": "zé",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "模范。；规程，制度。"
+  },
+  {
+    "char": "任",
+    "pinyin": "rèn",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "相信，信赖。；使用，给予职务。"
+  },
+  {
+    "char": "取",
+    "pinyin": "qǔ",
+    "radical": "又",
+    "strokes": 8,
+    "meaning": "拿。；选择。"
+  },
+  {
+    "char": "据",
+    "pinyin": "jù",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "凭依、倚仗。；占有。"
+  },
+  {
+    "char": "处",
+    "pinyin": "chǔ",
+    "radical": "夂",
+    "strokes": 5,
+    "meaning": "居住。；存在，置身。"
+  },
+  {
+    "char": "队",
+    "pinyin": "duì",
+    "radical": "阝",
+    "strokes": 4,
+    "meaning": "排得整齐的行列。；具有某种性质的集体。"
+  },
+  {
+    "char": "南",
+    "pinyin": "nán",
+    "radical": "十",
+    "strokes": 9,
+    "meaning": "方向，早晨面对太阳，右手的一边，与“ 北 ”相对。；姓。"
+  },
+  {
+    "char": "给",
+    "pinyin": "gěi",
+    "radical": "纟",
+    "strokes": 9,
+    "meaning": "交付，送与。；把动作或态度加到对方。"
+  },
+  {
+    "char": "色",
+    "pinyin": "sè",
+    "radical": "色",
+    "strokes": 6,
+    "meaning": "由物体发射、反射的光通过视觉而产生的印象。；脸上表现出的神气、样子。"
+  },
+  {
+    "char": "光",
+    "pinyin": "guāng",
+    "radical": "儿",
+    "strokes": 6,
+    "meaning": "太阳、火、电等放射出来耀人眼睛，使人感到明亮，能看见物体的那种东西。；荣誉。"
+  },
+  {
+    "char": "门",
+    "pinyin": "mén",
+    "radical": "门",
+    "strokes": 3,
+    "meaning": "建筑物的出入口，又指安装在出入口能开关的装置。；形状或作用像门的东西。"
+  },
+  {
+    "char": "即",
+    "pinyin": "jí",
+    "radical": "卩",
+    "strokes": 7,
+    "meaning": "就是。；当时或当地。"
+  },
+  {
+    "char": "保",
+    "pinyin": "bǎo",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "看守住，护着不让受损害或丧失。；维持原状，使不消失或减弱。"
+  },
+  {
+    "char": "治",
+    "pinyin": "zhì",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "管理，处理。；整理。"
+  },
+  {
+    "char": "北",
+    "pinyin": "běi",
+    "radical": "匕",
+    "strokes": 5,
+    "meaning": "方向，早晨面对太阳，左手的一边，与“ 南 ”相对。；打了败仗往回逃。"
+  },
+  {
+    "char": "造",
+    "pinyin": "zào",
+    "radical": "辶",
+    "strokes": 10,
+    "meaning": "制作，做。；瞎编。"
+  },
+  {
+    "char": "百",
+    "pinyin": "bǎi",
+    "radical": "白",
+    "strokes": 6,
+    "meaning": "数名，十个十（在钞票和单据上常用大写“ 佰 ”代）。；喻很多。"
+  },
+  {
+    "char": "规",
+    "pinyin": "guī",
+    "radical": "见",
+    "strokes": 8,
+    "meaning": "画圆等的仪器。；法则，章程，标准。"
+  },
+  {
+    "char": "热",
+    "pinyin": "rè",
+    "radical": "灬",
+    "strokes": 10,
+    "meaning": "温度高，感觉温度高，与“ 冷 ”相对。；身体发烧。"
+  },
+  {
+    "char": "领",
+    "pinyin": "lǐng",
+    "radical": "页",
+    "strokes": 11,
+    "meaning": "颈，脖子。；衣服上围绕脖子的部分。"
+  },
+  {
+    "char": "七",
+    "pinyin": "qī",
+    "radical": "一",
+    "strokes": 2,
+    "meaning": "数名，六加一（在钞票和单据上常用大写“ 柒 ”代）。；文体名，或称“七体”，为赋体的另一种形式。"
+  },
+  {
+    "char": "海",
+    "pinyin": "hǎi",
+    "radical": "氵",
+    "strokes": 10,
+    "meaning": "靠近大陆，比洋小的水域。；用于湖泊名称。"
+  },
+  {
+    "char": "口",
+    "pinyin": "kǒu",
+    "radical": "口",
+    "strokes": 3,
+    "meaning": "人和动物吃东西和发声的器官（亦称“ 嘴 ”）。；容器通外面的地方。"
+  },
+  {
+    "char": "东",
+    "pinyin": "dōng",
+    "radical": "一",
+    "strokes": 5,
+    "meaning": "方位词，日出的方向，与“ 西 ”相对。；主人（古代主位在东，宾位在西）。"
+  },
+  {
+    "char": "导",
+    "pinyin": "dǎo",
+    "radical": "寸",
+    "strokes": 6,
+    "meaning": "指引，带领。；传引，传向。"
+  },
+  {
+    "char": "器",
+    "pinyin": "qì",
+    "radical": "口",
+    "strokes": 16,
+    "meaning": "用具的总称。；生物体结构中具有某种独立生理机能的部分。"
+  },
+  {
+    "char": "压",
+    "pinyin": "yā",
+    "radical": "厂",
+    "strokes": 6,
+    "meaning": "从上面加力。；用威力制服、镇服。"
+  },
+  {
+    "char": "志",
+    "pinyin": "zhì",
+    "radical": "心",
+    "strokes": 7,
+    "meaning": "意向。；记在心里。"
+  },
+  {
+    "char": "世",
+    "pinyin": "shì",
+    "radical": "一",
+    "strokes": 5,
+    "meaning": "一个时代，有时特指三十年。；一辈一辈相传的。"
+  },
+  {
+    "char": "金",
+    "pinyin": "jīn",
+    "radical": "金",
+    "strokes": 8,
+    "meaning": "一种化学元素，符号Au，原子序数79，黄赤色，质软。；金一类的，具有光泽、延展性，容易传热和导电的固体的通称（汞除外）。"
+  },
+  {
+    "char": "增",
+    "pinyin": "zēng",
+    "radical": "土",
+    "strokes": 15,
+    "meaning": "加多，添。"
+  },
+  {
+    "char": "争",
+    "pinyin": "zhēng",
+    "radical": "刀",
+    "strokes": 6,
+    "meaning": "力求获得，互不相让。；力求实现。"
+  },
+  {
+    "char": "济",
+    "pinyin": "jì",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "渡，过河。；对困苦的人加以帮助。"
+  },
+  {
+    "char": "阶",
+    "pinyin": "jiē",
+    "radical": "阝",
+    "strokes": 6,
+    "meaning": "为了便于上下，用砖石砌成的或就山势凿成的梯形的道。；等级，层次。"
+  },
+  {
+    "char": "油",
+    "pinyin": "yóu",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "动植物体内所含的脂肪或矿产的碳氢化合物的混和液体，一般不溶于水，容易燃烧。；用油或漆涂抹。"
+  },
+  {
+    "char": "思",
+    "pinyin": "sī",
+    "radical": "心",
+    "strokes": 9,
+    "meaning": "想，考虑，动脑筋。；想念，挂念。"
+  },
+  {
+    "char": "术",
+    "pinyin": "shù",
+    "radical": "木",
+    "strokes": 5,
+    "meaning": "技艺。；方法。"
+  },
+  {
+    "char": "极",
+    "pinyin": "jí",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "顶端，最高点，尽头。；指地球的南北两端或电路、磁体的正负两端。"
+  },
+  {
+    "char": "交",
+    "pinyin": "jiāo",
+    "radical": "亠",
+    "strokes": 6,
+    "meaning": "付托，付给。；相错，接合。"
+  },
+  {
+    "char": "受",
+    "pinyin": "shòu",
+    "radical": "又",
+    "strokes": 8,
+    "meaning": "接纳别人给的东西。；忍耐某种遭遇。"
+  },
+  {
+    "char": "联",
+    "pinyin": "lián",
+    "radical": "耳",
+    "strokes": 12,
+    "meaning": "连结，结合。；对偶的语句。"
+  },
+  {
+    "char": "什",
+    "pinyin": "shí",
+    "radical": "亻",
+    "strokes": 4,
+    "meaning": "十（多用于分数或倍数）。；各种的，各样的。"
+  },
+  {
+    "char": "认",
+    "pinyin": "rèn",
+    "radical": "讠",
+    "strokes": 4,
+    "meaning": "分辨，识别。；表示同意。"
+  },
+  {
+    "char": "六",
+    "pinyin": "liù",
+    "radical": "亠",
+    "strokes": 4,
+    "meaning": "数名，五加一（在钞票或单据上常用大写“ 陆 ”代）。；中国古代乐谱的记音符号，相当于简谱“5”。"
+  },
+  {
+    "char": "共",
+    "pinyin": "gòng",
+    "radical": "八",
+    "strokes": 6,
+    "meaning": "相同，一样。；彼此都具有、使用或承受。"
+  },
+  {
+    "char": "权",
+    "pinyin": "quán",
+    "radical": "木",
+    "strokes": 6,
+    "meaning": "职责范围内支配和指挥的力量。；有利的形势。"
+  },
+  {
+    "char": "收",
+    "pinyin": "shōu",
+    "radical": "攵",
+    "strokes": 6,
+    "meaning": "接到，接受。；藏或放置妥当。"
+  },
+  {
+    "char": "证",
+    "pinyin": "zhèng",
+    "radical": "讠",
+    "strokes": 7,
+    "meaning": "用人物、事实来表明或断定。；凭据，帮助断定事理的东西。"
+  },
+  {
+    "char": "改",
+    "pinyin": "gǎi",
+    "radical": "攵",
+    "strokes": 7,
+    "meaning": "变更，更换。；姓。"
+  },
+  {
+    "char": "清",
+    "pinyin": "qīng",
+    "radical": "氵",
+    "strokes": 11,
+    "meaning": "水或其他液体、气体纯净透明，没有混杂的东西，与“ 浊 ”相对。；安静，不烦。"
+  },
+  {
+    "char": "己",
+    "pinyin": "jǐ",
+    "radical": "己",
+    "strokes": 3,
+    "meaning": "代词，自己，对别人称本身。；天干的第六位，用作顺序第六的代称。"
+  },
+  {
+    "char": "美",
+    "pinyin": "měi",
+    "radical": "八",
+    "strokes": 9,
+    "meaning": "好，善。；得意，高兴。"
+  },
+  {
+    "char": "再",
+    "pinyin": "zài",
+    "radical": "冂",
+    "strokes": 6,
+    "meaning": "两次；第二次。；重复；继续。"
+  },
+  {
+    "char": "采",
+    "pinyin": "cǎi",
+    "radical": "采",
+    "strokes": 8,
+    "meaning": "摘取。；开采。"
+  },
+  {
+    "char": "转",
+    "pinyin": "zhuǎn",
+    "radical": "车",
+    "strokes": 8,
+    "meaning": "迁徙；流亡。；不直接的，中间再经过别人或别的地方。"
+  },
+  {
+    "char": "更",
+    "pinyin": "gēng",
+    "radical": "一",
+    "strokes": 7,
+    "meaning": "改变，改换。；经历。"
+  },
+  {
+    "char": "单",
+    "pinyin": "dān",
+    "radical": "丷",
+    "strokes": 8,
+    "meaning": "不复杂。；独一。"
+  },
+  {
+    "char": "风",
+    "pinyin": "fēng",
+    "radical": "风",
+    "strokes": 4,
+    "meaning": "空气流动的现象。气象学特指空气在水平方向的流动。；像风那样迅速、普遍的。"
+  },
+  {
+    "char": "切",
+    "pinyin": "qiē",
+    "radical": "刀",
+    "strokes": 4,
+    "meaning": "用刀从上往下用力。；密合，贴近。"
+  },
+  {
+    "char": "打",
+    "pinyin": "dǎ",
+    "radical": "扌",
+    "strokes": 5,
+    "meaning": "击，敲，攻击。；放出，发出，注入，扎入。"
+  },
+  {
+    "char": "白",
+    "pinyin": "bái",
+    "radical": "白",
+    "strokes": 5,
+    "meaning": "雪花或乳汁那样的颜色。；明亮。"
+  },
+  {
+    "char": "教",
+    "pinyin": "jiào",
+    "radical": "攵",
+    "strokes": 11,
+    "meaning": "指导，训诲。；使，令。"
+  },
+  {
+    "char": "速",
+    "pinyin": "sù",
+    "radical": "辶",
+    "strokes": 10,
+    "meaning": "快。；速度。"
+  },
+  {
+    "char": "花",
+    "pinyin": "huā",
+    "radical": "艹",
+    "strokes": 7,
+    "meaning": "植物的繁殖器官，典型的由“花托”、“花萼”、“花冠”、“雌蕊群”和“雄蕊群”组成，有各种形状和颜色，一般长得很美丽，有的有香味，凋谢后结成果实。；供观赏的植物。"
+  },
+  {
+    "char": "带",
+    "pinyin": "dài",
+    "radical": "巾",
+    "strokes": 9,
+    "meaning": "用皮、布或线等做成的长条物。；像带子的长条物。"
+  },
+  {
+    "char": "安",
+    "pinyin": "ān",
+    "radical": "宀",
+    "strokes": 6,
+    "meaning": "平静，稳定。；使平静，使安定（多指心情）。"
+  },
+  {
+    "char": "场",
+    "pinyin": "cháng",
+    "radical": "土",
+    "strokes": 6,
+    "meaning": "平坦的空地，多指农家翻晒粮食及脱粒的地方。；量词，指一事起迄的经过。"
+  },
+  {
+    "char": "身",
+    "pinyin": "shēn",
+    "radical": "身",
+    "strokes": 7,
+    "meaning": "人、动物的躯体，物体的主要部分。；指人的生命或一生。"
+  },
+  {
+    "char": "车",
+    "pinyin": "chē",
+    "radical": "车",
+    "strokes": 4,
+    "meaning": "陆地上有轮子的交通工具。；用轮轴来转动的器具。"
+  },
+  {
+    "char": "例",
+    "pinyin": "lì",
+    "radical": "亻",
+    "strokes": 8,
+    "meaning": "可以做依据的事物。；规定。"
+  },
+  {
+    "char": "真",
+    "pinyin": "zhēn",
+    "radical": "目",
+    "strokes": 10,
+    "meaning": "与客观事实相符合，与“ 假 ”、“ 伪 ”相对。；确实，的确。"
+  },
+  {
+    "char": "务",
+    "pinyin": "wù",
+    "radical": "力",
+    "strokes": 5,
+    "meaning": "事情。；从事，致力。"
+  },
+  {
+    "char": "具",
+    "pinyin": "jù",
+    "radical": "八",
+    "strokes": 8,
+    "meaning": "器物。；备有。"
+  },
+  {
+    "char": "万",
+    "pinyin": "wàn",
+    "radical": "一",
+    "strokes": 3,
+    "meaning": "数目，十个一千。；喻极多。"
+  },
+  {
+    "char": "每",
+    "pinyin": "měi",
+    "radical": "母",
+    "strokes": 7,
+    "meaning": "指特定范围内的任何一个或一组。；指特定范围内逐一出现的任何一次。"
+  },
+  {
+    "char": "目",
+    "pinyin": "mù",
+    "radical": "目",
+    "strokes": 5,
+    "meaning": "眼睛。；看，视。"
+  },
+  {
+    "char": "至",
+    "pinyin": "zhì",
+    "radical": "至",
+    "strokes": 6,
+    "meaning": "到。；极、最。"
+  },
+  {
+    "char": "达",
+    "pinyin": "dá",
+    "radical": "辶",
+    "strokes": 6,
+    "meaning": "通。；通晓。"
+  },
+  {
+    "char": "走",
+    "pinyin": "zǒu",
+    "radical": "走",
+    "strokes": 7,
+    "meaning": "行。；往来。"
+  },
+  {
+    "char": "积",
+    "pinyin": "jī",
+    "radical": "禾",
+    "strokes": 10,
+    "meaning": "聚集。；数学上指乘法运算的得数。"
+  },
+  {
+    "char": "示",
+    "pinyin": "shì",
+    "radical": "示",
+    "strokes": 5,
+    "meaning": "表明，把事物拿出来或指出来使别人知道。；对来信的敬称。"
+  },
+  {
+    "char": "议",
+    "pinyin": "yì",
+    "radical": "讠",
+    "strokes": 5,
+    "meaning": "意见，言论。；讨论，商量。"
+  },
+  {
+    "char": "声",
+    "pinyin": "shēng",
+    "radical": "士",
+    "strokes": 7,
+    "meaning": "物体振动时所产生的能引起听觉的波。；消息，音讯。"
+  },
+  {
+    "char": "报",
+    "pinyin": "bào",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "传达，告知。；传达消息和言论的文件、信号或出版物。"
+  },
+  {
+    "char": "斗",
+    "pinyin": "dǒu",
+    "radical": "斗",
+    "strokes": 4,
+    "meaning": "中国市制容量单位（十升为一斗，十斗为一石）。；量粮食的器具。"
+  },
+  {
+    "char": "完",
+    "pinyin": "wán",
+    "radical": "宀",
+    "strokes": 7,
+    "meaning": "全。；尽，无。"
+  },
+  {
+    "char": "类",
+    "pinyin": "lèi",
+    "radical": "米",
+    "strokes": 9,
+    "meaning": "很多相似事物的综合。；相似，好像。"
+  },
+  {
+    "char": "八",
+    "pinyin": "bā",
+    "radical": "八",
+    "strokes": 2,
+    "meaning": "数名，七加一（在钞票和单据上常用大写“ 捌 ”代）。"
+  },
+  {
+    "char": "离",
+    "pinyin": "lí",
+    "radical": "亠",
+    "strokes": 10,
+    "meaning": "相距，隔开。；离开，分开。"
+  },
+  {
+    "char": "华",
+    "pinyin": "huá",
+    "radical": "十",
+    "strokes": 6,
+    "meaning": "美丽而有光彩的。；精英。"
+  },
+  {
+    "char": "名",
+    "pinyin": "míng",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "人或事物的称谓。；起名字。"
+  },
+  {
+    "char": "确",
+    "pinyin": "què",
+    "radical": "石",
+    "strokes": 12,
+    "meaning": "符合事实的，真实。；副词，的确，确乎。"
+  },
+  {
+    "char": "才",
+    "pinyin": "cái",
+    "radical": "扌",
+    "strokes": 3,
+    "meaning": "能力。；从才能方面指某类人。"
+  },
+  {
+    "char": "科",
+    "pinyin": "kē",
+    "radical": "禾",
+    "strokes": 9,
+    "meaning": "动植物的分类单位。；机关内部组织的划分。"
+  },
+  {
+    "char": "张",
+    "pinyin": "zhāng",
+    "radical": "弓",
+    "strokes": 7,
+    "meaning": "开，展开。；商店开业。"
+  },
+  {
+    "char": "信",
+    "pinyin": "xìn",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "诚实，不欺骗。；不怀疑，认为可靠。"
+  },
+  {
+    "char": "马",
+    "pinyin": "mǎ",
+    "radical": "马",
+    "strokes": 3,
+    "meaning": "哺乳动物，颈上有鬃，尾生长毛，四肢强健，善跑，供人骑或拉东西。；大。"
+  },
+  {
+    "char": "节",
+    "pinyin": "jié",
+    "radical": "艹",
+    "strokes": 5,
+    "meaning": "竹子或草木茎分枝长叶的部分。；物体的分段或两段之间连接的部分。"
+  },
+  {
+    "char": "话",
+    "pinyin": "huà",
+    "radical": "讠",
+    "strokes": 8,
+    "meaning": "说出来的能表达思想感情的声音，亦指把这种声音记录下来的文字。；说，谈论。"
+  },
+  {
+    "char": "米",
+    "pinyin": "mǐ",
+    "radical": "米",
+    "strokes": 6,
+    "meaning": "谷类或其他植物的子实去了皮的名称。；国际长度单位（旧称“公尺”“米突”），一米等于三市尺。"
+  },
+  {
+    "char": "整",
+    "pinyin": "zhěng",
+    "radical": "攵",
+    "strokes": 16,
+    "meaning": "有秩序，不乱。；治理。"
+  },
+  {
+    "char": "空",
+    "pinyin": "kōng",
+    "radical": "穴",
+    "strokes": 8,
+    "meaning": "不包含什么，没有内容。；没有结果的，白白地。"
+  },
+  {
+    "char": "元",
+    "pinyin": "yuán",
+    "radical": "二",
+    "strokes": 4,
+    "meaning": "头、首、始、大。；基本。"
+  },
+  {
+    "char": "况",
+    "pinyin": "kuàng",
+    "radical": "冫",
+    "strokes": 7,
+    "meaning": "情形。；比方。"
+  },
+  {
+    "char": "今",
+    "pinyin": "jīn",
+    "radical": "人",
+    "strokes": 4,
+    "meaning": "现在。"
+  },
+  {
+    "char": "集",
+    "pinyin": "jí",
+    "radical": "隹",
+    "strokes": 12,
+    "meaning": "群鸟栖止于树上。；聚合，会合。"
+  },
+  {
+    "char": "温",
+    "pinyin": "wēn",
+    "radical": "氵",
+    "strokes": 12,
+    "meaning": "不冷不热。；性情柔和。"
+  },
+  {
+    "char": "传",
+    "pinyin": "chuán",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "转（ zhuǎn ）授，递。；推广，散布。"
+  },
+  {
+    "char": "土",
+    "pinyin": "tǔ",
+    "radical": "土",
+    "strokes": 3,
+    "meaning": "地面上的泥沙混合物。；疆域。"
+  },
+  {
+    "char": "许",
+    "pinyin": "xǔ",
+    "radical": "讠",
+    "strokes": 6,
+    "meaning": "应允，认可。；承认其优点。"
+  },
+  {
+    "char": "步",
+    "pinyin": "bù",
+    "radical": "止",
+    "strokes": 7,
+    "meaning": "行走。；踏着别人的足迹走，追随。"
+  },
+  {
+    "char": "群",
+    "pinyin": "qún",
+    "radical": "羊",
+    "strokes": 13,
+    "meaning": "相聚成伙的，聚集在一起的。；众人。"
+  },
+  {
+    "char": "广",
+    "pinyin": "guǎng",
+    "radical": "广",
+    "strokes": 3,
+    "meaning": "指面积、范围宽阔，与“ 狭 ”相对。；多。"
+  },
+  {
+    "char": "石",
+    "pinyin": "shí",
+    "radical": "石",
+    "strokes": 5,
+    "meaning": "构成地壳的矿物质硬块。；指石刻。"
+  },
+  {
+    "char": "记",
+    "pinyin": "jì",
+    "radical": "讠",
+    "strokes": 5,
+    "meaning": "把印象保持在脑子里。；把事物写下来。"
+  },
+  {
+    "char": "需",
+    "pinyin": "xū",
+    "radical": "雨",
+    "strokes": 14,
+    "meaning": "必得用。；必得用的财物。"
+  },
+  {
+    "char": "段",
+    "pinyin": "duàn",
+    "radical": "殳",
+    "strokes": 9,
+    "meaning": "事物、时间的一节。；工矿企业中的行政单位。"
+  },
+  {
+    "char": "研",
+    "pinyin": "yán",
+    "radical": "石",
+    "strokes": 9,
+    "meaning": "细磨（ mó ），碾。；深入地探求。"
+  },
+  {
+    "char": "界",
+    "pinyin": "jiè",
+    "radical": "田",
+    "strokes": 9,
+    "meaning": "边境，一个区域的边限。；范围。"
+  },
+  {
+    "char": "拉",
+    "pinyin": "lā",
+    "radical": "扌",
+    "strokes": 8,
+    "meaning": "牵，扯，拽。；用车载运。"
+  },
+  {
+    "char": "林",
+    "pinyin": "lín",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "长在一片土地上的许多树木或竹子。；聚集在一起的同类的人或事物。"
+  },
+  {
+    "char": "律",
+    "pinyin": "lǜ",
+    "radical": "彳",
+    "strokes": 9,
+    "meaning": "法则，规章。；约束。"
+  },
+  {
+    "char": "叫",
+    "pinyin": "jiào",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "呼喊。"
+  },
+  {
+    "char": "且",
+    "pinyin": "qiě",
+    "radical": "一",
+    "strokes": 5,
+    "meaning": "尚，还，表示进一层。；文言助词，用在句末，与“ 啊 ”相似。"
+  },
+  {
+    "char": "究",
+    "pinyin": "jiū",
+    "radical": "穴",
+    "strokes": 7,
+    "meaning": "推求，追查。；极，到底。"
+  },
+  {
+    "char": "观",
+    "pinyin": "guān",
+    "radical": "见",
+    "strokes": 6,
+    "meaning": "看，察看。；看到的景象或样子。"
+  },
+  {
+    "char": "越",
+    "pinyin": "yuè",
+    "radical": "走",
+    "strokes": 12,
+    "meaning": "度过，超出。；声音、情感扬起，昂扬。"
+  },
+  {
+    "char": "织",
+    "pinyin": "zhī",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "用丝、麻、棉纱、毛线等编成布或衣物等。；引申为构成。"
+  },
+  {
+    "char": "装",
+    "pinyin": "zhuāng",
+    "radical": "衣",
+    "strokes": 12,
+    "meaning": "穿着的衣物。；特指演员演出时的穿戴打扮。"
+  },
+  {
+    "char": "影",
+    "pinyin": "yǐng",
+    "radical": "彡",
+    "strokes": 15,
+    "meaning": "物体挡住光线时所形成的四周有光中间无光的形象，亦指不真切的形象或印象。；形象。"
+  },
+  {
+    "char": "算",
+    "pinyin": "suàn",
+    "radical": "竹",
+    "strokes": 14,
+    "meaning": "核计，计数。"
+  },
+  {
+    "char": "低",
+    "pinyin": "dī",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "地势或位置在一般标准或平均程度之下，与“ 高 ”相对。；矮短。"
+  },
+  {
+    "char": "持",
+    "pinyin": "chí",
+    "radical": "扌",
+    "strokes": 9,
+    "meaning": "拿着，握住。；遵守不变。"
+  },
+  {
+    "char": "音",
+    "pinyin": "yīn",
+    "radical": "音",
+    "strokes": 9,
+    "meaning": "声，亦特指有节奏的声。；信息，消息。"
+  },
+  {
+    "char": "众",
+    "pinyin": "zhòng",
+    "radical": "人",
+    "strokes": 6,
+    "meaning": "许多：与“ 寡 ”相对。；许多人。"
+  },
+  {
+    "char": "书",
+    "pinyin": "shū",
+    "radical": "乛",
+    "strokes": 4,
+    "meaning": "成本的著作。；信。"
+  },
+  {
+    "char": "布",
+    "pinyin": "bù",
+    "radical": "巾",
+    "strokes": 5,
+    "meaning": "棉、麻及棉型化学短纤维经纺纱后的织成物。；古代的一种钱币。"
+  },
+  {
+    "char": "复",
+    "pinyin": "fù",
+    "radical": "夂",
+    "strokes": 9,
+    "meaning": "回去，返。；回答，回报。"
+  },
+  {
+    "char": "容",
+    "pinyin": "róng",
+    "radical": "宀",
+    "strokes": 10,
+    "meaning": "包含，盛（ chéng ）。；对人度量大。"
+  },
+  {
+    "char": "儿",
+    "pinyin": "ér",
+    "radical": "儿",
+    "strokes": 2,
+    "meaning": "小孩子。；年轻的人（多指青年男子）。"
+  },
+  {
+    "char": "须",
+    "pinyin": "xū",
+    "radical": "页",
+    "strokes": 9,
+    "meaning": "必得，应当。；等待，停留。"
+  },
+  {
+    "char": "际",
+    "pinyin": "jì",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "交界或靠边的地方。；彼此之间。"
+  },
+  {
+    "char": "商",
+    "pinyin": "shāng",
+    "radical": "口",
+    "strokes": 11,
+    "meaning": "两个以上的人在一起计划、讨论。；买卖，生意。"
+  },
+  {
+    "char": "非",
+    "pinyin": "fēi",
+    "radical": "非",
+    "strokes": 8,
+    "meaning": "不，不是。；不对，过失。"
+  },
+  {
+    "char": "验",
+    "pinyin": "yàn",
+    "radical": "马",
+    "strokes": 10,
+    "meaning": "检查，察看。；效果，有效果。"
+  },
+  {
+    "char": "连",
+    "pinyin": "lián",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "相接。；带，加上。"
+  },
+  {
+    "char": "断",
+    "pinyin": "duàn",
+    "radical": "斤",
+    "strokes": 11,
+    "meaning": "长形的东西从中间分开。；不继续，禁绝。"
+  },
+  {
+    "char": "深",
+    "pinyin": "shēn",
+    "radical": "氵",
+    "strokes": 11,
+    "meaning": "从表面到底或从外面到里面距离大，与“ 浅 ”相对。；从表面到底的距离。"
+  },
+  {
+    "char": "难",
+    "pinyin": "nán",
+    "radical": "隹",
+    "strokes": 10,
+    "meaning": "不容易，做起来费事。；不大可能办到，使人感到困难。"
+  },
+  {
+    "char": "近",
+    "pinyin": "jìn",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "距离短，与“ 远 ”相对。；现在以前不久的时间。"
+  },
+  {
+    "char": "矿",
+    "pinyin": "kuàng",
+    "radical": "石",
+    "strokes": 8,
+    "meaning": "矿物，蕴藏在地层中的自然物质。；开采矿物的场所。"
+  },
+  {
+    "char": "千",
+    "pinyin": "qiān",
+    "radical": "十",
+    "strokes": 3,
+    "meaning": "数目，十个一百（在钞票和单据上常用大写“ 仟 ”代）。；喻极多。"
+  },
+  {
+    "char": "周",
+    "pinyin": "zhōu",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "圈子，环绕。；普遍、全面。"
+  },
+  {
+    "char": "委",
+    "pinyin": "wěi",
+    "radical": "女",
+    "strokes": 8,
+    "meaning": "任，派，把事交给人办。；抛弃，舍弃。"
+  },
+  {
+    "char": "素",
+    "pinyin": "sù",
+    "radical": "糸",
+    "strokes": 10,
+    "meaning": "本色，白色。；颜色单纯，不艳丽。"
+  },
+  {
+    "char": "技",
+    "pinyin": "jì",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "才能，手艺。"
+  },
+  {
+    "char": "备",
+    "pinyin": "bèi",
+    "radical": "夂",
+    "strokes": 8,
+    "meaning": "具备；完备。；预备；准备。"
+  },
+  {
+    "char": "半",
+    "pinyin": "bàn",
+    "radical": "十",
+    "strokes": 5,
+    "meaning": "二分之一。；不完全的。"
+  },
+  {
+    "char": "办",
+    "pinyin": "bàn",
+    "radical": "力",
+    "strokes": 4,
+    "meaning": "处理。；处分。"
+  },
+  {
+    "char": "青",
+    "pinyin": "qīng",
+    "radical": "青",
+    "strokes": 8,
+    "meaning": "深绿色或浅蓝色。；绿色的东西。"
+  },
+  {
+    "char": "省",
+    "pinyin": "shěng",
+    "radical": "目",
+    "strokes": 9,
+    "meaning": "地方行政区域。；节约，不费。"
+  },
+  {
+    "char": "列",
+    "pinyin": "liè",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "排成的行。；众多，各。"
+  },
+  {
+    "char": "习",
+    "pinyin": "xí",
+    "radical": "乙",
+    "strokes": 3,
+    "meaning": "学过后再温熟反复地学，使熟练。；学。"
+  },
+  {
+    "char": "响",
+    "pinyin": "xiǎng",
+    "radical": "口",
+    "strokes": 9,
+    "meaning": "声音。；发出声音。"
+  },
+  {
+    "char": "约",
+    "pinyin": "yuē",
+    "radical": "纟",
+    "strokes": 6,
+    "meaning": "绳子。；拘束，限制。"
+  },
+  {
+    "char": "支",
+    "pinyin": "zhī",
+    "radical": "支",
+    "strokes": 4,
+    "meaning": "撑持，伸出，竖起。；受得住。"
+  },
+  {
+    "char": "般",
+    "pinyin": "bān",
+    "radical": "舟",
+    "strokes": 10,
+    "meaning": "样，种，类。；同“"
+  },
+  {
+    "char": "史",
+    "pinyin": "shǐ",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "自然界和人类社会的发展过程，亦指记述、研究这些的文字和学科。；古代掌管记载史事的官。"
+  },
+  {
+    "char": "感",
+    "pinyin": "gǎn",
+    "radical": "心",
+    "strokes": 13,
+    "meaning": "觉出。；使在意识、情绪上起反应；因受刺激而引起的心理上的变化。"
+  },
+  {
+    "char": "劳",
+    "pinyin": "láo",
+    "radical": "力",
+    "strokes": 7,
+    "meaning": "人类创造物质或精神财富的活动。；辛苦，辛勤。"
+  },
+  {
+    "char": "便",
+    "pinyin": "biàn",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "顺利，没有困难或阻碍。；简单的，礼节上非正式的。"
+  },
+  {
+    "char": "团",
+    "pinyin": "tuán",
+    "radical": "囗",
+    "strokes": 6,
+    "meaning": "圆形。；结成球形的东西。"
+  },
+  {
+    "char": "往",
+    "pinyin": "wǎng",
+    "radical": "彳",
+    "strokes": 8,
+    "meaning": "去，到。；过去。"
+  },
+  {
+    "char": "酸",
+    "pinyin": "suān",
+    "radical": "酉",
+    "strokes": 14,
+    "meaning": "像醋的气味或味道。；化学上称能在水溶液中产生氢离子的化合物，分“无机酸”、“有机酸”两大类。"
+  },
+  {
+    "char": "历",
+    "pinyin": "lì",
+    "radical": "厂",
+    "strokes": 4,
+    "meaning": "经过。；经过了的。"
+  },
+  {
+    "char": "市",
+    "pinyin": "shì",
+    "radical": "巾",
+    "strokes": 5,
+    "meaning": "做买卖或做买卖的地方。；买。"
+  },
+  {
+    "char": "克",
+    "pinyin": "kè",
+    "radical": "十",
+    "strokes": 7,
+    "meaning": "能够。；战胜，攻下。"
+  },
+  {
+    "char": "何",
+    "pinyin": "hé",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "代词，表示疑问（①什么：～人？～事？②为什么：～必如此？③怎样：～如？如～？④怎么：～至如此？⑤哪里。；姓。"
+  },
+  {
+    "char": "除",
+    "pinyin": "chú",
+    "radical": "阝",
+    "strokes": 9,
+    "meaning": "去掉。；改变，变换。"
+  },
+  {
+    "char": "消",
+    "pinyin": "xiāo",
+    "radical": "氵",
+    "strokes": 10,
+    "meaning": "溶化，散失。；灭掉，除去。"
+  },
+  {
+    "char": "构",
+    "pinyin": "gòu",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "结成，组合，造。；作品。"
+  },
+  {
+    "char": "府",
+    "pinyin": "fǔ",
+    "radical": "广",
+    "strokes": 8,
+    "meaning": "储藏文书或财物的地方。；旧时封建贵族和官僚的主宅，泛指一般人的住宅。"
+  },
+  {
+    "char": "称",
+    "pinyin": "chēng",
+    "radical": "禾",
+    "strokes": 10,
+    "meaning": "量轻重。；叫，叫做。"
+  },
+  {
+    "char": "太",
+    "pinyin": "tài",
+    "radical": "大",
+    "strokes": 4,
+    "meaning": "过于。；极端，最。"
+  },
+  {
+    "char": "准",
+    "pinyin": "zhǔn",
+    "radical": "冫",
+    "strokes": 10,
+    "meaning": "允许，许可。；〈介〉依照，依据。"
+  },
+  {
+    "char": "精",
+    "pinyin": "jīng",
+    "radical": "米",
+    "strokes": 14,
+    "meaning": "上好的白米。；细密的，与“ 粗 ”相对。"
+  },
+  {
+    "char": "值",
+    "pinyin": "zhí",
+    "radical": "亻",
+    "strokes": 10,
+    "meaning": "价值，价钱。；物和价相当，引申有意义或有价值。"
+  },
+  {
+    "char": "号",
+    "pinyin": "hào",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "名称。；旧指名和字以外的别号。"
+  },
+  {
+    "char": "率",
+    "pinyin": "shuài",
+    "radical": "玄",
+    "strokes": 11,
+    "meaning": "带领。；轻易地，不细想，不慎重。"
+  },
+  {
+    "char": "族",
+    "pinyin": "zú",
+    "radical": "方",
+    "strokes": 11,
+    "meaning": "亲属，泛指同姓之亲。；指具有共同起源和共同遗传特征的人群。"
+  },
+  {
+    "char": "维",
+    "pinyin": "wéi",
+    "radical": "纟",
+    "strokes": 11,
+    "meaning": "系，连结。；保持。"
+  },
+  {
+    "char": "划",
+    "pinyin": "huá",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "用刀或其它东西把物件分开或从物件上面擦过。；用桨拨水使船行动。"
+  },
+  {
+    "char": "选",
+    "pinyin": "xuǎn",
+    "radical": "辶",
+    "strokes": 9,
+    "meaning": "挑拣，择。；用投票或举手等表决方式推举出代表或负责人。"
+  },
+  {
+    "char": "标",
+    "pinyin": "biāo",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "树木的末端，引申为表面的，非根本的。；记号。"
+  },
+  {
+    "char": "写",
+    "pinyin": "xiě",
+    "radical": "冖",
+    "strokes": 5,
+    "meaning": "用笔作字。；描摹，叙述。"
+  },
+  {
+    "char": "存",
+    "pinyin": "cún",
+    "radical": "子",
+    "strokes": 6,
+    "meaning": "东西在那里，人活着。；保留，留下。"
+  },
+  {
+    "char": "候",
+    "pinyin": "hòu",
+    "radical": "亻",
+    "strokes": 10,
+    "meaning": "等待。；看望，问好。"
+  },
+  {
+    "char": "毛",
+    "pinyin": "máo",
+    "radical": "毛",
+    "strokes": 4,
+    "meaning": "动植物的皮上所生的丝状物。；像毛的东西，指谷物或草。"
+  },
+  {
+    "char": "亲",
+    "pinyin": "qīn",
+    "radical": "立",
+    "strokes": 9,
+    "meaning": "有血统或夫妻关系的。；婚姻。"
+  },
+  {
+    "char": "快",
+    "pinyin": "kuài",
+    "radical": "忄",
+    "strokes": 7,
+    "meaning": "速度大，与“ 慢 ”相对。；赶紧，从速。"
+  },
+  {
+    "char": "效",
+    "pinyin": "xiào",
+    "radical": "攵",
+    "strokes": 10,
+    "meaning": "摹仿。；功用，成果。"
+  },
+  {
+    "char": "斯",
+    "pinyin": "sī",
+    "radical": "斤",
+    "strokes": 12,
+    "meaning": "这，这个，这里。；乃，就。"
+  },
+  {
+    "char": "院",
+    "pinyin": "yuàn",
+    "radical": "阝",
+    "strokes": 9,
+    "meaning": "围墙里房屋四周的空地。；某些机关、学校和公共场所名称。"
+  },
+  {
+    "char": "查",
+    "pinyin": "chá",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "考察。；同“"
+  },
+  {
+    "char": "江",
+    "pinyin": "jiāng",
+    "radical": "氵",
+    "strokes": 6,
+    "meaning": "大河的通称。；特指中国长江。"
+  },
+  {
+    "char": "型",
+    "pinyin": "xíng",
+    "radical": "土",
+    "strokes": 9,
+    "meaning": "铸造器物用的模子。；样式。"
+  },
+  {
+    "char": "眼",
+    "pinyin": "yǎn",
+    "radical": "目",
+    "strokes": 11,
+    "meaning": "人和动物的视觉器官。；见识，对事物的看法。"
+  },
+  {
+    "char": "王",
+    "pinyin": "wáng",
+    "radical": "王",
+    "strokes": 4,
+    "meaning": "古代一国君主的称号，现代有些国家仍用这种称号。；中国古代皇帝以下的最高爵位。"
+  },
+  {
+    "char": "按",
+    "pinyin": "àn",
+    "radical": "扌",
+    "strokes": 9,
+    "meaning": "用手或手指压。；止住。"
+  },
+  {
+    "char": "格",
+    "pinyin": "gé",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "划分成的空栏和框子。；法式，标准。"
+  },
+  {
+    "char": "养",
+    "pinyin": "yǎng",
+    "radical": "丷",
+    "strokes": 9,
+    "meaning": "抚育，供给生活品。；饲养动物，培植花草。"
+  },
+  {
+    "char": "易",
+    "pinyin": "yì",
+    "radical": "日",
+    "strokes": 8,
+    "meaning": "不费力，与“ 难 ”相对。；和悦。"
+  },
+  {
+    "char": "置",
+    "pinyin": "zhì",
+    "radical": "罒",
+    "strokes": 13,
+    "meaning": "放，摆，搁。；设立，设备。"
+  },
+  {
+    "char": "派",
+    "pinyin": "pài",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "水的支流。；一个系统的分支。"
+  },
+  {
+    "char": "层",
+    "pinyin": "céng",
+    "radical": "尸",
+    "strokes": 7,
+    "meaning": "重（ chóng ）。；重复地。"
+  },
+  {
+    "char": "片",
+    "pinyin": "piàn",
+    "radical": "片",
+    "strokes": 4,
+    "meaning": "平而薄的物体。；切削成薄的形状。"
+  },
+  {
+    "char": "始",
+    "pinyin": "shǐ",
+    "radical": "女",
+    "strokes": 8,
+    "meaning": "起头，最初，与“ 终 ”相对。；才，刚才。"
+  },
+  {
+    "char": "却",
+    "pinyin": "què",
+    "radical": "卩",
+    "strokes": 7,
+    "meaning": "退。；退还，不受。"
+  },
+  {
+    "char": "专",
+    "pinyin": "zhuān",
+    "radical": "一",
+    "strokes": 4,
+    "meaning": "单纯、独一、集中在一件事上。；独自掌握和占有。"
+  },
+  {
+    "char": "状",
+    "pinyin": "zhuàng",
+    "radical": "犬",
+    "strokes": 7,
+    "meaning": "形容，样子。；情况，情形。"
+  },
+  {
+    "char": "育",
+    "pinyin": "yù",
+    "radical": "月",
+    "strokes": 8,
+    "meaning": "生养。；养活。"
+  },
+  {
+    "char": "厂",
+    "pinyin": "chǎng",
+    "radical": "厂",
+    "strokes": 2,
+    "meaning": "工厂。；有空地可以存货或进行加工的地方。"
+  },
+  {
+    "char": "京",
+    "pinyin": "jīng",
+    "radical": "亠",
+    "strokes": 8,
+    "meaning": "国都（现特指中国首都北京）。；大。"
+  },
+  {
+    "char": "识",
+    "pinyin": "shí",
+    "radical": "讠",
+    "strokes": 7,
+    "meaning": "知道，认得，能辨别。；所知道的道理。"
+  },
+  {
+    "char": "适",
+    "pinyin": "shì",
+    "radical": "辶",
+    "strokes": 9,
+    "meaning": "切合，相合。；舒服。"
+  },
+  {
+    "char": "属",
+    "pinyin": "shǔ",
+    "radical": "尸",
+    "strokes": 12,
+    "meaning": "同一家族的。；类别。"
+  },
+  {
+    "char": "圆",
+    "pinyin": "yuán",
+    "radical": "囗",
+    "strokes": 10,
+    "meaning": "从中心点到周边任何一点的距离都相等的形。；完备，周全。"
+  },
+  {
+    "char": "包",
+    "pinyin": "bāo",
+    "radical": "勹",
+    "strokes": 5,
+    "meaning": "用纸、布或其他薄片把东西裹起来。；包好了的东西。"
+  },
+  {
+    "char": "火",
+    "pinyin": "huǒ",
+    "radical": "火",
+    "strokes": 4,
+    "meaning": "燃烧，物质燃烧时所发出的光和焰。；紧急。"
+  },
+  {
+    "char": "住",
+    "pinyin": "zhù",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "长期居留或短暂歇息。；停，止，歇下。"
+  },
+  {
+    "char": "调",
+    "pinyin": "tiáo",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "搭配均匀，配合适当。；使搭配均匀，使协调。"
+  },
+  {
+    "char": "满",
+    "pinyin": "mǎn",
+    "radical": "氵",
+    "strokes": 13,
+    "meaning": "全部充实，没有余地。；到了一定的限度。"
+  },
+  {
+    "char": "县",
+    "pinyin": "xiàn",
+    "radical": "厶",
+    "strokes": 7,
+    "meaning": "行政区划单位，旧时属于州、府、道，现由直辖市、地级市、自治州等领导。；姓"
+  },
+  {
+    "char": "局",
+    "pinyin": "jú",
+    "radical": "尸",
+    "strokes": 7,
+    "meaning": "部分。；机关及团体组织分工办事的单位。"
+  },
+  {
+    "char": "照",
+    "pinyin": "zhào",
+    "radical": "灬",
+    "strokes": 13,
+    "meaning": "光线射在物体上。；对着镜子或其他反光的东西看自己或其他人物的影像。"
+  },
+  {
+    "char": "参",
+    "pinyin": "cān",
+    "radical": "厶",
+    "strokes": 8,
+    "meaning": "加入在内。；相间，夹杂。"
+  },
+  {
+    "char": "红",
+    "pinyin": "hóng",
+    "radical": "纟",
+    "strokes": 6,
+    "meaning": "像鲜血的颜色。；象征顺利或受人宠信。"
+  },
+  {
+    "char": "细",
+    "pinyin": "xì",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "颗粒小的，与“ 粗 ”相对。；长条东西直径小的。"
+  },
+  {
+    "char": "引",
+    "pinyin": "yǐn",
+    "radical": "弓",
+    "strokes": 4,
+    "meaning": "拉，伸。；领，招来。"
+  },
+  {
+    "char": "听",
+    "pinyin": "tīng",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "用耳朵接受声音。；顺从，接受别人的意见。"
+  },
+  {
+    "char": "该",
+    "pinyin": "gāi",
+    "radical": "讠",
+    "strokes": 8,
+    "meaning": "应当。；那，着重指出前面说过的人或事物。"
+  },
+  {
+    "char": "铁",
+    "pinyin": "tiě",
+    "radical": "钅",
+    "strokes": 10,
+    "meaning": "一种金属元素，工业上用途极广，可以炼钢，可制各种器械，亦是生物体中不可缺少的物质。；形容坚硬。"
+  },
+  {
+    "char": "价",
+    "pinyin": "jià",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "商品所值的钱数。；商品之间相互比较和交换的基础。"
+  },
+  {
+    "char": "严",
+    "pinyin": "yán",
+    "radical": "一",
+    "strokes": 7,
+    "meaning": "紧密，没有空隙。；不放松，认真。"
+  },
+  {
+    "char": "首",
+    "pinyin": "shǒu",
+    "radical": "首",
+    "strokes": 9,
+    "meaning": "头，脑袋。；领导的人，带头的。"
+  },
+  {
+    "char": "底",
+    "pinyin": "dǐ",
+    "radical": "广",
+    "strokes": 8,
+    "meaning": "最下面的部分。；末了。"
+  },
+  {
+    "char": "液",
+    "pinyin": "yè",
+    "radical": "氵",
+    "strokes": 11,
+    "meaning": "能流动、有一定体积而没有一定形状的物质。；澄清。"
+  },
+  {
+    "char": "官",
+    "pinyin": "guān",
+    "radical": "宀",
+    "strokes": 8,
+    "meaning": "在政府担任职务的人。；属于国家的或公家的。"
+  },
+  {
+    "char": "德",
+    "pinyin": "dé",
+    "radical": "彳",
+    "strokes": 15,
+    "meaning": "人们共同生活及行为的准则和规范，品行，品质。；心意，信念。"
+  },
+  {
+    "char": "随",
+    "pinyin": "suí",
+    "radical": "阝",
+    "strokes": 11,
+    "meaning": "跟着。；顺从，任凭。"
+  },
+  {
+    "char": "病",
+    "pinyin": "bìng",
+    "radical": "疒",
+    "strokes": 10,
+    "meaning": "生物体发生不健康的现象。；缺点，错误。"
+  },
+  {
+    "char": "苏",
+    "pinyin": "sū",
+    "radical": "艹",
+    "strokes": 7,
+    "meaning": "植物名（“紫苏”或“白苏”的种子，称“苏子”）。；指须头下垂物。"
+  },
+  {
+    "char": "失",
+    "pinyin": "shī",
+    "radical": "大",
+    "strokes": 5,
+    "meaning": "丢。；违背。"
+  },
+  {
+    "char": "尔",
+    "pinyin": "ěr",
+    "radical": "小",
+    "strokes": 5,
+    "meaning": "你，你的。；如此。"
+  },
+  {
+    "char": "死",
+    "pinyin": "sǐ",
+    "radical": "歹",
+    "strokes": 6,
+    "meaning": "丧失生命，与“ 生 ”、“ 活 ”相对。；不顾生命。"
+  },
+  {
+    "char": "讲",
+    "pinyin": "jiǎng",
+    "radical": "讠",
+    "strokes": 6,
+    "meaning": "说，谈。；把事情和道理说出来。"
+  },
+  {
+    "char": "配",
+    "pinyin": "pèi",
+    "radical": "酉",
+    "strokes": 10,
+    "meaning": "两性结合。；相互分工合作。"
+  },
+  {
+    "char": "女",
+    "pinyin": "nǚ",
+    "radical": "女",
+    "strokes": 3,
+    "meaning": "女性，与“ 男 ”相对。古代以未婚的为“女”，已婚的为“ 妇 ”。现通称“妇女”。；女儿。"
+  },
+  {
+    "char": "黄",
+    "pinyin": "huáng",
+    "radical": "黄",
+    "strokes": 11,
+    "meaning": "像金子或向日葵花的颜色。；指黄金。"
+  },
+  {
+    "char": "推",
+    "pinyin": "tuī",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "手抵物体向外或向前用力使物移动。；使用工具向前移动进行工作。"
+  },
+  {
+    "char": "显",
+    "pinyin": "xiǎn",
+    "radical": "日",
+    "strokes": 9,
+    "meaning": "露在外面容易看出来。；表现，露出。"
+  },
+  {
+    "char": "谈",
+    "pinyin": "tán",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "说，对话。；言论，听说的话。"
+  },
+  {
+    "char": "罪",
+    "pinyin": "zuì",
+    "radical": "罒",
+    "strokes": 13,
+    "meaning": "犯法的行为。；过失，把过失归到某人身上。"
+  },
+  {
+    "char": "神",
+    "pinyin": "shén",
+    "radical": "礻",
+    "strokes": 9,
+    "meaning": "迷信的人称天地万物的创造者和所崇拜的人死后的精灵。；不可思议的，特别希奇的。"
+  },
+  {
+    "char": "艺",
+    "pinyin": "yì",
+    "radical": "艹",
+    "strokes": 4,
+    "meaning": "才能，技能，技术。；种植。"
+  },
+  {
+    "char": "呢",
+    "pinyin": "ní",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "一种毛织物。；助词，用在句末（①表示疑问，如“你干什么～？”②表示确定的语气，如“他没来～”。③表示动作正在进行，如“我正吃饭～”。④使句子略停顿一下，如“今年～，比去年收成好”）。"
+  },
+  {
+    "char": "席",
+    "pinyin": "xí",
+    "radical": "巾",
+    "strokes": 10,
+    "meaning": "用草或苇子编成的成片的东西，古人用以坐、卧，现通常用来铺床或炕等。；座位。"
+  },
+  {
+    "char": "含",
+    "pinyin": "hán",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "衔在嘴里，不吐出也不咽下。；藏在里面，包容在里面。"
+  },
+  {
+    "char": "企",
+    "pinyin": "qǐ",
+    "radical": "人",
+    "strokes": 6,
+    "meaning": "踮着脚看，今用为盼望的意思。；开启。"
+  },
+  {
+    "char": "望",
+    "pinyin": "wàng",
+    "radical": "月",
+    "strokes": 11,
+    "meaning": "看，往远处看。；拜访。"
+  },
+  {
+    "char": "密",
+    "pinyin": "mì",
+    "radical": "宀",
+    "strokes": 11,
+    "meaning": "稠，空隙小，与“ 稀 ”、“ 疏 ”相对。；关系近，感情好。"
+  },
+  {
+    "char": "批",
+    "pinyin": "pī",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "用手掌打。；刮。"
+  },
+  {
+    "char": "营",
+    "pinyin": "yíng",
+    "radical": "艹",
+    "strokes": 11,
+    "meaning": "军队驻扎的地方，借指按编制集体生活的地方。；军队的编制单位，连的上一级。"
+  },
+  {
+    "char": "项",
+    "pinyin": "xiàng",
+    "radical": "页",
+    "strokes": 9,
+    "meaning": "颈的后部，泛指脖子。；量词，分类的条目，。"
+  },
+  {
+    "char": "防",
+    "pinyin": "fáng",
+    "radical": "阝",
+    "strokes": 6,
+    "meaning": "戒备，预先作好应急的准备。；守卫。"
+  },
+  {
+    "char": "举",
+    "pinyin": "jǔ",
+    "radical": "丶",
+    "strokes": 9,
+    "meaning": "向上抬，向上托。；动作行为。"
+  },
+  {
+    "char": "球",
+    "pinyin": "qiú",
+    "radical": "王",
+    "strokes": 11,
+    "meaning": "圆形的立体物。；指球形的体育用品，球类运动。"
+  },
+  {
+    "char": "英",
+    "pinyin": "yīng",
+    "radical": "艹",
+    "strokes": 8,
+    "meaning": "花。；才能出众，才能出众的人。"
+  },
+  {
+    "char": "氧",
+    "pinyin": "yǎng",
+    "radical": "气",
+    "strokes": 10,
+    "meaning": "一种气体元素，无色、无味、无臭。氧在冶金工业、化学工业中用途很广，也是人和动、植物呼吸所必需的气体。"
+  },
+  {
+    "char": "势",
+    "pinyin": "shì",
+    "radical": "力",
+    "strokes": 8,
+    "meaning": "权力，威力。；表现出来的情况，样子。"
+  },
+  {
+    "char": "告",
+    "pinyin": "gào",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "说给别人，通知。；向行政司法机关检举、控诉。"
+  },
+  {
+    "char": "李",
+    "pinyin": "lǐ",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "落叶小乔木，果实称“李子”，熟时呈黄色或紫红色，可食。；姓。"
+  },
+  {
+    "char": "台",
+    "pinyin": "tái",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "高平的建筑物。；像台的东西，器物的座子。"
+  },
+  {
+    "char": "落",
+    "pinyin": "là",
+    "radical": "艹",
+    "strokes": 12,
+    "meaning": "丢下，遗漏。；把东西放在一个地方，忘记拿走。"
+  },
+  {
+    "char": "木",
+    "pinyin": "mù",
+    "radical": "木",
+    "strokes": 4,
+    "meaning": "树类植物的通称。；木料、木制品。"
+  },
+  {
+    "char": "帮",
+    "pinyin": "bāng",
+    "radical": "巾",
+    "strokes": 9,
+    "meaning": "辅助。；群，伙。"
+  },
+  {
+    "char": "轮",
+    "pinyin": "lún",
+    "radical": "车",
+    "strokes": 8,
+    "meaning": "安在车轴上可以转动使车行进的圆形的东西（亦称“车轱辘”）。；安在机器上能旋转并促使机器动作的东西。"
+  },
+  {
+    "char": "破",
+    "pinyin": "pò",
+    "radical": "石",
+    "strokes": 10,
+    "meaning": "碎，不完整。；分裂。"
+  },
+  {
+    "char": "亚",
+    "pinyin": "yà",
+    "radical": "二",
+    "strokes": 6,
+    "meaning": "较差。；次一等。"
+  },
+  {
+    "char": "师",
+    "pinyin": "shī",
+    "radical": "巾",
+    "strokes": 6,
+    "meaning": "教人的人。；擅长某种技术的人。"
+  },
+  {
+    "char": "围",
+    "pinyin": "wéi",
+    "radical": "囗",
+    "strokes": 7,
+    "meaning": "环绕，四周拦挡起来。；圈起来作拦阻或遮挡的东西。"
+  },
+  {
+    "char": "注",
+    "pinyin": "zhù",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "灌进去。；（精神、力量）集中在一点。"
+  },
+  {
+    "char": "远",
+    "pinyin": "yuǎn",
+    "radical": "辶",
+    "strokes": 7,
+    "meaning": "距离长，与“ 近 ”相对。；时间长。"
+  },
+  {
+    "char": "字",
+    "pinyin": "zì",
+    "radical": "子",
+    "strokes": 6,
+    "meaning": "用来记录语言的符号。；文字的不同形式，书法的派别。"
+  },
+  {
+    "char": "材",
+    "pinyin": "cái",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "木料，泛指一切原料或资料。；能力，资质。"
+  },
+  {
+    "char": "排",
+    "pinyin": "pái",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "除去，推开。；摆成行列。"
+  },
+  {
+    "char": "供",
+    "pinyin": "gōng",
+    "radical": "亻",
+    "strokes": 8,
+    "meaning": "准备着东西给需要的人应用。；奉献。"
+  },
+  {
+    "char": "河",
+    "pinyin": "hé",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "水道的通称。；特指中国黄河。"
+  },
+  {
+    "char": "态",
+    "pinyin": "tài",
+    "radical": "心",
+    "strokes": 8,
+    "meaning": "形状，样。；一种语法范畴，多表明句子的主语和动词之间关系。"
+  },
+  {
+    "char": "封",
+    "pinyin": "fēng",
+    "radical": "寸",
+    "strokes": 9,
+    "meaning": "密闭，使跟外面隔绝。；用来装信、钱等物的纸套。"
+  },
+  {
+    "char": "另",
+    "pinyin": "lìng",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "别的，以外。"
+  },
+  {
+    "char": "施",
+    "pinyin": "shī",
+    "radical": "方",
+    "strokes": 9,
+    "meaning": "实行。；用上，加工。"
+  },
+  {
+    "char": "减",
+    "pinyin": "jiǎn",
+    "radical": "冫",
+    "strokes": 11,
+    "meaning": "由原有数量中去掉一部分。；降低程度，衰退。"
+  },
+  {
+    "char": "树",
+    "pinyin": "shù",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "木本植物的通称。；种植，培育。"
+  },
+  {
+    "char": "溶",
+    "pinyin": "róng",
+    "radical": "氵",
+    "strokes": 13,
+    "meaning": "〔～～〕①形容宽广；②形容水流动；③形容月色荡漾。；在水中或其他液体中化开。"
+  },
+  {
+    "char": "怎",
+    "pinyin": "zěn",
+    "radical": "心",
+    "strokes": 9,
+    "meaning": "疑问词，如何。"
+  },
+  {
+    "char": "止",
+    "pinyin": "zhǐ",
+    "radical": "止",
+    "strokes": 4,
+    "meaning": "停住不动。；拦阻，使停住。"
+  },
+  {
+    "char": "案",
+    "pinyin": "àn",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "长形的桌子或架起来代替桌子用的长木板。；提出计划、方法和建议的文件或记录。"
+  },
+  {
+    "char": "言",
+    "pinyin": "yán",
+    "radical": "言",
+    "strokes": 7,
+    "meaning": "讲，说。；说的话。"
+  },
+  {
+    "char": "士",
+    "pinyin": "shì",
+    "radical": "士",
+    "strokes": 3,
+    "meaning": "古代统治阶级中次于卿大夫的一个阶层。；旧时指读书人。"
+  },
+  {
+    "char": "均",
+    "pinyin": "jūn",
+    "radical": "土",
+    "strokes": 7,
+    "meaning": "平，匀，引申为调和。；皆，都，老少～安。"
+  },
+  {
+    "char": "武",
+    "pinyin": "wǔ",
+    "radical": "止",
+    "strokes": 8,
+    "meaning": "关于军事或技击的，与“ 文 ”相对。；勇猛，猛烈。"
+  },
+  {
+    "char": "固",
+    "pinyin": "gù",
+    "radical": "囗",
+    "strokes": 8,
+    "meaning": "结实，牢靠。；坚定，不变动。"
+  },
+  {
+    "char": "叶",
+    "pinyin": "yè",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "植物的营养器官之一。；像叶子的。"
+  },
+  {
+    "char": "鱼",
+    "pinyin": "yú",
+    "radical": "鱼",
+    "strokes": 8,
+    "meaning": "脊椎动物的一类，生活在水中，一般有鳞和鳍，用鳃呼吸，冷血。；姓。"
+  },
+  {
+    "char": "波",
+    "pinyin": "bō",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "水面振荡起伏的运动。；物理学上指振动在物质中的传播能量递进的一种形式。"
+  },
+  {
+    "char": "视",
+    "pinyin": "shì",
+    "radical": "见",
+    "strokes": 8,
+    "meaning": "看。；亲临某事。"
+  },
+  {
+    "char": "仅",
+    "pinyin": "jǐn",
+    "radical": "亻",
+    "strokes": 4,
+    "meaning": "不过，才。；将近，几乎。"
+  },
+  {
+    "char": "费",
+    "pinyin": "fèi",
+    "radical": "贝",
+    "strokes": 9,
+    "meaning": "用钱财。；用，消耗。"
+  },
+  {
+    "char": "紧",
+    "pinyin": "jǐn",
+    "radical": "糸",
+    "strokes": 10,
+    "meaning": "密切合拢，与“ 松 ”相对。；靠得极近。"
+  },
+  {
+    "char": "爱",
+    "pinyin": "ài",
+    "radical": "爫",
+    "strokes": 10,
+    "meaning": "对人或事有深挚的感情。；喜好（ hào ）。"
+  },
+  {
+    "char": "左",
+    "pinyin": "zuǒ",
+    "radical": "工",
+    "strokes": 5,
+    "meaning": "面向南时，东的一边，与“ 右 ”相对。；地理上指东方。"
+  },
+  {
+    "char": "章",
+    "pinyin": "zhāng",
+    "radical": "立",
+    "strokes": 11,
+    "meaning": "歌曲诗文的段落。；条目，规程。"
+  },
+  {
+    "char": "早",
+    "pinyin": "zǎo",
+    "radical": "日",
+    "strokes": 6,
+    "meaning": "太阳出来的时候。；时间靠前，有一定的时间以前。"
+  },
+  {
+    "char": "朝",
+    "pinyin": "zhāo",
+    "radical": "月",
+    "strokes": 12,
+    "meaning": "早晨。；日，天。"
+  },
+  {
+    "char": "害",
+    "pinyin": "hài",
+    "radical": "宀",
+    "strokes": 10,
+    "meaning": "有损的，与“ 益 ”相对。；引起灾难的人或事物，坏处。"
+  },
+  {
+    "char": "续",
+    "pinyin": "xù",
+    "radical": "纟",
+    "strokes": 11,
+    "meaning": "连接，接下去。；在原有的上面再加。"
+  },
+  {
+    "char": "轻",
+    "pinyin": "qīng",
+    "radical": "车",
+    "strokes": 9,
+    "meaning": "分量小，与“重（ zhòng ）”相对。；程度浅，数量少。"
+  },
+  {
+    "char": "服",
+    "pinyin": "fú",
+    "radical": "月",
+    "strokes": 8,
+    "meaning": "衣裳。；穿衣裳。"
+  },
+  {
+    "char": "试",
+    "pinyin": "shì",
+    "radical": "讠",
+    "strokes": 8,
+    "meaning": "按照预定的想法非正式地做。；考，测验。"
+  },
+  {
+    "char": "食",
+    "pinyin": "shí",
+    "radical": "飠",
+    "strokes": 9,
+    "meaning": "吃。；吃的东西。"
+  },
+  {
+    "char": "充",
+    "pinyin": "chōng",
+    "radical": "亠",
+    "strokes": 6,
+    "meaning": "满、足。；填满，装满。"
+  },
+  {
+    "char": "兵",
+    "pinyin": "bīng",
+    "radical": "八",
+    "strokes": 7,
+    "meaning": "武器。；战士，军队。"
+  },
+  {
+    "char": "源",
+    "pinyin": "yuán",
+    "radical": "氵",
+    "strokes": 13,
+    "meaning": "水流所从出的地方。；事物的根由。"
+  },
+  {
+    "char": "判",
+    "pinyin": "pàn",
+    "radical": "刂",
+    "strokes": 7,
+    "meaning": "区别，分辨，断定。；分开，截然不同。"
+  },
+  {
+    "char": "护",
+    "pinyin": "hù",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "使不受侵犯和损害。；救助。"
+  },
+  {
+    "char": "司",
+    "pinyin": "sī",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "主管，操作。；官署名称。"
+  },
+  {
+    "char": "足",
+    "pinyin": "zú",
+    "radical": "足",
+    "strokes": 7,
+    "meaning": "脚。；器物下部的支撑部分。"
+  },
+  {
+    "char": "某",
+    "pinyin": "mǒu",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "代替不明确指出的人、地、事、物等。；自称（代替“ 我 ”或名字）。"
+  },
+  {
+    "char": "练",
+    "pinyin": "liàn",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "白绢。；把生丝、麻或布帛煮熟，使柔软洁白。"
+  },
+  {
+    "char": "差",
+    "pinyin": "chà",
+    "radical": "工",
+    "strokes": 9,
+    "meaning": "错误。；不相当，不相合。"
+  },
+  {
+    "char": "致",
+    "pinyin": "zhì",
+    "radical": "至",
+    "strokes": 10,
+    "meaning": "送给，给予。；招引，使达到。"
+  },
+  {
+    "char": "板",
+    "pinyin": "bǎn",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "成片的较硬的物体。；演奏民族音乐或戏曲时打节拍的乐器，又指歌唱的节奏。"
+  },
+  {
+    "char": "田",
+    "pinyin": "tián",
+    "radical": "田",
+    "strokes": 5,
+    "meaning": "种植农作物的土地。；和农业有关的。"
+  },
+  {
+    "char": "降",
+    "pinyin": "jiàng",
+    "radical": "阝",
+    "strokes": 8,
+    "meaning": "下落，落下。；减低，贬抑。"
+  },
+  {
+    "char": "黑",
+    "pinyin": "hēi",
+    "radical": "黑",
+    "strokes": 12,
+    "meaning": "像墨和煤那样的颜色，与“ 白 ”相对。；暗，光线不足。"
+  },
+  {
+    "char": "犯",
+    "pinyin": "fàn",
+    "radical": "犭",
+    "strokes": 5,
+    "meaning": "抵触，违反。；违反法律的人，有罪的人。"
+  },
+  {
+    "char": "负",
+    "pinyin": "fù",
+    "radical": "贝",
+    "strokes": 6,
+    "meaning": "驮，背（ bèi ）。；担任。"
+  },
+  {
+    "char": "击",
+    "pinyin": "jī",
+    "radical": "凵",
+    "strokes": 5,
+    "meaning": "敲打，或做类似敲打的动作。；攻打。"
+  },
+  {
+    "char": "范",
+    "pinyin": "fàn",
+    "radical": "艹",
+    "strokes": 8,
+    "meaning": "模（mú）子。；榜样。"
+  },
+  {
+    "char": "继",
+    "pinyin": "jì",
+    "radical": "纟",
+    "strokes": 10,
+    "meaning": "连续，接着。"
+  },
+  {
+    "char": "兴",
+    "pinyin": "xīng",
+    "radical": "八",
+    "strokes": 6,
+    "meaning": "举办，发动。；起来。"
+  },
+  {
+    "char": "似",
+    "pinyin": "sì",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "相类，像。；好像，表示不确定。"
+  },
+  {
+    "char": "余",
+    "pinyin": "yú",
+    "radical": "人",
+    "strokes": 7,
+    "meaning": "文言代词，我。；剩下来的，多出来的。"
+  },
+  {
+    "char": "坚",
+    "pinyin": "jiān",
+    "radical": "土",
+    "strokes": 7,
+    "meaning": "牢固，结实，硬。；不动摇，不改变。"
+  },
+  {
+    "char": "曲",
+    "pinyin": "qū",
+    "radical": "曰",
+    "strokes": 6,
+    "meaning": "弯转，与“ 直 ”相对。；不公正，不合理。"
+  },
+  {
+    "char": "输",
+    "pinyin": "shū",
+    "radical": "车",
+    "strokes": 13,
+    "meaning": "从一个地方运送到另一个地方。；送给，捐献。"
+  },
+  {
+    "char": "修",
+    "pinyin": "xiū",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "装饰，使完美。；整治，恢复完美。"
+  },
+  {
+    "char": "故",
+    "pinyin": "gù",
+    "radical": "攵",
+    "strokes": 9,
+    "meaning": "意外的事情。；原因。"
+  },
+  {
+    "char": "城",
+    "pinyin": "chéng",
+    "radical": "土",
+    "strokes": 9,
+    "meaning": "围绕都市的高墙。；都市。"
+  },
+  {
+    "char": "夫",
+    "pinyin": "fū",
+    "radical": "大",
+    "strokes": 4,
+    "meaning": "旧时称成年男子。；旧时称服劳役的人。"
+  },
+  {
+    "char": "够",
+    "pinyin": "gòu",
+    "radical": "夕",
+    "strokes": 11,
+    "meaning": "满足一定的限度。；腻，厌烦。"
+  },
+  {
+    "char": "送",
+    "pinyin": "sòng",
+    "radical": "辶",
+    "strokes": 9,
+    "meaning": "把东西从甲地运到乙地。；赠给。"
+  },
+  {
+    "char": "笔",
+    "pinyin": "bǐ",
+    "radical": "毛",
+    "strokes": 10,
+    "meaning": "写字、画图的工具。；组成汉字的点、横、直、撇、捺等。"
+  },
+  {
+    "char": "船",
+    "pinyin": "chuán",
+    "radical": "舟",
+    "strokes": 11,
+    "meaning": "水上的主要交通工具，也用于航天领域。"
+  },
+  {
+    "char": "占",
+    "pinyin": "zhān",
+    "radical": "卜",
+    "strokes": 5,
+    "meaning": "迷信的人用铜钱或牙牌等判断吉凶。；姓。"
+  },
+  {
+    "char": "右",
+    "pinyin": "yòu",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "面向南时，西的一边，与“ 左 ”相对。；地理上指西方。"
+  },
+  {
+    "char": "财",
+    "pinyin": "cái",
+    "radical": "贝",
+    "strokes": 7,
+    "meaning": "金钱和物资。"
+  },
+  {
+    "char": "吃",
+    "pinyin": "chī",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "把东西送进口中咽下，或依靠某种事物生活。；消灭（多用于军事、棋奕）。"
+  },
+  {
+    "char": "富",
+    "pinyin": "fù",
+    "radical": "宀",
+    "strokes": 12,
+    "meaning": "财产、财物多。；充裕，充足。"
+  },
+  {
+    "char": "春",
+    "pinyin": "chūn",
+    "radical": "日",
+    "strokes": 9,
+    "meaning": "一年的第一季。；两性相求的欲望。"
+  },
+  {
+    "char": "职",
+    "pinyin": "zhí",
+    "radical": "耳",
+    "strokes": 11,
+    "meaning": "职务，分（ fèn ）内应做的事。；职位，执行事务所处的一定地位。"
+  },
+  {
+    "char": "觉",
+    "pinyin": "jué",
+    "radical": "见",
+    "strokes": 9,
+    "meaning": "人或动物的器官受刺激后对事物的感受辨别。；睡醒；醒悟。"
+  },
+  {
+    "char": "汉",
+    "pinyin": "hàn",
+    "radical": "氵",
+    "strokes": 5,
+    "meaning": "水名。汉水，又称汉江，源出陕西省西南部，流经陕西省、湖北省，在武汉市入长江。；天河。"
+  },
+  {
+    "char": "画",
+    "pinyin": "huà",
+    "radical": "田",
+    "strokes": 8,
+    "meaning": "绘图。；图像。"
+  },
+  {
+    "char": "功",
+    "pinyin": "gōng",
+    "radical": "力",
+    "strokes": 5,
+    "meaning": "劳绩，成绩，与“ 过 ”相对。；成就，成效。"
+  },
+  {
+    "char": "巴",
+    "pinyin": "bā",
+    "radical": "巳",
+    "strokes": 4,
+    "meaning": "粘结着的东西。；粘贴，依附在别的东西上。"
+  },
+  {
+    "char": "跟",
+    "pinyin": "gēn",
+    "radical": "足",
+    "strokes": 13,
+    "meaning": "脚的后部，踵。；鞋袜的后部。"
+  },
+  {
+    "char": "虽",
+    "pinyin": "suī",
+    "radical": "虫",
+    "strokes": 9,
+    "meaning": "连词，把意思推开一层，表示“即使”或是“纵然”的意思，后面多有“可是”、“但是”相应。"
+  },
+  {
+    "char": "杂",
+    "pinyin": "zá",
+    "radical": "木",
+    "strokes": 6,
+    "meaning": "多种多样的，不单纯的。；混合。"
+  },
+  {
+    "char": "飞",
+    "pinyin": "fēi",
+    "radical": "飞",
+    "strokes": 3,
+    "meaning": "鸟类或虫类等用翅膀在空中往来活动。；在空中运动。"
+  },
+  {
+    "char": "检",
+    "pinyin": "jiǎn",
+    "radical": "木",
+    "strokes": 11,
+    "meaning": "查。；注意约束（言行）。"
+  },
+  {
+    "char": "吸",
+    "pinyin": "xī",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "从口或鼻把气引入体内。；引取。"
+  },
+  {
+    "char": "助",
+    "pinyin": "zhù",
+    "radical": "力",
+    "strokes": 7,
+    "meaning": "帮助协同，辅佐。；相传为殷代的租赋制度。"
+  },
+  {
+    "char": "升",
+    "pinyin": "shēng",
+    "radical": "十",
+    "strokes": 4,
+    "meaning": "容量单位。；量粮食的器具。"
+  },
+  {
+    "char": "阳",
+    "pinyin": "yáng",
+    "radical": "阝",
+    "strokes": 6,
+    "meaning": "明亮。；中国古代哲学认为宇宙中通贯所有物质的两大对立面之一，与“ 阴 ”相对：一阴一～谓之道。阴～二气。图形：⚊(U+268A)。"
+  },
+  {
+    "char": "互",
+    "pinyin": "hù",
+    "radical": "二",
+    "strokes": 4,
+    "meaning": "副詞。彼此。"
+  },
+  {
+    "char": "初",
+    "pinyin": "chū",
+    "radical": "刀",
+    "strokes": 7,
+    "meaning": "开始时，开始的部分。；原来的，原来的情况。"
+  },
+  {
+    "char": "创",
+    "pinyin": "chuàng",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "开始，开始做。；独特的。"
+  },
+  {
+    "char": "抗",
+    "pinyin": "kàng",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "抵御。；拒绝。"
+  },
+  {
+    "char": "考",
+    "pinyin": "kǎo",
+    "radical": "耂",
+    "strokes": 6,
+    "meaning": "试验，测验。；检查，查核。"
+  },
+  {
+    "char": "投",
+    "pinyin": "tóu",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "抛，掷，扔（多指有目标的）。；跳进去。"
+  },
+  {
+    "char": "坏",
+    "pinyin": "huài",
+    "radical": "土",
+    "strokes": 7,
+    "meaning": "不好的；恶劣的，与“好”相对。；东西受了损伤，被毁。"
+  },
+  {
+    "char": "策",
+    "pinyin": "cè",
+    "radical": "竹",
+    "strokes": 12,
+    "meaning": "古代的一种马鞭子，头上有尖刺。；鞭打。"
+  },
+  {
+    "char": "古",
+    "pinyin": "gǔ",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "时代久远的，过去的，与“ 今 ”相对。；古体诗的简称。"
+  },
+  {
+    "char": "径",
+    "pinyin": "jìng",
+    "radical": "彳",
+    "strokes": 8,
+    "meaning": "小路；亦指道路，方法。；直，直捷了当。"
+  },
+  {
+    "char": "换",
+    "pinyin": "huàn",
+    "radical": "扌",
+    "strokes": 10,
+    "meaning": "给人东西同时从他那里取得别的东西。；更改，变。"
+  },
+  {
+    "char": "未",
+    "pinyin": "wèi",
+    "radical": "木",
+    "strokes": 5,
+    "meaning": "不，不曾，没有。；地支的第八位，属羊。"
+  },
+  {
+    "char": "跑",
+    "pinyin": "pǎo",
+    "radical": "足",
+    "strokes": 12,
+    "meaning": "奔，两脚交互向前迅速跃进。；很快地移动。"
+  },
+  {
+    "char": "留",
+    "pinyin": "liú",
+    "radical": "田",
+    "strokes": 10,
+    "meaning": "停止在某一个地方。；注意力放在上面。"
+  },
+  {
+    "char": "钢",
+    "pinyin": "gāng",
+    "radical": "钅",
+    "strokes": 9,
+    "meaning": "经过精炼，不含磷砂等杂质的铁，含碳0.15～1.7％，比熟铁更坚硬更富于弹性，是工业上极其重要的原料。；把刀在布、皮、石、或缸沿上用力摩擦几下，使锋利些。"
+  },
+  {
+    "char": "曾",
+    "pinyin": "zēng",
+    "radical": "曰",
+    "strokes": 12,
+    "meaning": "指与自己中间隔两代的亲属。；同“"
+  },
+  {
+    "char": "端",
+    "pinyin": "duān",
+    "radical": "立",
+    "strokes": 14,
+    "meaning": "正，不歪斜。；正派，正直。"
+  },
+  {
+    "char": "责",
+    "pinyin": "zé",
+    "radical": "贝",
+    "strokes": 8,
+    "meaning": "责任，分（fèn）内应做的事。；要求。"
+  },
+  {
+    "char": "站",
+    "pinyin": "zhàn",
+    "radical": "立",
+    "strokes": 10,
+    "meaning": "立，久立。；停。"
+  },
+  {
+    "char": "简",
+    "pinyin": "jiǎn",
+    "radical": "竹",
+    "strokes": 13,
+    "meaning": "古代用来写字的竹板。；书信。"
+  },
+  {
+    "char": "述",
+    "pinyin": "shù",
+    "radical": "辶",
+    "strokes": 8,
+    "meaning": "讲话，陈说，叙～。～评。描～。论～。综～。～职。～而不作。；修纂。"
+  },
+  {
+    "char": "钱",
+    "pinyin": "qián",
+    "radical": "钅",
+    "strokes": 10,
+    "meaning": "货币。；费用。"
+  },
+  {
+    "char": "副",
+    "pinyin": "fù",
+    "radical": "刂",
+    "strokes": 11,
+    "meaning": "第二位的，辅助的，区别于“ 正 ”、“ 主 ”。；附带的，次要的。"
+  },
+  {
+    "char": "尽",
+    "pinyin": "jìn",
+    "radical": "尸",
+    "strokes": 6,
+    "meaning": "完毕。；达到极端。"
+  },
+  {
+    "char": "帝",
+    "pinyin": "dì",
+    "radical": "巾",
+    "strokes": 9,
+    "meaning": "宗教徒或神话中称宇宙的创造者和主宰者。；君主。"
+  },
+  {
+    "char": "射",
+    "pinyin": "shè",
+    "radical": "寸",
+    "strokes": 10,
+    "meaning": "放箭。；用推力或弹力送出子弹等。"
+  },
+  {
+    "char": "草",
+    "pinyin": "cǎo",
+    "radical": "艹",
+    "strokes": 9,
+    "meaning": "对高等植物中除了树木、庄稼、蔬菜以外的茎干柔软的植物的统称；广义指茎干比较柔软的植物，包括庄稼和蔬菜。；特指用作燃料、饲料的稻麦之类的茎叶。"
+  },
+  {
+    "char": "冲",
+    "pinyin": "chōng",
+    "radical": "冫",
+    "strokes": 6,
+    "meaning": "用水或酒浇注，水撞击。；向上钻，直上。"
+  },
+  {
+    "char": "承",
+    "pinyin": "chéng",
+    "radical": "乙",
+    "strokes": 8,
+    "meaning": "在下面接受，托着。；担当，应允。"
+  },
+  {
+    "char": "独",
+    "pinyin": "dú",
+    "radical": "犭",
+    "strokes": 9,
+    "meaning": "单一，只有一个。；老而无子。"
+  },
+  {
+    "char": "令",
+    "pinyin": "líng",
+    "radical": "人",
+    "strokes": 5,
+    "meaning": "〔～狐〕①古地名，在今山西省临猗县一带；②复姓。；量词，印刷用的原张平版纸五百张为一令。"
+  },
+  {
+    "char": "限",
+    "pinyin": "xiàn",
+    "radical": "阝",
+    "strokes": 8,
+    "meaning": "指定的范围。；指定范围。"
+  },
+  {
+    "char": "阿",
+    "pinyin": "ā",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "加在称呼上的词头。；迎合，偏袒。"
+  },
+  {
+    "char": "宣",
+    "pinyin": "xuān",
+    "radical": "宀",
+    "strokes": 9,
+    "meaning": "公开说出，散布。；疏导。"
+  },
+  {
+    "char": "环",
+    "pinyin": "huán",
+    "radical": "王",
+    "strokes": 8,
+    "meaning": "中央有孔的圆形佩玉。；圈形的东西。"
+  },
+  {
+    "char": "双",
+    "pinyin": "shuāng",
+    "radical": "又",
+    "strokes": 4,
+    "meaning": "两个，一对。；偶，与“ 单 ”相对。"
+  },
+  {
+    "char": "请",
+    "pinyin": "qǐng",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "求。；敬辞，用于希望对方做某事。"
+  },
+  {
+    "char": "超",
+    "pinyin": "chāo",
+    "radical": "走",
+    "strokes": 12,
+    "meaning": "越过，高出。；〈书〉跳上，跨过。"
+  },
+  {
+    "char": "微",
+    "pinyin": "wēi",
+    "radical": "彳",
+    "strokes": 13,
+    "meaning": "小，细小。；少；稍。"
+  },
+  {
+    "char": "让",
+    "pinyin": "ràng",
+    "radical": "讠",
+    "strokes": 5,
+    "meaning": "不争，尽（ jǐn ）着旁人。；请。"
+  },
+  {
+    "char": "控",
+    "pinyin": "kòng",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "告状，指出罪恶。；节制，驾驭。"
+  },
+  {
+    "char": "州",
+    "pinyin": "zhōu",
+    "radical": "川",
+    "strokes": 6,
+    "meaning": "古代的一种行政区划，所辖地区的大小历代不同（后多用于地名）。；中国一种民族自治行政区划。"
+  },
+  {
+    "char": "良",
+    "pinyin": "liáng",
+    "radical": "艮",
+    "strokes": 7,
+    "meaning": "好。；善良的人。"
+  },
+  {
+    "char": "轴",
+    "pinyin": "zhóu",
+    "radical": "车",
+    "strokes": 9,
+    "meaning": "穿在轮子中间的圆柱形物件。；像车轴的用来卷绕东西的圆柱形器物。"
+  },
+  {
+    "char": "找",
+    "pinyin": "zhǎo",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "寻求，想要得到。；退回，补足。"
+  },
+  {
+    "char": "否",
+    "pinyin": "fǒu",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "表示不同意，不认可。；不，用在表示疑问的词句里。"
+  },
+  {
+    "char": "纪",
+    "pinyin": "jì",
+    "radical": "纟",
+    "strokes": 6,
+    "meaning": "记载。；记年代的方式。"
+  },
+  {
+    "char": "益",
+    "pinyin": "yì",
+    "radical": "皿",
+    "strokes": 10,
+    "meaning": "增加。；好处，有好处。"
+  },
+  {
+    "char": "依",
+    "pinyin": "yī",
+    "radical": "亻",
+    "strokes": 8,
+    "meaning": "靠，仗赖。；按照。"
+  },
+  {
+    "char": "优",
+    "pinyin": "yōu",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "美好的，出众的，与“劣”相对。；充足，富裕。"
+  },
+  {
+    "char": "顶",
+    "pinyin": "dǐng",
+    "radical": "页",
+    "strokes": 8,
+    "meaning": "最高的，最上的及最高最上的部分。；用头支承。"
+  },
+  {
+    "char": "础",
+    "pinyin": "chǔ",
+    "radical": "石",
+    "strokes": 10,
+    "meaning": "垫在柱下的石礅。；事物的基底，根基。"
+  },
+  {
+    "char": "载",
+    "pinyin": "zǎi",
+    "radical": "车",
+    "strokes": 10,
+    "meaning": "年；岁。；记录；刊登；描绘。"
+  },
+  {
+    "char": "倒",
+    "pinyin": "dǎo",
+    "radical": "亻",
+    "strokes": 10,
+    "meaning": "竖立的东西躺下来。；对调，转移，更换，改换。"
+  },
+  {
+    "char": "房",
+    "pinyin": "fáng",
+    "radical": "户",
+    "strokes": 8,
+    "meaning": "住人或放东西的建筑物。；结构和作用类似房子的东西。"
+  },
+  {
+    "char": "突",
+    "pinyin": "tū",
+    "radical": "穴",
+    "strokes": 9,
+    "meaning": "忽然。；超出，冲破，猛冲。"
+  },
+  {
+    "char": "坐",
+    "pinyin": "zuò",
+    "radical": "土",
+    "strokes": 7,
+    "meaning": "古人双膝跪地，把臀部靠在脚后跟上，这是其本义，后泛指以臀部着物而止息。；乘，搭。"
+  },
+  {
+    "char": "粉",
+    "pinyin": "fěn",
+    "radical": "米",
+    "strokes": 10,
+    "meaning": "细末儿。；特指化妆用的粉末。"
+  },
+  {
+    "char": "敌",
+    "pinyin": "dí",
+    "radical": "攵",
+    "strokes": 10,
+    "meaning": "有利害冲突不能相容的。；指敌人。"
+  },
+  {
+    "char": "略",
+    "pinyin": "lüè",
+    "radical": "田",
+    "strokes": 11,
+    "meaning": "大致，简单，不详细。；省去，简化。"
+  },
+  {
+    "char": "客",
+    "pinyin": "kè",
+    "radical": "宀",
+    "strokes": 9,
+    "meaning": "外来的（人），与“ 主 ”相对。；外出或寄居，迁居外地的（人）。"
+  },
+  {
+    "char": "袁",
+    "pinyin": "yuán",
+    "radical": "衣",
+    "strokes": 10,
+    "meaning": "姓。"
+  },
+  {
+    "char": "冷",
+    "pinyin": "lěng",
+    "radical": "冫",
+    "strokes": 7,
+    "meaning": "温度低，与“ 热 ”相对。；寂静，不热闹。"
+  },
+  {
+    "char": "胜",
+    "pinyin": "shèng",
+    "radical": "月",
+    "strokes": 9,
+    "meaning": "在斗争或竞赛中打败对方或事业达到预定目的。；超过，占优势。"
+  },
+  {
+    "char": "绝",
+    "pinyin": "jué",
+    "radical": "纟",
+    "strokes": 9,
+    "meaning": "断。；尽，穷尽。"
+  },
+  {
+    "char": "析",
+    "pinyin": "xī",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "分开。；解释。"
+  },
+  {
+    "char": "块",
+    "pinyin": "kuài",
+    "radical": "土",
+    "strokes": 7,
+    "meaning": "成疙瘩或成团的东西。；量词，用于块状或某些片状的东西。"
+  },
+  {
+    "char": "剂",
+    "pinyin": "jì",
+    "radical": "刂",
+    "strokes": 8,
+    "meaning": "配合而成的药。；量词，用于若干味药配合起来的汤药，亦称“服（fù）”、“ 付 ”。"
+  },
+  {
+    "char": "测",
+    "pinyin": "cè",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "利用仪器来度量。；检定，检验。"
+  },
+  {
+    "char": "丝",
+    "pinyin": "sī",
+    "radical": "一",
+    "strokes": 5,
+    "meaning": "蚕吐出的像线的东西，是织绸缎等的原料。；像丝的东西。"
+  },
+  {
+    "char": "协",
+    "pinyin": "xié",
+    "radical": "十",
+    "strokes": 6,
+    "meaning": "共同合作，和洽。；帮助，辅助。"
+  },
+  {
+    "char": "诉",
+    "pinyin": "sù",
+    "radical": "讠",
+    "strokes": 7,
+    "meaning": "叙述，倾吐。；控告。"
+  },
+  {
+    "char": "念",
+    "pinyin": "niàn",
+    "radical": "心",
+    "strokes": 8,
+    "meaning": "惦记，常常想。；心中的打算，想法，看法。"
+  },
+  {
+    "char": "陈",
+    "pinyin": "chén",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "排列，摆设。；述说。"
+  },
+  {
+    "char": "仍",
+    "pinyin": "réng",
+    "radical": "亻",
+    "strokes": 4,
+    "meaning": "依然，还，照旧。；因袭，沿袭。"
+  },
+  {
+    "char": "罗",
+    "pinyin": "luó",
+    "radical": "罒",
+    "strokes": 8,
+    "meaning": "捕鸟的网。；张网捕捉。"
+  },
+  {
+    "char": "盐",
+    "pinyin": "yán",
+    "radical": "皿",
+    "strokes": 10,
+    "meaning": "无机化合物，一种有咸味的无色或白色结晶体，成分是氯化钠，用来制造染料、玻璃、肥皂等，亦是重要的调味剂和防腐剂（有“海盐”、“池盐”、“井盐”、“岩盐”等种类）。；〔～酸〕氯化氢的水溶液，是一种基本的化学原料，多用于工业和医药。"
+  },
+  {
+    "char": "友",
+    "pinyin": "yǒu",
+    "radical": "又",
+    "strokes": 4,
+    "meaning": "彼此有交情的人。；有亲近和睦关系的。"
+  },
+  {
+    "char": "洋",
+    "pinyin": "yáng",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "比海更大的水域。；广大，众多，丰盛。"
+  },
+  {
+    "char": "错",
+    "pinyin": "cuò",
+    "radical": "钅",
+    "strokes": 13,
+    "meaning": "不正确，与实际不符。；交叉着。"
+  },
+  {
+    "char": "苦",
+    "pinyin": "kǔ",
+    "radical": "艹",
+    "strokes": 8,
+    "meaning": "像胆汁或黄连的滋味，与“ 甘 ”相对。；感觉难受的。"
+  },
+  {
+    "char": "夜",
+    "pinyin": "yè",
+    "radical": "亠",
+    "strokes": 8,
+    "meaning": "天黑的时间，与“ 日 ”或“ 昼 ”相对。"
+  },
+  {
+    "char": "刑",
+    "pinyin": "xíng",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "对犯罪的处罚。；特指对犯人的体罚。"
+  },
+  {
+    "char": "移",
+    "pinyin": "yí",
+    "radical": "禾",
+    "strokes": 11,
+    "meaning": "挪动。；改变，变动。"
+  },
+  {
+    "char": "频",
+    "pinyin": "pín",
+    "radical": "页",
+    "strokes": 13,
+    "meaning": "屡次，连次。；危急。"
+  },
+  {
+    "char": "逐",
+    "pinyin": "zhú",
+    "radical": "辶",
+    "strokes": 10,
+    "meaning": "强迫离开。；依照先后次序，一一挨着。"
+  },
+  {
+    "char": "靠",
+    "pinyin": "kào",
+    "radical": "非",
+    "strokes": 15,
+    "meaning": "倚着，挨近。；依赖。"
+  },
+  {
+    "char": "混",
+    "pinyin": "hùn",
+    "radical": "氵",
+    "strokes": 11,
+    "meaning": "搀杂在一起。；乱，胡乱。"
+  },
+  {
+    "char": "母",
+    "pinyin": "mǔ",
+    "radical": "母",
+    "strokes": 5,
+    "meaning": "妈妈，娘。；对女性长辈的称呼。"
+  },
+  {
+    "char": "短",
+    "pinyin": "duǎn",
+    "radical": "矢",
+    "strokes": 12,
+    "meaning": "长度小，与“长（ cháng ）”相对。；缺少，欠。"
+  },
+  {
+    "char": "皮",
+    "pinyin": "pí",
+    "radical": "皮",
+    "strokes": 5,
+    "meaning": "动植物体表的一层组织。；兽皮或皮毛的制成品。"
+  },
+  {
+    "char": "终",
+    "pinyin": "zhōng",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "末了（ liǎo ），完了（ liǎo ），与“ 始 ”相对。；人死。"
+  },
+  {
+    "char": "聚",
+    "pinyin": "jù",
+    "radical": "耳",
+    "strokes": 14,
+    "meaning": "会合，集合。"
+  },
+  {
+    "char": "汽",
+    "pinyin": "qì",
+    "radical": "氵",
+    "strokes": 7,
+    "meaning": "蒸气，液体或固体变成的气体。；特指水蒸气。"
+  },
+  {
+    "char": "村",
+    "pinyin": "cūn",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "乡村；村庄。；粗野；粗俗。"
+  },
+  {
+    "char": "云",
+    "pinyin": "yún",
+    "radical": "二",
+    "strokes": 4,
+    "meaning": "说话，引文。；文言助词，句首句中句末都用。"
+  },
+  {
+    "char": "哪",
+    "pinyin": "nǎ",
+    "radical": "口",
+    "strokes": 9,
+    "meaning": "疑问词，后面跟名词或数量词，表示要求在所问范围中有所确定。；“哪”和“ 一 ”的合音，但指数量时不限于一。"
+  },
+  {
+    "char": "既",
+    "pinyin": "jì",
+    "radical": "旡",
+    "strokes": 9,
+    "meaning": "动作已经完了。；已经。"
+  },
+  {
+    "char": "距",
+    "pinyin": "jù",
+    "radical": "足",
+    "strokes": 11,
+    "meaning": "相隔的空间和时间。；雄鸡爪子后面突出像脚趾的部分。"
+  },
+  {
+    "char": "卫",
+    "pinyin": "wèi",
+    "radical": "卩",
+    "strokes": 3,
+    "meaning": "保护，防护。；防护人员。"
+  },
+  {
+    "char": "停",
+    "pinyin": "tíng",
+    "radical": "亻",
+    "strokes": 11,
+    "meaning": "止住，中止不动。；总数分成几份，其中的一份。"
+  },
+  {
+    "char": "烈",
+    "pinyin": "liè",
+    "radical": "灬",
+    "strokes": 10,
+    "meaning": "火势猛；引申为猛，厉害。；气势盛大。"
+  },
+  {
+    "char": "央",
+    "pinyin": "yāng",
+    "radical": "大",
+    "strokes": 5,
+    "meaning": "中心，正当中。；恳求。"
+  },
+  {
+    "char": "察",
+    "pinyin": "chá",
+    "radical": "宀",
+    "strokes": 14,
+    "meaning": "仔细看，调查研究。"
+  },
+  {
+    "char": "烧",
+    "pinyin": "shāo",
+    "radical": "火",
+    "strokes": 10,
+    "meaning": "使东西着火。；用火或发热的东西使物品受热起变化。"
+  },
+  {
+    "char": "迅",
+    "pinyin": "xùn",
+    "radical": "辶",
+    "strokes": 6,
+    "meaning": "快。"
+  },
+  {
+    "char": "境",
+    "pinyin": "jìng",
+    "radical": "土",
+    "strokes": 14,
+    "meaning": "疆界，边界。；地方，区域，处所。"
+  },
+  {
+    "char": "若",
+    "pinyin": "ruò",
+    "radical": "艹",
+    "strokes": 8,
+    "meaning": "如果，假如。；如，像。"
+  },
+  {
+    "char": "印",
+    "pinyin": "yìn",
+    "radical": "卩",
+    "strokes": 5,
+    "meaning": "图章，戳记。；痕迹。"
+  },
+  {
+    "char": "洲",
+    "pinyin": "zhōu",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "水中的陆地。；大陆及其附属岛屿的总称。"
+  },
+  {
+    "char": "刻",
+    "pinyin": "kè",
+    "radical": "刂",
+    "strokes": 8,
+    "meaning": "雕，用刀子挖。；古代用漏壶记时，一昼夜共一百刻。今用钟表计时，一刻等于十五分钟。"
+  },
+  {
+    "char": "括",
+    "pinyin": "kuò",
+    "radical": "扌",
+    "strokes": 9,
+    "meaning": "扎，束。；包容。"
+  },
+  {
+    "char": "激",
+    "pinyin": "jī",
+    "radical": "氵",
+    "strokes": 16,
+    "meaning": "水受阻遏，震荡而涌或飞溅。；冷水突然浇淋或冲、泡食物。"
+  },
+  {
+    "char": "孔",
+    "pinyin": "kǒng",
+    "radical": "子",
+    "strokes": 4,
+    "meaning": "小洞，窟窿。；很。"
+  },
+  {
+    "char": "搞",
+    "pinyin": "gǎo",
+    "radical": "扌",
+    "strokes": 13,
+    "meaning": "做，弄，干，办。"
+  },
+  {
+    "char": "甚",
+    "pinyin": "shèn",
+    "radical": "甘",
+    "strokes": 9,
+    "meaning": "很，极。；超过。"
+  },
+  {
+    "char": "室",
+    "pinyin": "shì",
+    "radical": "宀",
+    "strokes": 9,
+    "meaning": "屋子，房间，亦指家。；家，家族。"
+  },
+  {
+    "char": "待",
+    "pinyin": "dài",
+    "radical": "彳",
+    "strokes": 9,
+    "meaning": "等，等候。；以某种态度或行为加之于人或事物。"
+  },
+  {
+    "char": "核",
+    "pinyin": "hé",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "果实中坚硬并包含果仁的部分。；像核的东西。"
+  },
+  {
+    "char": "校",
+    "pinyin": "xiào",
+    "radical": "木",
+    "strokes": 10,
+    "meaning": "学堂，专门进行教育的机构。；军衔的一级，在“ 将 ”之下，“ 尉 ”之上。"
+  },
+  {
+    "char": "散",
+    "pinyin": "sàn",
+    "radical": "攵",
+    "strokes": 12,
+    "meaning": "分开，由聚集而分离。；分布，分给。"
+  },
+  {
+    "char": "侵",
+    "pinyin": "qīn",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "（敌人）进入境内，（外来的或有害的事物）进入内部。；渐近。"
+  },
+  {
+    "char": "吧",
+    "pinyin": "bā",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "同“叭”。拟声词。；供人从事某些休闲活动的场所。"
+  },
+  {
+    "char": "甲",
+    "pinyin": "jiǎ",
+    "radical": "丨",
+    "strokes": 5,
+    "meaning": "天干的第一位，用于作顺序第一的代称。；居于首位的，超过所有其它的。"
+  },
+  {
+    "char": "游",
+    "pinyin": "yóu",
+    "radical": "氵",
+    "strokes": 12,
+    "meaning": "人或动物在水里行动。；从容地行走。"
+  },
+  {
+    "char": "久",
+    "pinyin": "jiǔ",
+    "radical": "丿",
+    "strokes": 3,
+    "meaning": "时间长。；时间的长短。"
+  },
+  {
+    "char": "菜",
+    "pinyin": "cài",
+    "radical": "艹",
+    "strokes": 11,
+    "meaning": "蔬菜，供作副食品的植物。；专供食用的。"
+  },
+  {
+    "char": "味",
+    "pinyin": "wèi",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "舌头尝东西所得到的感觉。；鼻子闻东西所得到的感觉。"
+  },
+  {
+    "char": "旧",
+    "pinyin": "jiù",
+    "radical": "日",
+    "strokes": 5,
+    "meaning": "过时的，与“ 新 ”相对。；东西因经过长时间而变了样子。"
+  },
+  {
+    "char": "模",
+    "pinyin": "mó",
+    "radical": "木",
+    "strokes": 14,
+    "meaning": "法式，规范，标准。；仿效。"
+  },
+  {
+    "char": "湖",
+    "pinyin": "hú",
+    "radical": "氵",
+    "strokes": 12,
+    "meaning": "陆地上聚积的大水。；指中国湖北省和湖南省。"
+  },
+  {
+    "char": "货",
+    "pinyin": "huò",
+    "radical": "贝",
+    "strokes": 8,
+    "meaning": "商品。；钱币。"
+  },
+  {
+    "char": "损",
+    "pinyin": "sǔn",
+    "radical": "扌",
+    "strokes": 10,
+    "meaning": "减少。；使失去原来的使用效能。"
+  },
+  {
+    "char": "预",
+    "pinyin": "yù",
+    "radical": "页",
+    "strokes": 10,
+    "meaning": "事前。；参与。"
+  },
+  {
+    "char": "阻",
+    "pinyin": "zǔ",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "险要的地方。；拦挡。"
+  },
+  {
+    "char": "毫",
+    "pinyin": "háo",
+    "radical": "毛",
+    "strokes": 11,
+    "meaning": "细长而尖的毛。；指毛笔。"
+  },
+  {
+    "char": "普",
+    "pinyin": "pǔ",
+    "radical": "日",
+    "strokes": 12,
+    "meaning": "普遍；全面。"
+  },
+  {
+    "char": "稳",
+    "pinyin": "wěn",
+    "radical": "禾",
+    "strokes": 14,
+    "meaning": "安定，固定。"
+  },
+  {
+    "char": "乙",
+    "pinyin": "yǐ",
+    "radical": "乙",
+    "strokes": 1,
+    "meaning": "天干的第二位，用于作顺序第二的代称。；指代一方。"
+  },
+  {
+    "char": "妈",
+    "pinyin": "mā",
+    "radical": "女",
+    "strokes": 6,
+    "meaning": "称呼母亲。；对女性长辈的称呼。"
+  },
+  {
+    "char": "植",
+    "pinyin": "zhí",
+    "radical": "木",
+    "strokes": 12,
+    "meaning": "栽种。；树立。"
+  },
+  {
+    "char": "息",
+    "pinyin": "xī",
+    "radical": "心",
+    "strokes": 10,
+    "meaning": "呼吸时进出的气。；停止，歇。"
+  },
+  {
+    "char": "扩",
+    "pinyin": "kuò",
+    "radical": "扌",
+    "strokes": 6,
+    "meaning": "推广，伸张，放大，张大。"
+  },
+  {
+    "char": "银",
+    "pinyin": "yín",
+    "radical": "钅",
+    "strokes": 11,
+    "meaning": "一种金属元素，可以制货币和器皿、电子设备、感光材料、装饰品等。；旧时用银铸成块的一种货币。"
+  },
+  {
+    "char": "语",
+    "pinyin": "yǔ",
+    "radical": "讠",
+    "strokes": 9,
+    "meaning": "话。；指“谚语”或“古语”：～云：“皮之不存，毛将焉附”。"
+  },
+  {
+    "char": "挥",
+    "pinyin": "huī",
+    "radical": "扌",
+    "strokes": 9,
+    "meaning": "舞动，摇摆。；抛洒，甩出。"
+  },
+  {
+    "char": "酒",
+    "pinyin": "jiǔ",
+    "radical": "酉",
+    "strokes": 10,
+    "meaning": "用高粱、米、麦或葡萄等发酵制成的含乙醇的饮料。"
+  },
+  {
+    "char": "守",
+    "pinyin": "shǒu",
+    "radical": "宀",
+    "strokes": 6,
+    "meaning": "保持，卫护。；看管。"
+  },
+  {
+    "char": "拿",
+    "pinyin": "ná",
+    "radical": "手",
+    "strokes": 10,
+    "meaning": "用手取，握在手里。；掌握，把握。"
+  },
+  {
+    "char": "序",
+    "pinyin": "xù",
+    "radical": "广",
+    "strokes": 7,
+    "meaning": "次第。；排列次第。"
+  },
+  {
+    "char": "纸",
+    "pinyin": "zhǐ",
+    "radical": "纟",
+    "strokes": 7,
+    "meaning": "用植物纤维制成的薄片，作为写画、印刷书报、包装等用。；量词，指书信、文件的张数。"
+  },
+  {
+    "char": "医",
+    "pinyin": "yī",
+    "radical": "匚",
+    "strokes": 7,
+    "meaning": "治病。；治病的人。"
+  },
+  {
+    "char": "缺",
+    "pinyin": "quē",
+    "radical": "缶",
+    "strokes": 10,
+    "meaning": "不够。；残破。"
+  },
+  {
+    "char": "雨",
+    "pinyin": "yǔ",
+    "radical": "雨",
+    "strokes": 8,
+    "meaning": "从云层中降落的水滴。；下雨，落下。"
+  },
+  {
+    "char": "吗",
+    "pinyin": "má",
+    "radical": "口",
+    "strokes": 6,
+    "meaning": "什么。；〔～啡〕用鸦片制成的有机化合物。"
+  },
+  {
+    "char": "针",
+    "pinyin": "zhēn",
+    "radical": "钅",
+    "strokes": 7,
+    "meaning": "缝织衣物引线用的一种细长的工具。；细长像针的东西。"
+  },
+  {
+    "char": "刘",
+    "pinyin": "liú",
+    "radical": "文",
+    "strokes": 6,
+    "meaning": "姓。"
+  },
+  {
+    "char": "啊",
+    "pinyin": "ā",
+    "radical": "口",
+    "strokes": 10,
+    "meaning": "叹词，表示赞叹或惊异。；叹词，表示疑问或反问。"
+  },
+  {
+    "char": "急",
+    "pinyin": "jí",
+    "radical": "心",
+    "strokes": 9,
+    "meaning": "焦燥。；气恼，发怒。"
+  },
+  {
+    "char": "唱",
+    "pinyin": "chàng",
+    "radical": "口",
+    "strokes": 11,
+    "meaning": "依照乐（ yuè ㄩㄝˋ ）律发声。；高呼，大声叫。"
+  },
+  {
+    "char": "误",
+    "pinyin": "wù",
+    "radical": "讠",
+    "strokes": 9,
+    "meaning": "错，不正确。；耽搁。"
+  },
+  {
+    "char": "训",
+    "pinyin": "xùn",
+    "radical": "讠",
+    "strokes": 5,
+    "meaning": "教导，教诲。；可以作为法则的话。"
+  },
+  {
+    "char": "愿",
+    "pinyin": "yuàn",
+    "radical": "心",
+    "strokes": 14,
+    "meaning": "乐意，想要。；希望。"
+  },
+  {
+    "char": "审",
+    "pinyin": "shěn",
+    "radical": "宀",
+    "strokes": 8,
+    "meaning": "详细，周密。；仔细思考，反复分析、推究。"
+  },
+  {
+    "char": "附",
+    "pinyin": "fù",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "另外加上，随带着。；同意，赞同。"
+  },
+  {
+    "char": "获",
+    "pinyin": "huò",
+    "radical": "艹",
+    "strokes": 10,
+    "meaning": "打猎得到的禽兽。；得到，取得。"
+  },
+  {
+    "char": "茶",
+    "pinyin": "chá",
+    "radical": "艹",
+    "strokes": 9,
+    "meaning": "常绿灌木，叶长椭圆形，有锯齿，经加工制为饮料，就是茶叶；秋末开花，白色；种子可榨油；木质致密，供雕刻用。；特指“茶叶”。"
+  },
+  {
+    "char": "鲜",
+    "pinyin": "xiān",
+    "radical": "鱼",
+    "strokes": 14,
+    "meaning": "新的，不陈的，不干枯的。；滋味美好。"
+  },
+  {
+    "char": "粮",
+    "pinyin": "liáng",
+    "radical": "米",
+    "strokes": 13,
+    "meaning": "可吃的谷类、豆类等。；作为农业税的粮食。"
+  },
+  {
+    "char": "斤",
+    "pinyin": "jīn",
+    "radical": "斤",
+    "strokes": 4,
+    "meaning": "中国市制重量单位。；古代砍伐树木的工具。"
+  },
+  {
+    "char": "孩",
+    "pinyin": "hái",
+    "radical": "子",
+    "strokes": 9,
+    "meaning": "儿童，引申为子女。"
+  },
+  {
+    "char": "脱",
+    "pinyin": "tuō",
+    "radical": "月",
+    "strokes": 11,
+    "meaning": "离开，落掉。；遗漏。"
+  },
+  {
+    "char": "硫",
+    "pinyin": "liú",
+    "radical": "石",
+    "strokes": 12,
+    "meaning": "一种非金属元素，普通称“硫磺”或“硫黄”，可用以制火药、火柴、杀虫剂等，亦可用来治皮肤病。"
+  },
+  {
+    "char": "肥",
+    "pinyin": "féi",
+    "radical": "月",
+    "strokes": 8,
+    "meaning": "含脂肪多的，与“ 瘦 ”相对。；土质含养分多的。"
+  },
+  {
+    "char": "善",
+    "pinyin": "shàn",
+    "radical": "口",
+    "strokes": 12,
+    "meaning": "心地仁爱，品质淳厚。；好的行为、品质。"
+  },
+  {
+    "char": "龙",
+    "pinyin": "lóng",
+    "radical": "龙",
+    "strokes": 5,
+    "meaning": "传说中的一种长形、有鳞、有角的神异动物，能走，能飞，能游泳，能兴云作雨。；古生物学中指一些巨大的有四肢有尾或兼有翼的爬虫。"
+  },
+  {
+    "char": "演",
+    "pinyin": "yǎn",
+    "radical": "氵",
+    "strokes": 14,
+    "meaning": "根据事理推广发挥。；依照程式练习。"
+  },
+  {
+    "char": "父",
+    "pinyin": "fù",
+    "radical": "父",
+    "strokes": 4,
+    "meaning": "爸爸，母亲的丈夫。；对男性长辈的称呼。"
+  },
+  {
+    "char": "渐",
+    "pinyin": "jiàn",
+    "radical": "氵",
+    "strokes": 11,
+    "meaning": "副词，慢慢地，一点一点地。；加剧。"
+  },
+  {
+    "char": "血",
+    "pinyin": "xuè",
+    "radical": "血",
+    "strokes": 6,
+    "meaning": "人或动物体内循环系统的不透明液体，大多为红色，主要成分为“血浆”、“血细胞”和“血小板”。味咸而腥。；人类因生育而自然形成的关系。"
+  },
+  {
+    "char": "欢",
+    "pinyin": "huān",
+    "radical": "欠",
+    "strokes": 6,
+    "meaning": "快乐，高兴。；喜爱，亦指所喜爱的人。"
+  },
+  {
+    "char": "械",
+    "pinyin": "xiè",
+    "radical": "木",
+    "strokes": 11,
+    "meaning": "器物，家伙。；武器。"
+  },
+  {
+    "char": "掌",
+    "pinyin": "zhǎng",
+    "radical": "手",
+    "strokes": 12,
+    "meaning": "手心，脚心。；用巴掌打。"
+  },
+  {
+    "char": "歌",
+    "pinyin": "gē",
+    "radical": "欠",
+    "strokes": 14,
+    "meaning": "唱。；能唱的文词。"
+  },
+  {
+    "char": "沙",
+    "pinyin": "shā",
+    "radical": "氵",
+    "strokes": 7,
+    "meaning": "非常细碎的石粒。；像沙的东西。"
+  },
+  {
+    "char": "著",
+    "pinyin": "zhù",
+    "radical": "艹",
+    "strokes": 11,
+    "meaning": "显明，显出。；写文章，写书。"
+  },
+  {
+    "char": "刚",
+    "pinyin": "gāng",
+    "radical": "刂",
+    "strokes": 6,
+    "meaning": "硬，坚强，与“ 柔 ”相对。；恰好，恰巧。"
+  },
+  {
+    "char": "攻",
+    "pinyin": "gōng",
+    "radical": "攵",
+    "strokes": 7,
+    "meaning": "打击，与“ 守 ”相对。；指责，驳斥。"
+  },
+  {
+    "char": "谓",
+    "pinyin": "wèi",
+    "radical": "讠",
+    "strokes": 11,
+    "meaning": "告诉。；称呼，叫作。"
+  },
+  {
+    "char": "盾",
+    "pinyin": "dùn",
+    "radical": "目",
+    "strokes": 9,
+    "meaning": "古代打仗时防护身体，挡住敌人刀箭等的牌。；盾形的东西（多指硬币上的纹章）。"
+  },
+  {
+    "char": "讨",
+    "pinyin": "tǎo",
+    "radical": "讠",
+    "strokes": 5,
+    "meaning": "查究，处治。；征伐，发动攻击。"
+  },
+  {
+    "char": "晚",
+    "pinyin": "wǎn",
+    "radical": "日",
+    "strokes": 11,
+    "meaning": "太阳落了的时候。；一个时期的后段，在一定时间以后。"
+  },
+  {
+    "char": "粒",
+    "pinyin": "lì",
+    "radical": "米",
+    "strokes": 11,
+    "meaning": "成颗的东西，细小的固体。；量词，多指颗粒状的东西。"
+  },
+  {
+    "char": "乱",
+    "pinyin": "luàn",
+    "radical": "乙",
+    "strokes": 7,
+    "meaning": "没有秩序。；社会动荡，战争，武装骚扰。"
+  },
+  {
+    "char": "燃",
+    "pinyin": "rán",
+    "radical": "火",
+    "strokes": 16,
+    "meaning": "烧起火焰。；引火点着。"
+  },
+  {
+    "char": "矛",
+    "pinyin": "máo",
+    "radical": "矛",
+    "strokes": 5,
+    "meaning": "古代用来刺杀敌人的长柄兵器。"
+  },
+  {
+    "char": "乎",
+    "pinyin": "hū",
+    "radical": "丿",
+    "strokes": 5,
+    "meaning": "文言助词，表示疑问。；文言叹词。"
+  },
+  {
+    "char": "杀",
+    "pinyin": "shā",
+    "radical": "木",
+    "strokes": 6,
+    "meaning": "使人或动物失去生命。；战斗，搏斗。"
+  },
+  {
+    "char": "药",
+    "pinyin": "yào",
+    "radical": "艹",
+    "strokes": 9,
+    "meaning": "可以治病的东西。；有一定作用的化学物品。"
+  },
+  {
+    "char": "宁",
+    "pinyin": "níng",
+    "radical": "宀",
+    "strokes": 5,
+    "meaning": "平安，安定。；旧时已嫁的女子或在外子女回家省视父母。"
+  },
+  {
+    "char": "鲁",
+    "pinyin": "lǔ",
+    "radical": "鱼",
+    "strokes": 12,
+    "meaning": "愚拙，蠢笨。；周代诸侯国名，在今山东省西南部。"
+  },
+  {
+    "char": "贵",
+    "pinyin": "guì",
+    "radical": "贝",
+    "strokes": 9,
+    "meaning": "价钱高，与“ 贱 ”相对。；指地位高。"
+  },
+  {
+    "char": "钟",
+    "pinyin": "zhōng",
+    "radical": "钅",
+    "strokes": 9,
+    "meaning": "金属制成的响器，中空，敲时发声。；计时的器具。"
+  },
+  {
+    "char": "煤",
+    "pinyin": "méi",
+    "radical": "火",
+    "strokes": 13,
+    "meaning": "古代的植物压埋在地底下，在不透空气或空气不足的条件下，受到地下的高温和高压年久变质而形成的黑色或黑褐色矿物。；〈方〉烟气凝结的黑灰，为制墨的主要原料。"
+  },
+  {
+    "char": "读",
+    "pinyin": "dú",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "依照文字念。；看书，阅览。"
+  },
+  {
+    "char": "班",
+    "pinyin": "bān",
+    "radical": "王",
+    "strokes": 10,
+    "meaning": "一群人按次序排成的行列。；工作或学习的组织。"
+  },
+  {
+    "char": "伯",
+    "pinyin": "bó",
+    "radical": "亻",
+    "strokes": 7,
+    "meaning": "兄弟排行次序。；父亲的哥哥。"
+  },
+  {
+    "char": "香",
+    "pinyin": "xiāng",
+    "radical": "香",
+    "strokes": 9,
+    "meaning": "气味好闻，与“ 臭 ”相对。；舒服。"
+  },
+  {
+    "char": "介",
+    "pinyin": "jiè",
+    "radical": "人",
+    "strokes": 4,
+    "meaning": "在两者中间。；这样，这么。"
+  },
+  {
+    "char": "迫",
+    "pinyin": "pò",
+    "radical": "辶",
+    "strokes": 8,
+    "meaning": "用强力压制，硬逼。；接近。"
+  },
+  {
+    "char": "句",
+    "pinyin": "jù",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "由词组成的能表示出一个完整意思的话。；〔～读（ dòu ）〕古代称文词停顿的地方为“句”或“ 读 ”。"
+  },
+  {
+    "char": "丰",
+    "pinyin": "fēng",
+    "radical": "丨",
+    "strokes": 4,
+    "meaning": "容貌好看。；风度神采。"
+  },
+  {
+    "char": "培",
+    "pinyin": "péi",
+    "radical": "土",
+    "strokes": 11,
+    "meaning": "为保护植物或墙堤等，在根基部分加土。；帮助和保护人的成长。"
+  },
+  {
+    "char": "握",
+    "pinyin": "wò",
+    "radical": "扌",
+    "strokes": 12,
+    "meaning": "手指弯曲合拢，执持。；量词，指一把大小或分量。"
+  },
+  {
+    "char": "兰",
+    "pinyin": "lán",
+    "radical": "丷",
+    "strokes": 5,
+    "meaning": "指“兰草”和“兰花”。；古书上指“木兰”。"
+  },
+  {
+    "char": "担",
+    "pinyin": "dān",
+    "radical": "扌",
+    "strokes": 8,
+    "meaning": "用肩膀挑。；承当，负责。"
+  },
+  {
+    "char": "弦",
+    "pinyin": "xián",
+    "radical": "弓",
+    "strokes": 8,
+    "meaning": "系在弓背两端的、能发箭的绳状物。；乐器上发声的线。"
+  },
+  {
+    "char": "蛋",
+    "pinyin": "dàn",
+    "radical": "虫",
+    "strokes": 11,
+    "meaning": "鸟、龟、蛇等生的带有硬壳的卵。；形状像蛋的。"
+  },
+  {
+    "char": "沉",
+    "pinyin": "chén",
+    "radical": "氵",
+    "strokes": 7,
+    "meaning": "没（ mò ）入水中，与“ 浮 ”相对。；落下，陷入。"
+  },
+  {
+    "char": "假",
+    "pinyin": "jiǎ",
+    "radical": "亻",
+    "strokes": 11,
+    "meaning": "不真实的，不是本来的，与“ 真 ”相对。；借用，利用。"
+  },
+  {
+    "char": "穿",
+    "pinyin": "chuān",
+    "radical": "穴",
+    "strokes": 9,
+    "meaning": "破，透。；通过，连通。"
+  },
+  {
+    "char": "执",
+    "pinyin": "zhí",
+    "radical": "扌",
+    "strokes": 6,
+    "meaning": "拿着。；掌握。"
+  },
+  {
+    "char": "答",
+    "pinyin": "dá",
+    "radical": "竹",
+    "strokes": 12,
+    "meaning": "回话，回复。；受了别人的好处，还（ huán ）报别人。"
+  },
+  {
+    "char": "乐",
+    "pinyin": "lè",
+    "radical": "丿",
+    "strokes": 5,
+    "meaning": "欢喜，快活；快～。～境。～融融。～不可支。其～无穷。～观（精神愉快，对事物的发展充满信心）。～天（安于自己的处境而没有任何忧虑）。；使人快乐的事情。"
+  },
+  {
+    "char": "谁",
+    "pinyin": "shéi",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "疑问人称代词。；任何人，无论什么人。"
+  },
+  {
+    "char": "顺",
+    "pinyin": "shùn",
+    "radical": "页",
+    "strokes": 9,
+    "meaning": "趋向同一个方向，与“ 逆 ”相对。；沿，循。"
+  },
+  {
+    "char": "烟",
+    "pinyin": "yān",
+    "radical": "火",
+    "strokes": 10,
+    "meaning": "物质燃烧时所生的气体。；像烟的。"
+  },
+  {
+    "char": "缩",
+    "pinyin": "suō",
+    "radical": "纟",
+    "strokes": 14,
+    "meaning": "向后退，往回收。；由大变小，由长变短。"
+  },
+  {
+    "char": "征",
+    "pinyin": "zhēng",
+    "radical": "彳",
+    "strokes": 8,
+    "meaning": "远行。；用武力制裁，讨伐。"
+  },
+  {
+    "char": "脸",
+    "pinyin": "liǎn",
+    "radical": "月",
+    "strokes": 11,
+    "meaning": "面孔，头的前部从额到下巴。；物体的前部。"
+  },
+  {
+    "char": "喜",
+    "pinyin": "xǐ",
+    "radical": "口",
+    "strokes": 12,
+    "meaning": "高兴，快乐。；可庆贺的，特指关于结婚的。"
+  },
+  {
+    "char": "松",
+    "pinyin": "sōng",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "种子植物的一属，一般为常绿乔木，脂可提取松香或松节油等。种子可榨油和食用。；稀散，不紧密，不靠拢，与“ 紧 ”相对。"
+  },
+  {
+    "char": "脚",
+    "pinyin": "jiǎo",
+    "radical": "月",
+    "strokes": 11,
+    "meaning": "人和某些动物身体最下部接触地面的部分。；最下部。"
+  },
+  {
+    "char": "困",
+    "pinyin": "kùn",
+    "radical": "囗",
+    "strokes": 7,
+    "meaning": "陷在艰难痛苦或无法摆脱的环境中。；穷苦、艰难。"
+  },
+  {
+    "char": "异",
+    "pinyin": "yì",
+    "radical": "廾",
+    "strokes": 6,
+    "meaning": "不同的。；分开。"
+  },
+  {
+    "char": "免",
+    "pinyin": "miǎn",
+    "radical": "刀",
+    "strokes": 7,
+    "meaning": "去掉，除掉。；不被某种事物所涉及。"
+  },
+  {
+    "char": "背",
+    "pinyin": "bèi",
+    "radical": "月",
+    "strokes": 9,
+    "meaning": "人体后面从肩到腰的部分。；物体的后面或反面。"
+  },
+  {
+    "char": "星",
+    "pinyin": "xīng",
+    "radical": "日",
+    "strokes": 9,
+    "meaning": "天文学上指宇宙间能发光的或反射光的天体；一般指夜间天空中发光的天体。；细碎的小颗粒东西。"
+  },
+  {
+    "char": "福",
+    "pinyin": "fú",
+    "radical": "礻",
+    "strokes": 13,
+    "meaning": "一切顺利，幸运，与“ 祸 ”相对。；旧时妇女行礼的姿势。"
+  },
+  {
+    "char": "买",
+    "pinyin": "mǎi",
+    "radical": "乙",
+    "strokes": 6,
+    "meaning": "拿钱换东西，与“ 卖 ”相对。；招致。"
+  },
+  {
+    "char": "染",
+    "pinyin": "rǎn",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "把东西放在颜料里使着色。；感受疾病或沾上坏习惯或接触到什么。"
+  },
+  {
+    "char": "井",
+    "pinyin": "jǐng",
+    "radical": "二",
+    "strokes": 4,
+    "meaning": "人工挖成的能取出水的深洞。水～。临渴掘～。；形状像井的。"
+  },
+  {
+    "char": "概",
+    "pinyin": "gài",
+    "radical": "木",
+    "strokes": 13,
+    "meaning": "大略，总括。；情况，景象。"
+  },
+  {
+    "char": "慢",
+    "pinyin": "màn",
+    "radical": "忄",
+    "strokes": 14,
+    "meaning": "迟缓，速度小，与“ 快 ”相对。；态度冷淡，不殷勤，不礼貌。"
+  },
+  {
+    "char": "怕",
+    "pinyin": "pà",
+    "radical": "忄",
+    "strokes": 8,
+    "meaning": "恐惧。；或许，表示疑虑或猜想。"
+  },
+  {
+    "char": "磁",
+    "pinyin": "cí",
+    "radical": "石",
+    "strokes": 14,
+    "meaning": "物质能吸引铁、镍等金属的性质。；同“"
+  },
+  {
+    "char": "倍",
+    "pinyin": "bèi",
+    "radical": "亻",
+    "strokes": 10,
+    "meaning": "等于原数的两个。；某数的几倍等于用几乘某数。"
+  },
+  {
+    "char": "祖",
+    "pinyin": "zǔ",
+    "radical": "礻",
+    "strokes": 9,
+    "meaning": "父亲的上一辈。；称与祖父同辈的人。"
+  },
+  {
+    "char": "皇",
+    "pinyin": "huáng",
+    "radical": "白",
+    "strokes": 9,
+    "meaning": "君主，亦指神话传说中的神。；大。"
+  },
+  {
+    "char": "促",
+    "pinyin": "cù",
+    "radical": "亻",
+    "strokes": 9,
+    "meaning": "近，时间紧迫。；催，推动。"
+  },
+  {
+    "char": "静",
+    "pinyin": "jìng",
+    "radical": "青",
+    "strokes": 14,
+    "meaning": "停止的，与“ 动 ”相对。；没有声音。"
+  },
+  {
+    "char": "补",
+    "pinyin": "bǔ",
+    "radical": "衤",
+    "strokes": 7,
+    "meaning": "把残破的东西加上材料修理完整。；把缺少的东西充实起来或添上。"
+  },
+  {
+    "char": "评",
+    "pinyin": "píng",
+    "radical": "讠",
+    "strokes": 7,
+    "meaning": "议论，评论。；判出高下。"
+  },
+  {
+    "char": "翻",
+    "pinyin": "fān",
+    "radical": "羽",
+    "strokes": 18,
+    "meaning": "歪倒（ dǎo ），反转，变动位置，改变。；数量成倍的增加。"
+  },
+  {
+    "char": "肉",
+    "pinyin": "ròu",
+    "radical": "肉",
+    "strokes": 6,
+    "meaning": "人或动物体内红色、柔软的组织。；果实中可以吃的部分。"
+  },
+  {
+    "char": "践",
+    "pinyin": "jiàn",
+    "radical": "足",
+    "strokes": 12,
+    "meaning": "踩，踏。；履行，实行。"
+  },
+  {
+    "char": "尼",
+    "pinyin": "ní",
+    "radical": "尸",
+    "strokes": 5,
+    "meaning": "梵语“比丘尼”的简称，佛教中出家修行的女子。；同“"
+  },
+  {
+    "char": "衣",
+    "pinyin": "yī",
+    "radical": "衣",
+    "strokes": 6,
+    "meaning": "人穿在身上用以蔽体的东西。；披或包在物体外面的东西。"
+  },
+  {
+    "char": "宽",
+    "pinyin": "kuān",
+    "radical": "宀",
+    "strokes": 10,
+    "meaning": "横的距离大，范围广，与“ 窄 ”相对。；使松缓。"
+  },
+  {
+    "char": "扬",
+    "pinyin": "yáng",
+    "radical": "扌",
+    "strokes": 6,
+    "meaning": "簸动，向上播散。；高举，向上。"
+  },
+  {
+    "char": "棉",
+    "pinyin": "mián",
+    "radical": "木",
+    "strokes": 12,
+    "meaning": "一年生草本植物，果实像桃，内有白色的纤维和黑褐色的种子。纤维供纺织及絮衣被用。种子可榨油，供食用和工业用（通称“棉花”）。"
+  },
+  {
+    "char": "希",
+    "pinyin": "xī",
+    "radical": "巾",
+    "strokes": 7,
+    "meaning": "少。；盼望。"
+  },
+  {
+    "char": "伤",
+    "pinyin": "shāng",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "受损坏的地方。；损害。"
+  },
+  {
+    "char": "操",
+    "pinyin": "cāo",
+    "radical": "扌",
+    "strokes": 16,
+    "meaning": "拿，抓在手里。；控制、掌握。"
+  },
+  {
+    "char": "垂",
+    "pinyin": "chuí",
+    "radical": "丿",
+    "strokes": 8,
+    "meaning": "东西一头挂下。；敬辞，用于别人（多是长辈或上级）对自己的行动。"
+  },
+  {
+    "char": "秋",
+    "pinyin": "qiū",
+    "radical": "禾",
+    "strokes": 9,
+    "meaning": "一年的第三季。；庄稼成熟的时期。"
+  },
+  {
+    "char": "宜",
+    "pinyin": "yí",
+    "radical": "宀",
+    "strokes": 8,
+    "meaning": "适合，适当。；应该，应当。"
+  },
+  {
+    "char": "氢",
+    "pinyin": "qīng",
+    "radical": "气",
+    "strokes": 9,
+    "meaning": "一种气体元素，是现在所知道的元素中最轻的，无色、无味、无臭，导热能力特别强，跟氧化合成水。氢在工业上用途很广。"
+  },
+  {
+    "char": "套",
+    "pinyin": "tào",
+    "radical": "大",
+    "strokes": 10,
+    "meaning": "罩在外面的东西。；加罩。"
+  },
+  {
+    "char": "督",
+    "pinyin": "dū",
+    "radical": "目",
+    "strokes": 13,
+    "meaning": "察看；监管。；责罚。"
+  },
+  {
+    "char": "振",
+    "pinyin": "zhèn",
+    "radical": "扌",
+    "strokes": 10,
+    "meaning": "搬动，挥动。；奋起，兴起。"
+  },
+  {
+    "char": "架",
+    "pinyin": "jià",
+    "radical": "木",
+    "strokes": 9,
+    "meaning": "用做支承的东西。；支承，搀扶。"
+  },
+  {
+    "char": "亮",
+    "pinyin": "liàng",
+    "radical": "亠",
+    "strokes": 9,
+    "meaning": "明，有光。；光线。"
+  },
+  {
+    "char": "末",
+    "pinyin": "mò",
+    "radical": "木",
+    "strokes": 5,
+    "meaning": "尖端，梢。；最后，终了。"
+  },
+  {
+    "char": "宪",
+    "pinyin": "xiàn",
+    "radical": "宀",
+    "strokes": 9,
+    "meaning": "法令。；指宪法。"
+  },
+  {
+    "char": "庆",
+    "pinyin": "qìng",
+    "radical": "广",
+    "strokes": 6,
+    "meaning": "祝贺。；可祝贺的事。"
+  },
+  {
+    "char": "编",
+    "pinyin": "biān",
+    "radical": "纟",
+    "strokes": 12,
+    "meaning": "用细条或带形的东西交叉组织起来。；按一定的原则、规则或次序来组织或排列。"
+  },
+  {
+    "char": "牛",
+    "pinyin": "niú",
+    "radical": "牛",
+    "strokes": 4,
+    "meaning": "哺乳动物，趾端有蹄，头上长一对角，是反刍类动物，力量很大，能耕田拉车，肉和奶可食，角、皮、骨可作器物。；星名，二十八宿之。"
+  },
+  {
+    "char": "触",
+    "pinyin": "chù",
+    "radical": "角",
+    "strokes": 13,
+    "meaning": "抵、顶。；碰，撞。"
+  },
+  {
+    "char": "映",
+    "pinyin": "yìng",
+    "radical": "日",
+    "strokes": 9,
+    "meaning": "照射。；反照，照射而显示。"
+  },
+  {
+    "char": "雷",
+    "pinyin": "léi",
+    "radical": "雨",
+    "strokes": 13,
+    "meaning": "由于下雨时带异性电的两块云相接，空中闪电发出的强大的声音。；军事用的爆炸武器。"
+  },
+  {
+    "char": "销",
+    "pinyin": "xiāo",
+    "radical": "钅",
+    "strokes": 12,
+    "meaning": "熔化金属。；去掉。"
+  },
+  {
+    "char": "诗",
+    "pinyin": "shī",
+    "radical": "讠",
+    "strokes": 8,
+    "meaning": "文学体裁的一种，通过有节奏和韵律的语言反映生活，抒发情感。；中国古书名，"
+  },
+  {
+    "char": "座",
+    "pinyin": "zuò",
+    "radical": "广",
+    "strokes": 10,
+    "meaning": "坐位。；托着器物的东西。底～儿。"
+  },
+  {
+    "char": "居",
+    "pinyin": "jū",
+    "radical": "尸",
+    "strokes": 8,
+    "meaning": "住。；居住的地方。"
+  },
+  {
+    "char": "抓",
+    "pinyin": "zhuā",
+    "radical": "扌",
+    "strokes": 7,
+    "meaning": "用指或爪挠。；用手或爪拿取。"
+  },
+  {
+    "char": "裂",
+    "pinyin": "liè",
+    "radical": "衣",
+    "strokes": 12,
+    "meaning": "破开，开了缝（ fèng ）。；物体的两部分向两旁分开。"
+  },
+  {
+    "char": "胞",
+    "pinyin": "bāo",
+    "radical": "月",
+    "strokes": 9,
+    "meaning": "〔细～〕生物体的基本结构和功能单位，主要由细胞核、细胞质、细胞膜等构成，有运动、营养和繁殖等机能。；同一父母所生的。"
+  },
+  {
+    "char": "呼",
+    "pinyin": "hū",
+    "radical": "口",
+    "strokes": 8,
+    "meaning": "喊。；唤，叫。"
+  },
+  {
+    "char": "娘",
+    "pinyin": "niáng",
+    "radical": "女",
+    "strokes": 10,
+    "meaning": "母亲。；对年轻女子的称呼。"
+  },
+  {
+    "char": "景",
+    "pinyin": "jǐng",
+    "radical": "日",
+    "strokes": 12,
+    "meaning": "环境的风光。；情况，状况。"
+  },
+  {
+    "char": "威",
+    "pinyin": "wēi",
+    "radical": "女",
+    "strokes": 9,
+    "meaning": "表现出来使人敬畏的气魄。；凭借力量或势力。"
+  },
+  {
+    "char": "绿",
+    "pinyin": "lǜ",
+    "radical": "纟",
+    "strokes": 11,
+    "meaning": "蓝和黄混合成的颜色，一般草和树叶呈现这种颜色。；义同（一），专用于某些名词。"
+  },
+  {
+    "char": "晶",
+    "pinyin": "jīng",
+    "radical": "日",
+    "strokes": 12,
+    "meaning": "〔结～〕①物质从液态或气态形成晶体；②喻珍贵的成果，如“这部作品是他多年研究的～～”。；形容光亮。"
+  },
+  {
+    "char": "厚",
+    "pinyin": "hòu",
+    "radical": "厂",
+    "strokes": 9,
+    "meaning": "扁平物体上下两个面的距离。；扁平物体上下两个面距离较大的，与“ 薄 ”相对。"
+  },
+  {
+    "char": "盟",
+    "pinyin": "méng",
+    "radical": "皿",
+    "strokes": 13,
+    "meaning": "旧时指宣誓缔约，现指阶级的联合，国与国的联合。；指结拜弟兄。"
+  },
+  {
+    "char": "衡",
+    "pinyin": "héng",
+    "radical": "行",
+    "strokes": 16,
+    "meaning": "秤杆，泛指秤。；称量。"
+  },
+  {
+    "char": "鸡",
+    "pinyin": "jī",
+    "radical": "鸟",
+    "strokes": 7,
+    "meaning": "家禽，品种很多，翅膀短，不能高飞；雄性能报晓，雌性能生蛋。"
+  },
+  {
+    "char": "孙",
+    "pinyin": "sūn",
+    "radical": "子",
+    "strokes": 6,
+    "meaning": "儿子的儿子。；跟孙子同辈的亲属。"
+  },
+  {
+    "char": "延",
+    "pinyin": "yán",
+    "radical": "廴",
+    "strokes": 6,
+    "meaning": "引长。；展缓，推迟。"
+  },
+  {
+    "char": "危",
+    "pinyin": "wēi",
+    "radical": "㔾",
+    "strokes": 6,
+    "meaning": "不安全。；损害。"
+  },
+  {
+    "char": "胶",
+    "pinyin": "jiāo",
+    "radical": "月",
+    "strokes": 10,
+    "meaning": "黏性物质，有用动物的皮或角等熬成的，亦有植物分泌的和人工合成的。；用橡胶树的分泌物制成的有弹性的物质。"
+  },
+  {
+    "char": "屋",
+    "pinyin": "wū",
+    "radical": "尸",
+    "strokes": 9,
+    "meaning": "房，房间。；家。"
+  },
+  {
+    "char": "乡",
+    "pinyin": "xiāng",
+    "radical": "乙",
+    "strokes": 3,
+    "meaning": "泛指城市外的区域。；自己生长的地方或祖籍。"
+  },
+  {
+    "char": "临",
+    "pinyin": "lín",
+    "radical": "丨",
+    "strokes": 9,
+    "meaning": "从上向下看，在高处朝向低处。；到，来。"
+  },
+  {
+    "char": "陆",
+    "pinyin": "lù",
+    "radical": "阝",
+    "strokes": 7,
+    "meaning": "高出水面的土地。；随从的样子。"
+  },
+  {
+    "char": "顾",
+    "pinyin": "gù",
+    "radical": "页",
+    "strokes": 10,
+    "meaning": "回头看，泛指看。；照管，注意。"
+  },
+  {
+    "char": "掉",
+    "pinyin": "diào",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "落下。；减损，消失。"
+  },
+  {
+    "char": "呀",
+    "pinyin": "yā",
+    "radical": "口",
+    "strokes": 7,
+    "meaning": "叹词，表示惊疑。；象声词，形容摩擦转动的声音。"
+  },
+  {
+    "char": "灯",
+    "pinyin": "dēng",
+    "radical": "火",
+    "strokes": 6,
+    "meaning": "照明的器具。；其它用途的发光、发热装置。"
+  },
+  {
+    "char": "岁",
+    "pinyin": "suì",
+    "radical": "山",
+    "strokes": 6,
+    "meaning": "年。；一年的收成，年景。"
+  },
+  {
+    "char": "措",
+    "pinyin": "cuò",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "安放，安排。；筹划办理。"
+  },
+  {
+    "char": "束",
+    "pinyin": "shù",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "捆住，系。；量词，用于捆在一起的东西。"
+  },
+  {
+    "char": "耐",
+    "pinyin": "nài",
+    "radical": "而",
+    "strokes": 9,
+    "meaning": "忍，受得住。；同“"
+  },
+  {
+    "char": "剧",
+    "pinyin": "jù",
+    "radical": "刂",
+    "strokes": 10,
+    "meaning": "厉害，猛烈，迅速。；文艺的一种形式，作家把一定的主题编出来，利用舞台由演员化装演出。"
+  },
+  {
+    "char": "玉",
+    "pinyin": "yù",
+    "radical": "玉",
+    "strokes": 5,
+    "meaning": "石头的一种，质细而坚硬，有光泽，略透明，可雕琢成工艺品。；美，尊贵的，敬辞。"
+  },
+  {
+    "char": "赵",
+    "pinyin": "zhào",
+    "radical": "走",
+    "strokes": 9,
+    "meaning": "中国古代国名（①战国时代的“赵”；②西晋结束，匈奴族、羯族先后在北方建立“赵国”，史称“前赵”、“后赵”）。；姓。"
+  },
+  {
+    "char": "跳",
+    "pinyin": "tiào",
+    "radical": "足",
+    "strokes": 13,
+    "meaning": "两脚离地全身向上或向前的动作。；越过。"
+  },
+  {
+    "char": "哥",
+    "pinyin": "gē",
+    "radical": "口",
+    "strokes": 10,
+    "meaning": "兄，同父母（或只同父，只同母）或同族同辈而年龄比自己大的男子。；称呼年龄跟自己差不多的男子。"
+  },
+  {
+    "char": "季",
+    "pinyin": "jì",
+    "radical": "子",
+    "strokes": 8,
+    "meaning": "兄弟排行次序最小的。；末了。"
+  },
+  {
+    "char": "课",
+    "pinyin": "kè",
+    "radical": "讠",
+    "strokes": 10,
+    "meaning": "教学上的一个阶段。；教学的科目。"
+  },
+  {
+    "char": "凯",
+    "pinyin": "kǎi",
+    "radical": "几",
+    "strokes": 8,
+    "meaning": "军队得胜回来奏的乐曲。；和，柔。"
+  },
+  {
+    "char": "胡",
+    "pinyin": "hú",
+    "radical": "月",
+    "strokes": 9,
+    "meaning": "中国古代称北边的或西域的民族。；泛指外国或外族的。"
+  },
+  {
+    "char": "额",
+    "pinyin": "é",
+    "radical": "页",
+    "strokes": 15,
+    "meaning": "人脸头发以下、眉毛以上的部分，或某些动物头部大致与此相当的部位（俗称“脑门子”）。；牌匾。"
+  },
+  {
+    "char": "款",
+    "pinyin": "kuǎn",
+    "radical": "欠",
+    "strokes": 12,
+    "meaning": "诚恳。；器物上刻的字，书画、信件头尾上的名字。"
+  },
+  {
+    "char": "绍",
+    "pinyin": "shào",
+    "radical": "纟",
+    "strokes": 8,
+    "meaning": "连续，继承。；指中国浙江省绍兴市。"
+  },
+  {
+    "char": "卷",
+    "pinyin": "juàn",
+    "radical": "㔾",
+    "strokes": 8,
+    "meaning": "可以舒展和弯转成圆筒形的书画。；书籍的册本或篇章。"
+  },
+  {
+    "char": "齐",
+    "pinyin": "qí",
+    "radical": "齐",
+    "strokes": 6,
+    "meaning": "东西的一头平或排成一条直线。；达到，跟什么一般平。"
+  },
+  {
+    "char": "伟",
+    "pinyin": "wěi",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "大。"
+  },
+  {
+    "char": "蒸",
+    "pinyin": "zhēng",
+    "radical": "艹",
+    "strokes": 13,
+    "meaning": "热气上升。；用水蒸气的热力把东西加热或使熟。"
+  },
+  {
+    "char": "殖",
+    "pinyin": "zhí",
+    "radical": "歹",
+    "strokes": 12,
+    "meaning": "孳生。；种植。"
+  },
+  {
+    "char": "勇",
+    "pinyin": "yǒng",
+    "radical": "力",
+    "strokes": 9,
+    "meaning": "有胆量，敢做。；中国清代称战争时期临时招募的兵士。"
+  },
+  {
+    "char": "苗",
+    "pinyin": "miáo",
+    "radical": "艹",
+    "strokes": 8,
+    "meaning": "初生的植物或没有秀穗的庄稼。；形状像苗的。"
+  },
+  {
+    "char": "川",
+    "pinyin": "chuān",
+    "radical": "川",
+    "strokes": 3,
+    "meaning": "河流。；平原，平地。"
+  },
+  {
+    "char": "炉",
+    "pinyin": "lú",
+    "radical": "火",
+    "strokes": 8,
+    "meaning": "取暖、做饭或冶炼用的设备，种类很多，普通用煤火发热，有用煤气、电力的。；同“"
+  },
+  {
+    "char": "岩",
+    "pinyin": "yán",
+    "radical": "山",
+    "strokes": 8,
+    "meaning": "高峻的山崖。；构成地壳的石头。"
+  },
+  {
+    "char": "弱",
+    "pinyin": "ruò",
+    "radical": "弓",
+    "strokes": 10,
+    "meaning": "力气小，势力小，与“ 强 ”相对。；年纪小。"
+  },
+  {
+    "char": "零",
+    "pinyin": "líng",
+    "radical": "雨",
+    "strokes": 13,
+    "meaning": "液体降落。；植物凋谢。"
+  },
+  {
+    "char": "杨",
+    "pinyin": "yáng",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "落叶乔木，叶互生，卵形或卵状披针形，柔荑花序，种类很多，有白杨，大叶杨，小叶杨等多种，木材可做器物。；姓。"
+  },
+  {
+    "char": "奏",
+    "pinyin": "zòu",
+    "radical": "大",
+    "strokes": 9,
+    "meaning": "作乐（ yuè ㄩㄝˋ ），依照曲调吹弹乐器。；封建时代臣子对皇帝陈述意见或说明事情。"
+  },
+  {
+    "char": "沿",
+    "pinyin": "yán",
+    "radical": "氵",
+    "strokes": 8,
+    "meaning": "顺着，照着。；因袭相传。"
+  },
+  {
+    "char": "露",
+    "pinyin": "lù",
+    "radical": "雨",
+    "strokes": 21,
+    "meaning": "靠近地面的水蒸气，夜间遇冷凝结成的小水球。；在室外，无遮盖。"
+  },
+  {
+    "char": "杆",
+    "pinyin": "gān",
+    "radical": "木",
+    "strokes": 7,
+    "meaning": "较长的棍。；器物上像棍子的细长部分。"
+  },
+  {
+    "char": "探",
+    "pinyin": "tàn",
+    "radical": "扌",
+    "strokes": 11,
+    "meaning": "寻求。；侦察打听。"
+  },
+  {
+    "char": "滑",
+    "pinyin": "huá",
+    "radical": "氵",
+    "strokes": 12,
+    "meaning": "光溜，不粗涩。；在光溜的物体表面上溜动。"
+  },
+  {
+    "char": "镇",
+    "pinyin": "zhèn",
+    "radical": "钅",
+    "strokes": 15,
+    "meaning": "压。；以武力维持安定。"
+  },
+  {
+    "char": "饭",
+    "pinyin": "fàn",
+    "radical": "饣",
+    "strokes": 7,
+    "meaning": "煮熟的谷类食品。；泛指人每天定时分次吃的食物。"
+  },
+  {
+    "char": "浓",
+    "pinyin": "nóng",
+    "radical": "氵",
+    "strokes": 9,
+    "meaning": "含某种成分多，与“ 淡 ”相对。；深厚，不淡薄。"
+  },
+  {
+    "char": "航",
+    "pinyin": "háng",
+    "radical": "舟",
+    "strokes": 10,
+    "meaning": "〈书〉船。；行船或飞行。"
+  },
+  {
+    "char": "怀",
+    "pinyin": "huái",
+    "radical": "忄",
+    "strokes": 7,
+    "meaning": "思念，想念。；包藏。"
+  },
+  {
+    "char": "赶",
+    "pinyin": "gǎn",
+    "radical": "走",
+    "strokes": 10,
+    "meaning": "追，尽早或及时到达。；从速，快做。"
+  },
+  {
+    "char": "库",
+    "pinyin": "kù",
+    "radical": "广",
+    "strokes": 7,
+    "meaning": "贮存东西的房屋或地方。；姓。"
+  },
+  {
+    "char": "夺",
+    "pinyin": "duó",
+    "radical": "大",
+    "strokes": 6,
+    "meaning": "抢，强取。；争先取到。"
+  },
+  {
+    "char": "伊",
+    "pinyin": "yī",
+    "radical": "亻",
+    "strokes": 6,
+    "meaning": "彼，他，她。；文言助词。"
+  },
+  {
+    "char": "灵",
+    "pinyin": "líng",
+    "radical": "火",
+    "strokes": 7,
+    "meaning": "有效验。；聪明，不呆滞。"
+  },
+  {
+    "char": "税",
+    "pinyin": "shuì",
+    "radical": "禾",
+    "strokes": 12,
+    "meaning": "国家向企业或集体、个人征收的货币或实物。；姓。"
+  },
+  {
+    "char": "途",
+    "pinyin": "tú",
+    "radical": "辶",
+    "strokes": 10,
+    "meaning": "道路。"
+  },
+  {
+    "char": "灭",
+    "pinyin": "miè",
+    "radical": "火",
+    "strokes": 5,
+    "meaning": "火熄。；完，尽，使不存在 。"
+  },
+  {
+    "char": "赛",
+    "pinyin": "sài",
+    "radical": "贝",
+    "strokes": 14,
+    "meaning": "比胜负，比好坏，竞争。；胜似，比得过。"
+  },
+  {
+    "char": "归",
+    "pinyin": "guī",
+    "radical": "彐",
+    "strokes": 5,
+    "meaning": "返回，回到本处。；还给。"
+  },
+  {
+    "char": "召",
+    "pinyin": "zhào",
+    "radical": "口",
+    "strokes": 5,
+    "meaning": "召唤。；召致，引来。"
+  },
+  {
+    "char": "鼓",
+    "pinyin": "gǔ",
+    "radical": "鼓",
+    "strokes": 13,
+    "meaning": "打击乐器，圆柱形，中空，两头蒙皮。；形状、声音、作用像鼓的。"
+  },
+  {
+    "char": "播",
+    "pinyin": "bō",
+    "radical": "扌",
+    "strokes": 15,
+    "meaning": "撒种。；传扬，传布。"
+  },
+  {
+    "char": "盘",
+    "pinyin": "pán",
+    "radical": "皿",
+    "strokes": 11,
+    "meaning": "盛放物品的扁而浅的用具。；形状像盘或有盘的功用的东西。"
+  },
+  {
+    "char": "裁",
+    "pinyin": "cái",
+    "radical": "衣",
+    "strokes": 12,
+    "meaning": "用剪子剪布或用刀子割纸。；减除，去掉一部分。"
+  },
+  {
+    "char": "险",
+    "pinyin": "xiǎn",
+    "radical": "阝",
+    "strokes": 9,
+    "meaning": "可能遭受的灾难。；可能发生灾难的。"
+  },
+  {
+    "char": "康",
+    "pinyin": "kāng",
+    "radical": "广",
+    "strokes": 11,
+    "meaning": "安宁。；空，空虚。"
+  },
+  {
+    "char": "唯",
+    "pinyin": "wéi",
+    "radical": "口",
+    "strokes": 11,
+    "meaning": "义同“；答应的声音。"
+  },
+  {
+    "char": "录",
+    "pinyin": "lù",
+    "radical": "彐",
+    "strokes": 8,
+    "meaning": "记载，抄写。；记载言行或事物的书册。"
+  },
+  {
+    "char": "菌",
+    "pinyin": "jūn",
+    "radical": "艹",
+    "strokes": 11,
+    "meaning": "低等植物的一大类，不开花，没有茎和叶子，不含叶绿素，不能自己制造养料，过寄生生活，种类繁多。；即“ 蕈 ”。"
+  },
+  {
+    "char": "纯",
+    "pinyin": "chún",
+    "radical": "纟",
+    "strokes": 7,
+    "meaning": "专一不杂。；丝：“子曰。"
+  },
+  {
+    "char": "借",
+    "pinyin": "jiè",
+    "radical": "亻",
+    "strokes": 10,
+    "meaning": "暂时使用别人的财物等。；暂时把财物等给别人使用。"
+  },
+  {
+    "char": "糖",
+    "pinyin": "táng",
+    "radical": "米",
+    "strokes": 16,
+    "meaning": "从甘蔗、甜菜、米、麦等提制出来的甜的物质。；碳水化合物，有机化合物的一类，分为“单糖”、“双糖”三种，是人体内产生热能的主要物质。"
+  },
+  {
+    "char": "盖",
+    "pinyin": "gài",
+    "radical": "皿",
+    "strokes": 11,
+    "meaning": "有遮蔽作用的东西。；伞。"
+  },
+  {
+    "char": "横",
+    "pinyin": "héng",
+    "radical": "木",
+    "strokes": 15,
+    "meaning": "跟地面平行的，与“ 竖 ”、“ 直 ”相对。；左右向的，跟目视方向垂直的，与“ 竖 ”、“ 直 ”、“ 纵 ”相对。"
+  },
+  {
+    "char": "符",
+    "pinyin": "fú",
+    "radical": "竹",
+    "strokes": 11,
+    "meaning": "古代朝廷传达命令或征调兵将用的凭证。；代表事物的标记、记号。"
+  },
+  {
+    "char": "私",
+    "pinyin": "sī",
+    "radical": "禾",
+    "strokes": 7,
+    "meaning": "个人的，自己的，与“ 公 ”相对。；不公开的，秘密而又不合法的。"
+  },
+  {
+    "char": "努",
+    "pinyin": "nǔ",
+    "radical": "力",
+    "strokes": 7,
+    "meaning": "尽量地使出力量。；突出，撅着。"
+  },
+  {
+    "char": "堂",
+    "pinyin": "táng",
+    "radical": "土",
+    "strokes": 11,
+    "meaning": "正房，高大的房子。；同祖父的亲属关系。"
+  },
+  {
+    "char": "域",
+    "pinyin": "yù",
+    "radical": "土",
+    "strokes": 11,
+    "meaning": "在一定疆界内的地方。；泛指某种范围。"
+  },
+  {
+    "char": "枪",
+    "pinyin": "qiāng",
+    "radical": "木",
+    "strokes": 8,
+    "meaning": "刺击用的长矛。；发射子弹的武器。"
+  },
+  {
+    "char": "润",
+    "pinyin": "rùn",
+    "radical": "氵",
+    "strokes": 10,
+    "meaning": "不干枯，湿燥适中。；加油或水使不干枯。"
+  },
+  {
+    "char": "幅",
+    "pinyin": "fú",
+    "radical": "巾",
+    "strokes": 12,
+    "meaning": "布的宽度。；泛指事物的宽度。"
+  },
+  {
+    "char": "哈",
+    "pinyin": "hā",
+    "radical": "口",
+    "strokes": 9,
+    "meaning": "张口呼气。；象声词，形容笑声。"
+  }
+]

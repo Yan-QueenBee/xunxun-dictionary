@@ -866,6 +866,18 @@ async function loadDictionary(){
     if(!resp.ok) throw new Error('HTTP '+resp.status);
     DICT=await resp.json();
     DICT.forEach(e=>{ DICT_MAP[e.char]=e; });
+    // Also try loading the large dataset
+    try{
+      const resp2=await fetch('./dict-large.json');
+      if(resp2.ok){
+        const large=await resp2.json();
+        let added=0;
+        large.forEach(e=>{
+          if(!DICT_MAP[e.char]){ DICT.push(e); DICT_MAP[e.char]=e; added++; }
+        });
+        if(added>0) console.log('Loaded '+added+' extra chars from dict-large.json');
+      }
+    }catch(e){ console.log('No dict-large.json (optional)'); }
     DATA_READY=true;
     onDataReady();
   }catch(err){
