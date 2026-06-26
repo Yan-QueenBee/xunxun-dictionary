@@ -1295,8 +1295,8 @@ function warmUpSpeech() {
     const u = new SpeechSynthesisUtterance('');
     u.volume = 0; u.lang = 'en-US';
     u.onstart = () => { speechReady = true; };
-    speechSynthesis.cancel();
-    speechSynthesis.speak(u);
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(u);
     speechReady = true;
   } catch(e) {}
 }
@@ -1304,7 +1304,7 @@ document.addEventListener('click', warmUpSpeech, {once: true});
 document.addEventListener('touchstart', warmUpSpeech, {once: true});
 
 function stopSpeech() {
-  try { speechSynthesis.cancel(); } catch(e) {}
+  try { window.speechSynthesis.cancel(); } catch(e) {}
   if (currentSpeech) { clearTimeout(currentSpeech._timer); currentSpeech = null; }
   const pb = document.getElementById('alphaPlayBtn');
   if (pb) pb.classList.remove('playing');
@@ -1330,7 +1330,7 @@ function speakLetter(item) {
           if (pb) pb.classList.remove('playing');
         }
       }, 3000);
-      speechSynthesis.speak(u);
+      window.speechSynthesis.speak(u);
     } catch(e) {
       currentSpeech = null;
       const pb = document.getElementById('alphaPlayBtn');
@@ -1348,7 +1348,7 @@ function speakWord(word) {
       currentSpeech = u;
       u.onend = u.onerror = () => { currentSpeech = null; };
       u._timer = setTimeout(() => { if (currentSpeech === u) currentSpeech = null; }, 3000);
-      speechSynthesis.speak(u);
+      window.speechSynthesis.speak(u);
     } catch(e) { currentSpeech = null; }
   }, 50);
 }
