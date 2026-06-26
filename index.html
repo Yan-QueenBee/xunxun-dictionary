@@ -725,6 +725,128 @@ body {
   .result-inner { padding: 18px 14px; }
   .info-block { padding: 14px 14px; }
 }
+
+/* ========================================
+   Mode Switcher
+   ======================================== */
+.mode-switcher {
+  display: flex; gap: 8px; padding: 4px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: var(--radius-xl);
+}
+.mode-btn {
+  flex:1; padding: 12px 16px; border: none; border-radius: var(--radius-xl);
+  background: transparent; font-size: 0.95rem; font-weight: 600;
+  font-family: var(--font-body); cursor: pointer;
+  color: var(--text-secondary); transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.mode-btn.active {
+  background: rgba(255,255,255,0.5); color: var(--text-primary);
+  box-shadow: 0 2px 12px rgba(149,120,180,0.12);
+}
+.mode-btn .emoji { margin-right: 4px; }
+
+/* ========================================
+   Alphabet Cards Grid
+   ======================================== */
+.alpha-section { display: none; }
+.alpha-section.active { display: block; animation: cardEnter 0.5s cubic-bezier(0.34,1.56,0.64,1); }
+.alpha-grid {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 10px;
+  padding: 16px 18px;
+}
+.alpha-card {
+  aspect-ratio: 1; border-radius: var(--radius-md);
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255,255,255,0.4);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; font-weight: 700; cursor: pointer;
+  color: var(--text-primary); transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+  box-shadow: 0 4px 16px rgba(149,120,180,0.05);
+  position: relative; overflow: hidden;
+}
+.alpha-card::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(200,170,230,0.15), transparent);
+  opacity: 0; transition: opacity 0.3s;
+}
+.alpha-card:hover::after, .alpha-card:active::after { opacity: 1; }
+.alpha-card:active { transform: scale(0.9); }
+.alpha-card.vowel { border-color: rgba(240,165,192,0.5); color: #c47da0; }
+.alpha-card:nth-child(5n+1) { animation-delay: 0.02s; }
+.alpha-card:nth-child(5n+2) { animation-delay: 0.06s; }
+.alpha-card:nth-child(5n+3) { animation-delay: 0.10s; }
+.alpha-card:nth-child(5n+4) { animation-delay: 0.14s; }
+.alpha-card:nth-child(5n+5) { animation-delay: 0.18s; }
+
+/* ========================================
+   Alphabet Detail
+   ======================================== */
+.alpha-detail { display: none; }
+.alpha-detail.active { display: block; animation: cardEnter 0.5s cubic-bezier(0.34,1.56,0.64,1); }
+.alpha-detail-inner { padding: 24px 22px; }
+.alpha-letter-display { text-align: center; margin-bottom: 16px; }
+.alpha-letter-big {
+  font-size: 6rem; font-weight: 800; line-height: 1;
+  background: linear-gradient(180deg, #8098d0 0%, #c47da0 50%, #f0a5c0 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; filter: drop-shadow(0 6px 20px rgba(160,180,220,0.35));
+  animation: charFloat 3s ease-in-out infinite; display: inline-block;
+}
+.alpha-letter-small {
+  font-size: 1.8rem; color: var(--text-secondary); font-weight: 500; margin-top: 4px;
+}
+.alpha-play-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 12px auto; padding: 12px 28px;
+  border-radius: var(--radius-xl); border: 1.5px solid rgba(160,200,240,0.4);
+  background: rgba(255,255,255,0.3); backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 1.1rem; font-weight: 600; color: var(--accent-purple);
+  cursor: pointer; transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.alpha-play-btn:active { transform: scale(0.9); background: rgba(200,180,220,0.3); }
+.alpha-play-btn.playing {
+  animation: pulse 0.6s ease-in-out infinite;
+  background: rgba(180,160,220,0.3);
+}
+.alpha-examples { margin-top: 18px; }
+.alpha-word-card {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 16px; margin-bottom: 10px;
+  background: rgba(255,255,255,0.22); border-radius: var(--radius-md);
+  border: 1px solid rgba(255,255,255,0.35); transition: all 0.3s;
+}
+.alpha-word-card:hover { background: rgba(255,255,255,0.3); transform: translateX(2px); }
+.alpha-word-emoji { font-size: 2.5rem; width: 56px; text-align: center; flex-shrink: 0; }
+.alpha-word-info { flex: 1; }
+.alpha-word-en { font-size: 1.1rem; font-weight: 600; color: var(--text-primary); }
+.alpha-word-zh { font-size: 0.85rem; color: var(--text-secondary); margin-top: 2px; }
+.alpha-word-pronounce {
+  font-size: 0.78rem; color: var(--text-light);
+  background: rgba(160,200,240,0.15); padding: 2px 8px;
+  border-radius: 10px; margin-left: 6px;
+}
+.alpha-back-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 8px 16px; border-radius: var(--radius-xl);
+  border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;
+  margin-bottom: 8px; transition: all 0.3s;
+}
+.alpha-back-btn:active { background: rgba(200,180,220,0.3); }
+
+@media (max-width: 400px) {
+  .alpha-grid { grid-template-columns: repeat(4,1fr); gap: 8px; padding: 12px 14px; }
+  .alpha-card { font-size: 1.6rem; border-radius: var(--radius-sm); }
+  .alpha-letter-big { font-size: 4.5rem; }
+  .alpha-word-emoji { font-size: 2rem; width: 44px; }
+}
+
 </style>
 </head>
 <body>
@@ -751,6 +873,15 @@ body {
   </div>
 
   <!-- Search -->
+  
+  <!-- Mode Switcher -->
+  <div class="glass-card" style="padding:6px;">
+    <div class="mode-switcher" id="modeSwitcher">
+      <button class="mode-btn active" data-mode="chinese"><span class="emoji">📖</span> 汉字字典</button>
+      <button class="mode-btn" data-mode="alphabet"><span class="emoji">🔤</span> 字母乐园</button>
+    </div>
+  </div>
+
   <div class="glass-card search-section">
     <div class="search-wrapper" id="searchWrapper">
       <span class="search-icon">🔍</span>
@@ -788,6 +919,17 @@ body {
   </div>
 
   <!-- History -->
+  
+  <!-- Alphabet Cards -->
+  <div class="glass-card alpha-section" id="alphaSection">
+    <div class="alpha-grid" id="alphaGrid"></div>
+  </div>
+
+  <!-- Alphabet Detail -->
+  <div class="glass-card alpha-detail" id="alphaDetail">
+    <div class="alpha-detail-inner" id="alphaDetailInner"></div>
+  </div>
+
   <div class="glass-card history-section" id="historySection">
     <div class="history-header">
       <span class="history-title">🕐 最近看过</span>
@@ -1061,6 +1203,206 @@ document.addEventListener('click',e=>{
   if(!searchWrapper.contains(e.target)&&!suggestionsEl.contains(e.target)) suggestionsEl.classList.remove('active');
 });
 document.body.addEventListener('touchmove',e=>{if(e.target.closest('.suggestions')) return;},{passive:true});
+
+
+// ── Alphabet Data ──────────────────────
+const ALPHABET = [
+  {letter:'A',pron:'ei',vowel:true,words:[
+    {en:'Apple',zh:'苹果',emoji:'🍎'},{en:'Ant',zh:'蚂蚁',emoji:'🐜'},{en:'Angel',zh:'天使',emoji:'👼'}
+  ]},
+  {letter:'B',pron:'bi',vowel:false,words:[
+    {en:'Bear',zh:'小熊',emoji:'🐻'},{en:'Ball',zh:'球',emoji:'⚽'},{en:'Bird',zh:'小鸟',emoji:'🐦'}
+  ]},
+  {letter:'C',pron:'si',vowel:false,words:[
+    {en:'Cat',zh:'猫咪',emoji:'🐱'},{en:'Cake',zh:'蛋糕',emoji:'🎂'},{en:'Car',zh:'汽车',emoji:'🚗'}
+  ]},
+  {letter:'D',pron:'di',vowel:false,words:[
+    {en:'Dog',zh:'小狗',emoji:'🐶'},{en:'Duck',zh:'鸭子',emoji:'🦆'},{en:'Doll',zh:'娃娃',emoji:'🎎'}
+  ]},
+  {letter:'E',pron:'i',vowel:true,words:[
+    {en:'Egg',zh:'鸡蛋',emoji:'🥚'},{en:'Elephant',zh:'大象',emoji:'🐘'},{en:'Eye',zh:'眼睛',emoji:'👁️'}
+  ]},
+  {letter:'F',pron:'ef',vowel:false,words:[
+    {en:'Fish',zh:'鱼',emoji:'🐟'},{en:'Flower',zh:'花朵',emoji:'🌸'},{en:'Fox',zh:'狐狸',emoji:'🦊'}
+  ]},
+  {letter:'G',pron:'ji',vowel:false,words:[
+    {en:'Girl',zh:'女孩',emoji:'👧'},{en:'Goat',zh:'山羊',emoji:'🐐'},{en:'Gift',zh:'礼物',emoji:'🎁'}
+  ]},
+  {letter:'H',pron:'eichi',vowel:false,words:[
+    {en:'House',zh:'房子',emoji:'🏠'},{en:'Horse',zh:'小马',emoji:'🐴'},{en:'Heart',zh:'爱心',emoji:'❤️'}
+  ]},
+  {letter:'I',pron:'ai',vowel:true,words:[
+    {en:'Ice',zh:'冰块',emoji:'🧊'},{en:'Island',zh:'小岛',emoji:'🏝️'},{en:'Igloo',zh:'冰屋',emoji:'🏔️'}
+  ]},
+  {letter:'J',pron:'jei',vowel:false,words:[
+    {en:'Juice',zh:'果汁',emoji:'🧃'},{en:'Jelly',zh:'果冻',emoji:'🍮'},{en:'Jump',zh:'跳跃',emoji:'🦘'}
+  ]},
+  {letter:'K',pron:'kei',vowel:false,words:[
+    {en:'King',zh:'国王',emoji:'🤴'},{en:'Kite',zh:'风筝',emoji:'🪁'},{en:'Key',zh:'钥匙',emoji:'🔑'}
+  ]},
+  {letter:'L',pron:'el',vowel:false,words:[
+    {en:'Lion',zh:'狮子',emoji:'🦁'},{en:'Leaf',zh:'树叶',emoji:'🍃'},{en:'Love',zh:'爱',emoji:'💕'}
+  ]},
+  {letter:'M',pron:'em',vowel:false,words:[
+    {en:'Moon',zh:'月亮',emoji:'🌙'},{en:'Milk',zh:'牛奶',emoji:'🥛'},{en:'Mouse',zh:'老鼠',emoji:'🐭'}
+  ]},
+  {letter:'N',pron:'en',vowel:false,words:[
+    {en:'Nest',zh:'鸟巢',emoji:'🪺'},{en:'Nose',zh:'鼻子',emoji:'👃'},{en:'Night',zh:'夜晚',emoji:'🌙'}
+  ]},
+  {letter:'O',pron:'ou',vowel:true,words:[
+    {en:'Orange',zh:'橙子',emoji:'🍊'},{en:'Owl',zh:'猫头鹰',emoji:'🦉'},{en:'Ocean',zh:'海洋',emoji:'🌊'}
+  ]},
+  {letter:'P',pron:'pi',vowel:false,words:[
+    {en:'Pig',zh:'小猪',emoji:'🐷'},{en:'Pen',zh:'钢笔',emoji:'🖊️'},{en:'Pizza',zh:'披萨',emoji:'🍕'}
+  ]},
+  {letter:'Q',pron:'kiu',vowel:false,words:[
+    {en:'Queen',zh:'女王',emoji:'👸'},{en:'Quiet',zh:'安静',emoji:'🤫'},{en:'Question',zh:'问题',emoji:'❓'}
+  ]},
+  {letter:'R',pron:'ar',vowel:false,words:[
+    {en:'Rain',zh:'下雨',emoji:'🌧️'},{en:'Rabbit',zh:'兔子',emoji:'🐰'},{en:'Rainbow',zh:'彩虹',emoji:'🌈'}
+  ]},
+  {letter:'S',pron:'es',vowel:false,words:[
+    {en:'Sun',zh:'太阳',emoji:'☀️'},{en:'Star',zh:'星星',emoji:'⭐'},{en:'Snow',zh:'雪花',emoji:'❄️'}
+  ]},
+  {letter:'T',pron:'ti',vowel:false,words:[
+    {en:'Tree',zh:'大树',emoji:'🌳'},{en:'Tiger',zh:'老虎',emoji:'🐯'},{en:'Train',zh:'火车',emoji:'🚂'}
+  ]},
+  {letter:'U',pron:'you',vowel:true,words:[
+    {en:'Umbrella',zh:'雨伞',emoji:'☂️'},{en:'Unicorn',zh:'独角兽',emoji:'🦄'},{en:'Up',zh:'向上',emoji:'⬆️'}
+  ]},
+  {letter:'V',pron:'vi',vowel:false,words:[
+    {en:'Van',zh:'面包车',emoji:'🚐'},{en:'Violin',zh:'小提琴',emoji:'🎻'},{en:'Volcano',zh:'火山',emoji:'🌋'}
+  ]},
+  {letter:'W',pron:'dabliu',vowel:false,words:[
+    {en:'Water',zh:'水',emoji:'💧'},{en:'Whale',zh:'鲸鱼',emoji:'🐋'},{en:'Wind',zh:'风',emoji:'💨'}
+  ]},
+  {letter:'X',pron:'eks',vowel:false,words:[
+    {en:'X-ray',zh:'X光',emoji:'🩻'},{en:'Xylophone',zh:'木琴',emoji:'🎹'},{en:'Xmas',zh:'圣诞',emoji:'🎄'}
+  ]},
+  {letter:'Y',pron:'wai',vowel:false,words:[
+    {en:'Yellow',zh:'黄色',emoji:'💛'},{en:'Yogurt',zh:'酸奶',emoji:'🥛'},{en:'Yo-yo',zh:'溜溜球',emoji:'🪀'}
+  ]},
+  {letter:'Z',pron:'zi',vowel:false,words:[
+    {en:'Zebra',zh:'斑马',emoji:'🦓'},{en:'Zoo',zh:'动物园',emoji:'🏟️'},{en:'Zero',zh:'零',emoji:'0️⃣'}
+  ]},
+];
+
+// ── Mode Switching ─────────────────────
+let currentMode = 'chinese';
+const modeBtns = document.querySelectorAll('.mode-btn');
+const alphaSection = document.getElementById('alphaSection');
+const alphaDetail = document.getElementById('alphaDetail');
+const alphaGrid = document.getElementById('alphaGrid');
+const alphaDetailInner = document.getElementById('alphaDetailInner');
+
+modeBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    currentMode = btn.dataset.mode;
+    modeBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (currentMode === 'chinese') {
+      // Restore Chinese mode sections
+      document.querySelector('.search-section').style.display = '';
+      if (document.getElementById('resultSection').classList.contains('active')) {
+        document.getElementById('resultSection').style.display = '';
+        document.getElementById('welcomeSection').style.display = 'none';
+      } else {
+        document.getElementById('resultSection').style.display = '';
+        document.getElementById('welcomeSection').style.display = DATA_READY ? 'block' : 'none';
+      }
+      alphaSection.classList.remove('active');
+      alphaDetail.classList.remove('active');
+    } else {
+      // Switch to alphabet mode
+      document.querySelector('.search-section').style.display = 'none';
+      document.getElementById('resultSection').classList.remove('active');
+      document.getElementById('resultSection').style.display = 'none';
+      document.getElementById('welcomeSection').style.display = 'none';
+      alphaSection.classList.add('active');
+      alphaDetail.classList.remove('active');
+      renderAlphaCards();
+    }
+  });
+});
+
+// ── Alphabet Cards ─────────────────────
+function renderAlphaCards() {
+  alphaGrid.innerHTML = '';
+  ALPHABET.forEach((item, i) => {
+    const card = document.createElement('div');
+    card.className = 'alpha-card' + (item.vowel ? ' vowel' : '');
+    card.style.animation = 'chipPop 0.4s cubic-bezier(0.34,1.56,0.64,1) both';
+    card.style.animationDelay = (i * 0.03) + 's';
+    card.textContent = item.letter;
+    card.addEventListener('click', () => showAlphaDetail(item));
+    alphaGrid.appendChild(card);
+  });
+}
+
+// ── Alphabet Detail ────────────────────
+let currentSpeech = null;
+
+function speakLetter(item) {
+  if (currentSpeech) { window.speechSynthesis.cancel(); currentSpeech = null; }
+  const utterance = new SpeechSynthesisUtterance(item.letter);
+  utterance.lang = 'en-US';
+  utterance.rate = 0.8;
+  utterance.pitch = 1.2;
+  currentSpeech = utterance;
+  const playBtn = document.getElementById('alphaPlayBtn');
+  if (playBtn) playBtn.classList.add('playing');
+  utterance.onend = () => {
+    currentSpeech = null;
+    if (playBtn) playBtn.classList.remove('playing');
+  };
+  window.speechSynthesis.speak(utterance);
+}
+
+function speakWord(word) {
+  if (currentSpeech) { window.speechSynthesis.cancel(); currentSpeech = null; }
+  const utterance = new SpeechSynthesisUtterance(word);
+  utterance.lang = 'en-US';
+  utterance.rate = 0.75;
+  utterance.pitch = 1.1;
+  currentSpeech = utterance;
+  utterance.onend = () => { currentSpeech = null; };
+  window.speechSynthesis.speak(utterance);
+}
+
+function showAlphaDetail(item) {
+  alphaSection.classList.remove('active');
+  alphaDetail.classList.add('active');
+  alphaDetailInner.innerHTML = `
+    <button class="alpha-back-btn" onclick="goBackToAlpha()">← 返回字母表</button>
+    <div class="alpha-letter-display">
+      <span class="alpha-letter-big">${item.letter}</span>
+      <div class="alpha-letter-small">${item.letter.toLowerCase()} · /${item.pron}/</div>
+    </div>
+    <div style="text-align:center;">
+      <button class="alpha-play-btn" id="alphaPlayBtn" onclick="speakLetter(ALPHABET[${ALPHABET.findIndex(a=>a.letter===item.letter)}])">
+        🔊 点击发音
+      </button>
+    </div>
+    <div class="alpha-examples">
+      ${item.words.map(w => `
+        <div class="alpha-word-card" onclick="speakWord('${w.en}')">
+          <span class="alpha-word-emoji">${w.emoji}</span>
+          <div class="alpha-word-info">
+            <span class="alpha-word-en">${w.en}<span class="alpha-word-pronounce">🔊</span></span>
+            <div class="alpha-word-zh">${w.zh}</div>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+  window.scrollTo({ top: alphaDetail.offsetTop - 20, behavior: 'smooth' });
+}
+
+function goBackToAlpha() {
+  alphaDetail.classList.remove('active');
+  alphaSection.classList.add('active');
+  window.scrollTo({ top: alphaSection.offsetTop - 20, behavior: 'smooth' });
+}
 
 // ── Init ──
 renderHistory();
