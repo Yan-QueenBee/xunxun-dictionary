@@ -1284,34 +1284,73 @@ function renderAlphaCards() {
   });
 }
 
-// ── Alphabet Detail ────────────────────
+// ── Speech (Android-compatible) ────────
+let speechReady = false;
 let currentSpeech = null;
 
+// Warm up speech synthesis on first user tap
+function warmUpSpeech() {
+  if (speechReady) return;
+  try {
+    const u = new SpeechSynthesisUtterance('');
+    u.volume = 0; u.lang = 'en-US';
+    u.onstart = () => { speechReady = true; };
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+    speechReady = true;
+  } catch(e) {}
+}
+document.addEventListener('click', warmUpSpeech, {once: true});
+document.addEventListener('touchstart', warmUpSpeech, {once: true});
+
+function stopSpeech() {
+  try { speechSynthesis.cancel(); } catch(e) {}
+  if (currentSpeech) { clearTimeout(currentSpeech._timer); currentSpeech = null; }
+  const pb = document.getElementById('alphaPlayBtn');
+  if (pb) pb.classList.remove('playing');
+}
+
 function speakLetter(item) {
-  if (currentSpeech) { window.speechSynthesis.cancel(); currentSpeech = null; }
-  const utterance = new SpeechSynthesisUtterance(item.letter);
-  utterance.lang = 'en-US';
-  utterance.rate = 0.8;
-  utterance.pitch = 1.2;
-  currentSpeech = utterance;
-  const playBtn = document.getElementById('alphaPlayBtn');
-  if (playBtn) playBtn.classList.add('playing');
-  utterance.onend = () => {
-    currentSpeech = null;
-    if (playBtn) playBtn.classList.remove('playing');
-  };
-  window.speechSynthesis.speak(utterance);
+  stopSpeech();
+  setTimeout(() => {
+    try {
+      const u = new SpeechSynthesisUtterance(item.letter);
+      u.lang = 'en-US'; u.rate = 0.8; u.pitch = 1.2;
+      currentSpeech = u;
+      const pb = document.getElementById('alphaPlayBtn');
+      if (pb) pb.classList.add('playing');
+      u.onstart = () => { u._started = true; };
+      u.onend = u.onerror = () => {
+        currentSpeech = null;
+        if (pb) pb.classList.remove('playing');
+      };
+      u._timer = setTimeout(() => {
+        if (currentSpeech === u && !u._started) {
+          currentSpeech = null;
+          if (pb) pb.classList.remove('playing');
+        }
+      }, 3000);
+      speechSynthesis.speak(u);
+    } catch(e) {
+      currentSpeech = null;
+      const pb = document.getElementById('alphaPlayBtn');
+      if (pb) pb.classList.remove('playing');
+    }
+  }, 50);
 }
 
 function speakWord(word) {
-  if (currentSpeech) { window.speechSynthesis.cancel(); currentSpeech = null; }
-  const utterance = new SpeechSynthesisUtterance(word);
-  utterance.lang = 'en-US';
-  utterance.rate = 0.75;
-  utterance.pitch = 1.1;
-  currentSpeech = utterance;
-  utterance.onend = () => { currentSpeech = null; };
-  window.speechSynthesis.speak(utterance);
+  stopSpeech();
+  setTimeout(() => {
+    try {
+      const u = new SpeechSynthesisUtterance(word);
+      u.lang = 'en-US'; u.rate = 0.75; u.pitch = 1.1;
+      currentSpeech = u;
+      u.onend = u.onerror = () => { currentSpeech = null; };
+      u._timer = setTimeout(() => { if (currentSpeech === u) currentSpeech = null; }, 3000);
+      speechSynthesis.speak(u);
+    } catch(e) { currentSpeech = null; }
+  }, 50);
 }
 
 function showAlphaDetail(item) {
