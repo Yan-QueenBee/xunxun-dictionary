@@ -799,313 +799,17 @@ body {
 
 </div>
 
+
 <script>
-/* ========================================
-   Dictionary Data — 80+ characters
-   Each entry: { char, pinyin, radical, strokes, meaning, allusion, fairyTale }
-   ======================================== */
-const DICT = [
-  { char:"水", pinyin:"shuǐ", radical:"水", strokes:4,
-    meaning:"一种透明的液体，没有颜色也没有味道。我们每天都要喝水，小动物和植物也需要水。水可以变成冰，也可以变成水蒸气哦！",
-    allusion:"大禹治水——传说古时候洪水泛滥，大禹带领百姓辛苦治水十三年，三次路过家门口都没有进去，终于让河水乖乖地流进了大海。",
-    fairyTale:"《小水滴的旅行》——一颗小水滴从云朵上跳下来，落进小溪，流过田野，穿过城市，最后回到大海妈妈的怀抱里。"
-  },
-  { char:"火", pinyin:"huǒ", radical:"火", strokes:4,
-    meaning:"一种又热又亮的东西，可以给我们温暖和光明。火能煮饭、取暖，但也很危险，小朋友不能玩火哦！",
-    allusion:"燧人氏钻木取火——很久很久以前，人们还不会用火。有一位叫燧人氏的人，看到鸟儿啄树木冒出火花，就发明了钻木取火的方法，从此人们吃上了热乎乎的熟食。",
-    fairyTale:"《卖火柴的小女孩》——安徒生童话里，一个小女孩在寒冷的冬夜划亮火柴，每一次火光中都看到了温暖美好的景象。"
-  },
-  { char:"山", pinyin:"shān", radical:"山", strokes:3,
-    meaning:"地面上高高凸起来的地方。有的山矮矮的像小馒头，有的山高高的山顶上还有白雪呢！",
-    allusion:"愚公移山——有个叫愚公的老爷爷，家门口有两座大山挡住去路。他决定带着全家人把山挖掉！别人笑他傻，他说：我挖不完还有儿子，儿子挖不完还有孙子，总有一天会把山移走的。最后天神被感动了，帮他把山搬走了。",
-    fairyTale:"《一千零一夜》中的《辛巴达航海》——辛巴达在旅途中遇到了一座像宝石一样闪闪发光的大山，原来那是一只大鹏鸟的蛋！"
-  },
-  { char:"月", pinyin:"yuè", radical:"月", strokes:4,
-    meaning:"晚上挂在天上的银色圆盘。月亮有时候像眉毛，有时候像小船，有时候像圆圆的大月饼。",
-    allusion:"嫦娥奔月——古时候天上有十个太阳，后羿射下了九个，王母娘娘送给他一颗仙丹。后羿的妻子嫦娥为了不让坏人抢走仙丹，自己吞了下去，身体就轻轻地飘起来，飞到了月亮上。",
-    fairyTale:"《月亮忘记了》——幾米的绘本里，一个男孩捡到了掉进水里的月亮，他们成了好朋友。当世界在黑暗中慌乱时，男孩和月亮却拥有了最美的时光。"
-  },
-  { char:"日", pinyin:"rì", radical:"日", strokes:4,
-    meaning:"天上那个又大又亮的太阳公公，每天早上升起来，晚上落下去，给我们带来光明和温暖。",
-    allusion:"夸父追日——巨人夸父想要追上太阳，他从东海一直追到西边，渴得喝干了黄河和渭河的水，最后变成了桃树林，给后来的人遮阴解渴。",
-    fairyTale:"《北风和太阳》——北风和太阳比赛，看谁能让行人脱掉外套。北风使劲吹，行人裹得更紧；太阳暖暖地照，行人很快就把外套脱了。温柔比蛮力更厉害哦！"
-  },
-  { char:"星", pinyin:"xīng", radical:"日", strokes:9,
-    meaning:"夜空中一闪一闪的小亮点，像撒在黑布上的钻石。其实每一颗星星都是很远很远的太阳呢！",
-    allusion:"牛郎织女——天上有一条银河，银河这边住着牛郎，那边住着织女。他们相爱却被分开，每年只有七月初七这一天，喜鹊会搭成桥让他们相见。",
-    fairyTale:"《小王子》——小王子住在B-612号小行星上，他有一朵心爱的玫瑰花。每天晚上他只要把椅子挪几步，就能看到美丽的日落。"
-  },
-  { char:"花", pinyin:"huā", radical:"艹", strokes:7,
-    meaning:"植物开出的美丽花朵，有红的、黄的、粉的、白的，闻起来香香的。花儿谢了会结出果实。",
-    allusion:"武则天与牡丹——女皇帝武则天下命令让百花在寒冬开放，只有牡丹不肯，武则天一生气把牡丹从长安贬到了洛阳。没想到牡丹在洛阳开得更加美丽，洛阳从此成了牡丹花城。",
-    fairyTale:"《花仙子》——小女孩玛丽在花园里遇到了一位花仙子，花仙子带着她参观了花朵里的世界，每一朵花里都住着一个小精灵哦！"
-  },
-  { char:"鸟", pinyin:"niǎo", radical:"鸟", strokes:5,
-    meaning:"一种有翅膀、有羽毛的动物，大多数会飞。鸟儿用树枝和草做窝，生下鸟蛋孵出小鸟宝宝。",
-    allusion:"精卫填海——炎帝的小女儿到东海游玩时被淹死了，变成了一只名叫精卫的小鸟。她每天从西山上衔来小石头和树枝扔进大海，发誓要把大海填平。",
-    fairyTale:"《丑小鸭》——安徒生童话里，一只小鸭子因为长得不一样被大家嘲笑。可是春天来的时候，它变成了一只美丽的白天鹅！"
-  },
-  { char:"鱼", pinyin:"yú", radical:"鱼", strokes:8,
-    meaning:"生活在水里的动物，身上有鳞片，用鳍游泳。金鱼、鲤鱼、小丑鱼都是鱼家族的成员哦。",
-    allusion:"鲤鱼跳龙门——传说黄河里的鲤鱼如果能跳过龙门，就会变成龙飞上天。每一年都有很多勇敢的小鲤鱼去挑战，跳过去的就变成了威武的龙。",
-    fairyTale:"《海的女儿》——安徒生童话里，美丽的小人鱼为了见到心爱的王子，用美妙的声音跟海巫婆换了一双人类的腿。"
-  },
-  { char:"马", pinyin:"mǎ", radical:"马", strokes:3,
-    meaning:"一种跑得很快的动物，有四条长长的腿和一条大尾巴。古时候人们骑马打仗、送信、旅行。",
-    allusion:"老马识途——春天的时候管仲和齐桓公去打战，回来的路上迷路了。管仲说：让老马走在前面吧，它们认识路。果然老马带着大家找到了回家的路。",
-    fairyTale:"《小马过河》——小马要过河，松鼠说水很深不能过，老牛说水很浅很容易。小马自己试了试，发现水不深也不浅，刚刚好。做事要自己试一试才知道呀！"
-  },
-  { char:"龙", pinyin:"lóng", radical:"龙", strokes:5,
-    meaning:"中国传说中的神奇动物，能飞上天也能潜入深海，会呼风唤雨。龙长着鹿角、蛇身、鱼鳞、鹰爪，是我们中华民族的象征。",
-    allusion:"叶公好龙——有个叫叶公的人非常喜欢龙，家里到处都画着龙。天上的真龙知道了很感动，就下来见叶公。没想到叶公一看到真龙，吓得转身就跑！原来他喜欢的只是假龙呀。",
-    fairyTale:"《哪吒闹海》——小英雄哪吒用混天绫和乾坤圈大战东海龙王三太子，保护了陈塘关的百姓，最后在师父太乙真人的帮助下化身为莲花童子。"
-  },
-  { char:"人", pinyin:"rén", radical:"人", strokes:2,
-    meaning:"就是我们人类呀！每个人都不一样，但都有聪明的头脑和温暖的心。小朋友们要做一个善良有爱心的好人。",
-    allusion:"女娲造人——天地刚分开的时候，世界上只有山川河流却没有人类。女娲娘娘用黄土捏出了一个个小人，轻轻一吹，小人们就活了过来，欢快地跑来跑去。",
-    fairyTale:"《匹诺曹》——老木匠用木头做了一个木偶，取名叫匹诺曹。仙女让匹诺曹活了，但只要他一说谎话，鼻子就会变长！"
-  },
-  { char:"大", pinyin:"dà", radical:"大", strokes:3,
-    meaning:"跟小相反。大象很大，蚂蚁很小。大人的手很大，小朋友的手还小小的，但会长大的哦！",
-    allusion:"盘古开天地——很久以前宇宙像个大鸡蛋，盘古在里面睡了一万八千年。他醒来后用大斧头劈开了混沌，轻的东西升上去变成天，重的东西沉下去变成地。盘古每天长高一丈，天每天升高一丈，过了好久好久才有了现在的世界。",
-    fairyTale:"《巨人的花园》——王尔德的童话里，巨人有一个美丽的大花园，但他不许孩子们进去玩。从那以后花园一直停留在冬天，直到巨人学会了分享，春天才重新回到花园。"
-  },
-  { char:"天", pinyin:"tiān", radical:"大", strokes:4,
-    meaning:"我们头顶上蓝色的大罩子。天上有太阳、月亮、星星和云朵。天很高很高，鸟儿在天上飞，飞机也在天上飞呢。",
-    allusion:"女娲补天——古时候天空破了一个大洞，洪水和大火不断涌出来。女娲娘娘炼了五色石头，把天上的窟窿补好了，又用乌龟的四条腿撑住了天的四角。",
-    fairyTale:"《杰克与魔豆》——小杰克用一颗神奇的魔豆种出了通向天空的豆茎。他勇敢地爬上天空，在巨人的城堡里找到了一只会下金蛋的母鸡。"
-  },
-  { char:"地", pinyin:"dì", radical:"土", strokes:6,
-    meaning:"我们脚下踩着的就是地。地上长着花草树木，住着各种动物。地震的时候地会晃动，那是地球在伸懒腰呢。",
-    allusion:"盘古化生万物——盘古死后，他的身体变成了大地上的万物：眼睛变成日月，血液变成河流，毛发变成草木，骨头变成山石，呼吸变成风云。",
-    fairyTale:"《地心游记》——儒勒·凡尔纳的小说里，教授和他的侄子从火山口进入地心，发现了地下的大海、蘑菇森林和远古恐龙！"
-  },
-  { char:"春", pinyin:"chūn", radical:"日", strokes:9,
-    meaning:"一年四季中的第一个季节。春天天气变暖，小草绿了，花儿开了，小燕子从南方飞回来了，到处生机勃勃。",
-    allusion:"立春打春牛——古代每到立春这一天，人们会用泥土做一头牛，然后用鞭子打它，表示催促耕牛赶紧春耕。这头牛就叫春牛，里面装着五谷，打碎后大家抢着拿回家，祝福丰收。",
-    fairyTale:"《春天在哪里》——小青蛙呱呱从冬眠中醒来，到处问：春天在哪里呀？蜜蜂说春天在花蕊里，燕子说春天在柳枝上，太阳公公说春天就在你的眼睛里呀！"
-  },
-  { char:"秋", pinyin:"qiū", radical:"禾", strokes:9,
-    meaning:"一年中最舒服的季节，天气凉凉的，树叶变黄变红，果实都成熟了，田里的稻谷也弯下了腰。",
-    allusion:"一叶知秋——一片树叶落下，就知道秋天要来了。古时候的诗人最喜欢秋天了，他们写了好多好多关于秋天的美丽诗句。",
-    fairyTale:"《秋风先生和落叶娃娃》——秋风先生吹着口哨来了，落叶娃娃们穿上金黄和火红的新衣裳，从树妈妈的怀里跳下来，跟着秋风先生去远方旅行。"
-  },
-  { char:"风", pinyin:"fēng", radical:"风", strokes:4,
-    meaning:"空气流动就变成了风。轻轻的风吹在脸上痒痒的，大风能把树吹歪，台风能把屋顶掀走呢！",
-    allusion:"诸葛亮借东风——三国时期，诸葛亮和周瑜在赤壁和曹操打仗。诸葛亮算准了风向，在冬天借来了东风，用火攻把曹操的大船全都烧光了。",
-    fairyTale:"《三只小猪》——三只小猪盖房子，大灰狼来了，使劲一吹，草房子飞了，木头房子也倒了，只有用砖头盖的房子牢牢的，大灰狼怎么吹也吹不倒。"
-  },
-  { char:"云", pinyin:"yún", radical:"二", strokes:4,
-    meaning:"天上飘着的白白软软的东西，像棉花糖一样。云是由小水滴组成的，云里的水滴多了就会下雨。",
-    allusion:"巫山云雨——楚国的国王在巫山游玩时梦到一位美丽的女子，女子说她是巫山的神女，早上变成云，晚上变成雨。后来人们用云雨来形容美好的相遇。",
-    fairyTale:"《云朵面包》——韩国绘本里，两只小猫发现了一朵挂在树上的小云朵，猫妈妈把云朵做成面包，吃了云朵面包，小猫们都飘了起来，飞着去给上班的爸爸送早餐。"
-  },
-  { char:"雨", pinyin:"yǔ", radical:"雨", strokes:8,
-    meaning:"从云朵里落下来的水滴。下雨了，大地喝饱了水，植物们开心地生长。雨后天上还会出现彩虹呢！",
-    allusion:"商汤祈雨——商朝的时候天下大旱，庄稼都快干死了。国王商汤剪掉自己的头发和指甲，跪在桑林里向天祈求下雨，他的真诚感动了上天，大雨哗啦啦地下了起来。",
-    fairyTale:"《下雨了》——小蚂蚁们排着队搬家，蜻蜓飞得很低很低，青蛙在池塘边呱呱叫，原来它们都知道要下雨啦！只有小花猫还在外面玩，被淋成了落汤鸡。"
-  },
-  { char:"雪", pinyin:"xuě", radical:"雨", strokes:11,
-    meaning:"冬天从天上飘下来的白色小花，冰凉冰凉的。雪花有六个瓣，每一片雪花的形状都不一样哦！",
-    allusion:"程门立雪——宋朝的杨时和游酢去拜访老师程颐，老师正在睡午觉，他们就站在门外等。天下起了大雪，等老师醒来，门外的雪已经积了一尺多深了。",
-    fairyTale:"《白雪公主》——格林童话里，一个皮肤像雪一样白的公主，为了躲避坏心肠皇后的迫害，逃进了森林，遇到了七个善良的小矮人。"
-  },
-  { char:"树", pinyin:"shù", radical:"木", strokes:9,
-    meaning:"长在地上的植物，有粗壮的树干和茂密的枝叶。树可以活很久很久，最老的树有好几千岁了呢！",
-    allusion:"前人栽树后人乘凉——明朝的时候，有个叫胡叔廉的人种了很多树，别人问他为什么，他说：我种树不是为了自己，是给以后的人遮阴凉呀。",
-    fairyTale:"《爱心树》——谢尔·希尔弗斯坦的绘本里，一棵大树爱上了一个小男孩。男孩小的时候在树下玩，长大后每次回来，树都把自己的一切给男孩：苹果、树枝、树干……"
-  },
-  { char:"草", pinyin:"cǎo", radical:"艹", strokes:9,
-    meaning:"绿色的小植物，长在地面上。小草虽然很小，但很坚强，石头压着它也能从缝隙里钻出来。",
-    allusion:"神农尝百草——远古时代人们生了病不知道怎么治。炎帝神农氏为了给百姓治病，亲自去尝各种草药，一天中毒七十多次也不放弃，最后发现了许多能治病的草药。",
-    fairyTale:"《一株小草的故事》——墙角有一株小草觉得自己很没用，花儿笑它没有颜色，大树笑它长得矮。有一天一只受伤的小鸟飞来，小草用它柔软的叶子给小鸟当被子，小鸟说：你是最温暖的草。"
-  },
-  { char:"虎", pinyin:"hǔ", radical:"虍", strokes:8,
-    meaning:"森林里最威猛的大猫，身上有漂亮的条纹，额头上有个王字花纹。老虎是山中之王，但现在野生的老虎越来越少了。",
-    allusion:"武松打虎——水浒传里的大英雄武松，在景阳冈上遇到了一只凶猛的大老虎。武松喝了一碗酒，赤手空拳把老虎打死了，成了人人称赞的打虎英雄。",
-    fairyTale:"《老虎来喝下午茶》——英国绘本里，一天下午门铃响了，居然是一只大老虎！老虎礼貌地进了门，吃光了家里的食物，还把水龙头里的水都喝干了。"
-  },
-  { char:"兔", pinyin:"tù", radical:"儿", strokes:8,
-    meaning:"毛茸茸的小动物，长着长长的耳朵和短尾巴，走起路来一跳一跳的。兔子爱吃萝卜和青菜，是月亮上的玉兔哦。",
-    allusion:"守株待兔——有一个农夫，看见一只兔子撞在树桩上死了，他高兴地捡走了兔子。从此他就不再干活了，天天守在树桩旁等兔子。结果一只兔子也没等到，庄稼也全枯死了。",
-    fairyTale:"《龟兔赛跑》——骄傲的小白兔看不起慢吞吞的小乌龟，决定比赛跑步。兔子跑到一半就睡着了，乌龟虽然慢，但一直不停地爬，最后居然赢了！"
-  },
-  { char:"象", pinyin:"xiàng", radical:"豕", strokes:11,
-    meaning:"陆地上最大的动物，有长长的鼻子和像扇子一样的大耳朵。大象很聪明，记忆力特别好，还非常爱护自己的家人。",
-    allusion:"曹冲称象——三国时有人送给曹操一头大象，大家都想知道大象有多重，可是没有那么大的一杆秤。曹操的小儿子曹冲把大象赶到船上，在船身上做记号，再换成石头称重，就算出了大象的重量。",
-    fairyTale:"《小象巴巴尔》——法国经典童话，一只小象的妈妈被猎人打死了，巴巴尔逃到了城市里。他学会了穿西装、开车，最后回到森林里当上了大象王国的国王。"
-  },
-  { char:"海", pinyin:"hǎi", radical:"氵", strokes:10,
-    meaning:"比湖泊大很多很多的水域，海水是咸的，里面有鲸鱼、海豚、珊瑚和各种各样的鱼。大海占地球表面的一大部分呢。",
-    allusion:"精卫填海——炎帝的小女儿被大海淹死后，变成了一只叫精卫的小鸟。她每天从山上衔来石子和树枝投入大海，发誓要把大海填平，不让它再伤害别人。",
-    fairyTale:"《海底两万里》——凡尔纳的科幻小说里，神秘船长尼摩驾驶鹦鹉螺号潜艇，带领阿龙纳斯教授在海底漫游，看到了海底火山、珊瑚森林和巨大的章鱼。"
-  },
-  { char:"梦", pinyin:"mèng", radical:"夕", strokes:11,
-    meaning:"晚上睡觉时脑海中出现的画面和故事。有时候梦见自己在飞，有时候梦见吃好吃的……梦是大脑在睡觉时编的故事。",
-    allusion:"庄周梦蝶——古代哲学家庄子做了一个梦，梦见自己变成了一只翩翩飞舞的蝴蝶，快乐极了。醒来后他想了想，忍不住问：到底是庄子做了梦变成蝴蝶，还是蝴蝶在梦里变成了庄子呢？",
-    fairyTale:"《爱丽丝梦游仙境》——小女孩爱丽丝跟着一只会说话的兔子掉进了兔子洞，来到了一个充满奇幻的梦境世界，遇见了会隐身的猫、暴躁的红心皇后……"
-  },
-  { char:"笑", pinyin:"xiào", radical:"竹", strokes:10,
-    meaning:"开心的时候嘴角向上弯，发出哈哈哈的声音。笑能让人快乐，也能把快乐传给别人。多笑一笑，每天都开心！",
-    allusion:"千金一笑——周朝有个国王叫周幽王，他有一个爱妃叫褒姒，褒姒从来不笑。周幽王为了逗她笑，点燃了报警用的烽火台，请侯们急忙带兵赶来才发现被骗了。褒姒果然笑了，但后来真的有敌人来犯时，再也没人相信烽火了。",
-    fairyTale:"《笑猫日记》——杨红樱的童话里，有一只与众不同的猫，它一生下来就会笑！它能听懂人话，会帮助身边的小朋友解决各种烦恼。"
-  },
-  { char:"爱", pinyin:"ài", radical:"爫", strokes:10,
-    meaning:"心里装着别人，关心别人，愿意为别人付出。爸爸妈妈爱我们，我们也爱他们。爱是最温暖的感觉。",
-    allusion:"孟母三迁——孟子小时候，他家住在墓地旁，孟子就学哭丧。孟母搬家到市场旁，孟子学叫卖。孟母又搬家到学校旁，孟子终于开始好好学习。孟母为了孩子付出的这份心，就是最深的母爱。",
-    fairyTale:"《猜猜我有多爱你》——小兔子和大兔子比谁爱谁更多。小兔子张开手臂说：我爱你有这么多！大兔子也张开更长的手臂说：我爱你有这么多！"
-  },
-  { char:"家", pinyin:"jiā", radical:"宀", strokes:10,
-    meaning:"我们住的地方，有爸爸妈妈和亲人。家不一定很大，但一定很温暖。家是我们最安心最幸福的港湾。",
-    allusion:"大禹治水三过家门而不入——大禹结婚才四天就出门治水了，后来他有三次路过自己家门口，听到孩子的哭声都没有进去。不是他不想家，是为了让更多人有个安全的家。",
-    fairyTale:"《三只小猪盖房子》——猪大哥盖了草房子，猪二哥盖了木头房子，猪小弟辛辛苦苦盖了砖房子。大灰狼来了，只有猪小弟的砖房子保护了大家，一家人终于有了一个安全的家。"
-  },
-  { char:"光", pinyin:"guāng", radical:"儿", strokes:6,
-    meaning:"照亮世界的东西。太阳有光，灯也有光，萤火虫的肚子也会发光！有了光我们才能看见五彩缤纷的世界。",
-    allusion:"凿壁偷光——汉朝有个叫匡衡的孩子，家里很穷买不起灯油。他在墙上凿了一个小洞，借邻居家的灯光来读书。后来他成了很有学问的人。",
-    fairyTale:"《萤火虫找朋友》——夏天的夜晚，一只小萤火虫提着小灯笼飞来飞去。它用自己的光帮助迷路的小蚂蚁找到了家，帮助掉队的小蜜蜂回到了蜂巢，最后它也有了很多好朋友。"
-  },
-  { char:"路", pinyin:"lù", radical:"足", strokes:13,
-    meaning:"人们走出来的或者修出来的通道。小路弯弯绕绕，大路又宽又直。人生就像一条路，一步一步往前走。",
-    allusion:"丝绸之路——两千多年前，中国汉朝的张骞开辟了一条从长安到西域的长长商路。中国的丝绸、茶叶和瓷器沿着这条路走向了世界，西域的葡萄、石榴也传到了中国。",
-    fairyTale:"《绿野仙踪》——多萝西被龙卷风吹到了一个神奇的地方，她要沿着黄砖路走到翡翠城去找大魔法师奥兹。路上遇到了稻草人、铁皮人和胆小的狮子，一起勇敢地前进。"
-  },
-  { char:"金", pinyin:"jīn", radical:"金", strokes:8,
-    meaning:"一种黄灿灿的贵重金属，闪闪发光，很值钱。金子可以做首饰，古时候还用金子做钱币呢。但世界上最珍贵的不是金子，是善良的心。",
-    allusion:"点石成金——传说仙人用手一指，就能把石头变成金子。有个人求仙人教他这个本领，仙人说：那你先把心里的贪念去掉吧。",
-    fairyTale:"《渔夫和金鱼》——普希金的童话里，老渔夫放生了一条会说话的金鱼，金鱼答应满足渔夫妻子的任何愿望。但老太婆越来越贪心，什么都想要，最后金鱼收回了所有赏赐。"
-  },
-  { char:"玉", pinyin:"yù", radical:"玉", strokes:5,
-    meaning:"一种温润美丽的石头，有白色的、绿色的、紫色的。中国人很喜欢玉，觉得玉是品德高尚的象征。",
-    allusion:"和氏璧——楚国有个叫卞和的人在山里找到一块玉石，献给国王，国王以为是石头把他腿砍了。后来新国王登基，卞和抱着玉石哭了三天三夜，新国王让人切开一看，原来是一块绝世美玉！",
-    fairyTale:"《宝玉奇缘》——一块小玉石被雕刻成小兔子的模样，小主人天天把它戴在身上，跟它说话。有一天小兔子不见了，小主人急哭了。原来小玉石为了帮小主人找到丢的钥匙，自己滚到了角落里。"
-  },
-  { char:"心", pinyin:"xīn", radical:"心", strokes:4,
-    meaning:"身体里怦怦跳的器官，也是我们产生感情的地方。开心的时候心像小鸟在唱歌，难过的时候心像有块大石头压着。",
-    allusion:"比干挖心——商朝的大忠臣比干，为了让纣王改邪归正，苦苦劝谏。纣王生气了，说：听说圣人的心有七窍，把你的心挖出来看看！比干挖出心脏，走出宫门，因为没有了心，他问路边的人：人没有心能活吗？大家说不能，比干就倒下了。",
-    fairyTale:"《快乐王子》——王尔德的童话里，城市广场上竖立着一座快乐王子的雕像。他让小燕子把他身上的金片和宝石都啄下来送给穷人，自己的心虽然裂开了，却是最温暖的。"
-  },
-  { char:"石", pinyin:"shí", radical:"石", strokes:5,
-    meaning:"硬硬的、不会动的东西，大山就是石头组成的。石头看起来不起眼，但经过打磨也能变成美丽的宝石。",
-    allusion:"米芾拜石——宋朝大书法家米芾非常喜欢石头，有一天他看到一块形状特别好看的石头，竟然穿着官服恭恭敬敬地向石头行礼，叫它石兄。",
-    fairyTale:"《西游记》开篇——花果山上有一块几丈高的大石头，吸收了天地的灵气。有一天石头突然裂开了，蹦出来一只石猴子——他就是后来大闹天宫的孙悟空！"
-  },
-  { char:"竹", pinyin:"zhú", radical:"竹", strokes:6,
-    meaning:"一种又高又直的植物，中空有节，四季常青。竹子长大前是竹笋，可以吃；长大后可以做筷子、笛子和纸张。",
-    allusion:"胸有成竹——宋朝画家文同非常爱画竹子，他在院子里种了很多竹子，每天观察。别人问他为什么画得这么好，他说：在下笔之前，竹子已经在我胸中了。",
-    fairyTale:"《竹取物语》——日本最古老的童话，一个老爷爷在竹林里发现了一个发光的竹子，竹子里有一个小小的女孩，取名叫辉夜姬。辉夜姬长大后美若天仙，很多王子来求婚……"
-  },
-  { char:"琴", pinyin:"qín", radical:"王", strokes:12,
-    meaning:"一种能弹出美妙音乐的乐器。古琴有七根弦，轻轻拨动就能发出流水一样的声音。音乐是从心里流出来的。",
-    allusion:"伯牙绝弦——伯牙弹琴，钟子期听琴。伯牙心里想着高山，钟子期就说：琴声像高山！伯牙心里想着流水，钟子期就说：琴声像流水！钟子期死后，伯牙把琴弦剪断，再也不弹琴了，因为世界上再也没有能听懂他琴声的人了。",
-    fairyTale:"《不来梅的音乐家》——格林童话里，一头驴、一只狗、一只猫和一只公鸡老了被主人嫌弃，它们结伴去不来梅当音乐家。路上还用自己的叫声吓跑了强盗！"
-  },
-  { char:"画", pinyin:"huà", radical:"田", strokes:8,
-    meaning:"用笔把看到或想到的东西变成纸上的图案。画面可以是真实的，也可以是想象中的。每个小朋友都是天生的小画家！",
-    allusion:"画龙点睛——南北朝有位大画家张僧繇，他在墙上画了四条龙，但都没有画眼睛。别人问他为什么，他说：画了眼睛龙就飞走了。大家不信，他给两条龙点上了眼睛，突然电闪雷鸣，那两条龙从墙上飞上了天！",
-    fairyTale:"《神笔马良》——穷孩子马良得到了一支神笔，画什么都会变成真的。他为穷人画牛画锄头，大官知道了要抢神笔，马良用智慧和神笔战胜了坏人。"
-  },
-  { char:"虹", pinyin:"hóng", radical:"虫", strokes:9,
-    meaning:"雨后天空中出现的一座彩色拱桥，有红橙黄绿青蓝紫七种颜色！彩虹是太阳光和水滴一起变出的魔法。",
-    allusion:"虹化传说——古人认为彩虹是一条彩色的大龙在雨后低头喝水。藏族传说里，看到彩虹的人会得到好运，因为那是仙女在天空中铺开的彩带。",
-    fairyTale:"《彩虹鱼》——瑞士绘本里，大海里有一条浑身长着闪闪发光鳞片的彩虹鱼，它是海底最漂亮的鱼。但它很骄傲，没有朋友。后来它把鳞片一片片送给其他小鱼，虽然没那么闪亮了，却收获了满满的友谊和快乐。"
-  },
-  { char:"梅", pinyin:"méi", radical:"木", strokes:11,
-    meaning:"冬天开放的花，有粉红色和白色的。梅花不怕寒冷，在冰天雪地里独自开放，发出淡淡的清香。",
-    allusion:"梅妻鹤子——宋朝诗人林逋隐居在西湖边的孤山上，不结婚也不要孩子，他种了很多梅花，养了两只仙鹤，人们说他是以梅花为妻子、以仙鹤为孩子。",
-    fairyTale:"《梅花鹿和小雪花》——冬天来了，梅花鹿独自走在森林里，一朵小雪花落在它的鹿角上说：我陪着你呀！后来满天雪花都飘了过来，鹿角变成了一枝盛开的梅花。"
-  },
-  { char:"兰", pinyin:"lán", radical:"八", strokes:5,
-    meaning:"一种清雅的香草，叶子细细长长的，开的花小小的，但香气能飘很远。兰花是君子之花，代表高雅的品格。",
-    allusion:"空谷幽兰——兰花生长在深山幽谷中，没有人看到它也照样静静地开着，散发着清香。就像一个人品德高尚，不需要别人夸奖，自己做好自己就够了。",
-    fairyTale:"《兰花仙子的礼物》——小姑娘兰兰救了一株快要枯死的兰花。晚上她梦见一位兰花仙子送给她一个香囊，从此兰兰走到哪里，哪里就飘着淡淡的清香，大家都喜欢和她做朋友。"
-  },
-  { char:"长", pinyin:"cháng", radical:"长", strokes:4,
-    meaning:"长度大的，跟短相反。长颈鹿的脖子长长的，长城的城墙也长长的。也读zhǎng，意思是长大、生长。",
-    allusion:"孟母断机——孟子小时候逃学回家，孟母正在织布，她拿剪刀把织了一半的布剪断了。孟子吓坏了，孟母说：你逃学就像我剪布一样，半途而废什么都做不成。从此孟子努力向学，长大后成了大学问家。",
-    fairyTale:"《拇指姑娘》——安徒生童话里，一个只有拇指大的小姑娘，她历经冒险，从癞蛤蟆的家逃出来，在金龟子的嘲笑中离开，在田鼠的地洞里度过冬天，最后找到了花朵中的王子。虽然她个头小小的，但心地非常善良。"
-  },
-  { char:"飞", pinyin:"fēi", radical:"飞", strokes:3,
-    meaning:"在空中飘来飘去，鸟儿会飞，蝴蝶会飞，飞机也会飞。风筝飞在天上像彩色的小鸟，小朋友的想象力也能飞得很高很高。",
-    allusion:"鲁班造木鸢——中国古代的大工匠鲁班，用木头做了一只大鸟，能在天上飞三天三夜不落下来。有人说这是最早的飞行器呢！",
-    fairyTale:"《彼得·潘》——小飞侠彼得·潘带着温蒂和她的弟弟们飞到了梦幻岛。只要心里想着快乐的事，再撒上一点仙子的金粉，就能飞起来啦！"
-  },
-  { char:"舞", pinyin:"wǔ", radical:"夕", strokes:14,
-    meaning:"跟着音乐的节拍扭动身体，做出优美的动作。翩翩起舞的蝴蝶、迎风摇摆的柳树，都像在跳舞。",
-    allusion:"公孙大娘舞剑——唐朝有一位出名的舞者公孙大娘，她穿着戎装挥舞宝剑，动作像闪电一样利落，又像彩霞一样美丽。大诗人杜甫看了她的舞蹈后，写出了千古名句。",
-    fairyTale:"《十二个跳舞的公主》——格林童话里，有个国王发现十二个女儿每天早上鞋子都磨破了。一个聪明的士兵用隐身斗篷发现了秘密：原来公主们每晚都从密道进入地下宫殿，跟十二个王子跳舞到天亮！"
-  },
-  { char:"音", pinyin:"yīn", radical:"音", strokes:9,
-    meaning:"耳朵听到的声音。好听的音乐让人心情舒畅，噪音让人烦躁。大自然是最大的音乐家，风声雨声鸟叫声都是它的作品。",
-    allusion:"高山流水——伯牙弹琴心里想着高山，钟子期说：巍巍乎若泰山。伯牙想到流水，钟子期说：洋洋乎若江河。两人成了知音。",
-    fairyTale:"《魔笛》——莫扎特的歌剧里，王子塔米诺得到了夜后送给他的一支魔笛。只要吹起魔笛，野兽会变得温顺，坏人会自动跳舞，连石头都能被感动。"
-  },
-  { char:"宝", pinyin:"bǎo", radical:"宀", strokes:8,
-    meaning:"珍贵的东西。金银财宝是宝贝，但有比金银更宝贵的东西：友谊、亲情、善良和勇敢。",
-    allusion:"完璧归赵——战国时秦王说要拿十五座城换赵国的和氏璧。赵国的蔺相如带着和氏璧去见秦王，看出秦王根本不想给城，就勇敢地威胁要摔碎玉璧，最后把完整的和氏璧带回了赵国。",
-    fairyTale:"《阿拉丁与神灯》——一千零一夜的故事里，穷少年阿拉丁得到了一盏旧油灯，擦一擦居然冒出来一个巨人精灵！精灵可以实现主人的任何愿望……"
-  },
-  { char:"书", pinyin:"shū", radical:"乛", strokes:4,
-    meaning:"知识的宝库！书里面有文字和图画，能带我们去任何地方、认识任何人。爱读书的小朋友最聪明了！",
-    allusion:"悬梁刺股——汉朝的孙敬读书时怕自己打瞌睡，把头发用绳子绑在房梁上；战国的苏秦用锥子戳自己的大腿来提神。他们这么刻苦就是想学到更多的知识。",
-    fairyTale:"《木偶奇遇记》中——匹诺曹一开始不爱上学，后来在经历了冒险之后终于明白了读书的重要。他发奋学习，最终从木偶变成了真正的小男孩。"
-  },
-  { char:"友", pinyin:"yǒu", radical:"又", strokes:4,
-    meaning:"朋友！一起玩耍、分享快乐、互相帮助的人。真正的朋友不会因为一点小事就不理你，会一直陪在你身边。",
-    allusion:"管鲍之交——春秋时期的管仲和鲍叔牙是最好的朋友。鲍叔牙家里比较有钱，每次都让管仲占便宜，别人说管仲不好，鲍叔牙说：他不是贪心，他只是家里太穷了需要帮助。",
-    fairyTale:"《夏洛的网》——E.B.怀特的童话里，小猪威尔伯和蜘蛛夏洛成了好朋友。当威尔伯面临被做成火腿的命运时，聪明的夏洛在网上织出了字，让人们以为威尔伯是一头了不起的猪，救了它的命。"
-  },
-  { char:"勇", pinyin:"yǒng", radical:"力", strokes:9,
-    meaning:"胆子大，不怕困难，敢于面对危险。但不是什么都不怕，而是怕的时候还能坚持做对的事，那才是真正的勇敢。",
-    allusion:"荆轲刺秦王——秦国要灭燕国，勇士荆轲带着地图和匕首去见秦王，想刺杀秦王。虽然他知道去了可能就回不来了，但他还是勇敢地踏上了征途。",
-    fairyTale:"《勇敢的小裁缝》——格林童话里，一个小裁缝一下打死了七只苍蝇，就在腰带上绣了七个字：一下打死七个。他用聪明才智战胜了巨人、独角兽和野猪，最后娶了公主。"
-  },
-  { char:"善", pinyin:"shàn", radical:"口", strokes:12,
-    meaning:"对别人好、做好事不图回报。善良的人心里住着一个小太阳，走到哪里都暖洋洋的。",
-    allusion:"结草衔环——春秋时期晋国大夫魏颗没有让父亲的爱妾殉葬。后来魏颗打仗时，有一个老人把地上的草打结绊倒了敌人，帮魏颗获胜。老人在梦里说：我就是当年那个女子的父亲。",
-    fairyTale:"《灰姑娘》——灰姑娘被继母和姐姐欺负，但她始终善良温柔。在仙女教母的帮助下她参加了宫廷舞会，王子爱上了善良的灰姑娘，水晶鞋找到了她。"
-  },
-  { char:"美", pinyin:"měi", radical:"羊", strokes:9,
-    meaning:"看了让人开心、感觉舒服的事物。长得漂亮是美，心地善良也是美。世界上不缺少美，缺少的是发现美的眼睛。",
-    allusion:"东施效颦——美女西施心口疼的时候皱着眉头捂着胸，大家觉得她这样也很好看。邻居丑女东施也学着皱眉头捂着胸，结果把大家都吓跑了。美要适合自己，不能乱模仿呀。",
-    fairyTale:"《美女与野兽》——为了救父亲，贝儿来到了野兽的城堡。贝儿发现野兽虽然长相可怕，内心却非常温柔善良。当贝儿对野兽说我爱你时，魔法解除了，野兽变回了英俊的王子。"
-  },
-  { char:"真", pinyin:"zhēn", radical:"目", strokes:10,
-    meaning:"和事实一样，不说假话不做假事。真诚的人大家都喜欢，说真话的孩子最可爱。",
-    allusion:"皇帝的新装——两个骗子说能织出最美丽的布料，做了件看不见的新衣裳给皇帝穿。所有大人都不敢说看不见，只有一个小孩大声说：可是皇帝明明什么都没穿呀！",
-    fairyTale:"《狼来了》——一个放羊的孩子觉得无聊，就大喊狼来了骗大家。大人们跑来发现没有狼就走了。后来狼真的来了，孩子再喊救命，没有人再相信他。说谎话会失去别人的信任哦！"
-  },
-  { char:"学", pinyin:"xué", radical:"子", strokes:8,
-    meaning:"学习知识、学会本领。小宝宝学说话学走路，小朋友学写字学算数。学到老活到老，每天进步一点点！",
-    allusion:"铁杵磨成针——李白小时候不认真读书，偷偷跑出去玩。看到一位老婆婆在河边磨一根铁棒，李白好奇地问：您要磨什么呀？老婆婆说：我要把它磨成绣花针。李白被老婆婆的毅力感动了，回去发奋读书，后来成了中国最伟大的诗人。",
-    fairyTale:"《窗边的小豆豆》——日本作家黑柳彻子的童年故事。小豆豆因为太好奇被原来学校退学了，来到了巴学园。巴学园的老师让她自由地学习，小豆豆在这里找到了学习的快乐。"
-  },
-  { char:"诚", pinyin:"chéng", radical:"讠", strokes:8,
-    meaning:"心里怎么想就怎么说，答应的事一定要做到。诚信是一个人最重要的品质。",
-    allusion:"曾子杀猪——曾子的妻子要出门，孩子闹着要跟去。妻子说：你乖乖在家，回来杀猪给你吃。妻子回来后看到曾子真的在磨刀要杀猪，连忙说：我骗孩子的。曾子说：小孩不能骗，你今天骗了他，以后他再也不信你了。于是真的把猪杀了。",
-    fairyTale:"《匹诺曹》中——匹诺曹对仙女说谎，鼻子越长越长，最后长到连门都出不去了。匹诺曹哭着认错，仙女才让啄木鸟来把他的鼻子啄短。"
-  },
-  { char:"河", pinyin:"hé", radical:"氵", strokes:8,
-    meaning:"一条长长的水流，从山上流下来，穿过平原，最后流入大海。我们的母亲河黄河和长江，养育了无数中国人。",
-    allusion:"大禹治水——大禹的工作就是把堵塞的河道疏通，让河水顺畅地流进大海。他不分日夜地挖土修河，腿上的汗毛都被磨光了，终于治好了天下的洪水。",
-    fairyTale:"《神笔马良》中——马良为穷人画了一条河和一条船，贪官要马良给他画金山。马良先画了大海再画了金山，贪官坐船去金山的时候，马良画起了大风大浪，把贪官永远留在了海里。"
-  }
-];
+const DATA_URL = './dict-data.json';
+const API_URL = '/api/char/';
+const HISTORY_MAX = 20;
 
-/* ========================================
-   State
-   ======================================== */
-const STATE = {
-  results: DICT,
-  history: [],
-};
+let DICT = [];
+let DICT_MAP = {};
+let DATA_READY = false;
 
-/* ========================================
-   DOM refs
-   ======================================== */
-const $ = (s) => document.querySelector(s);
-const $$ = (s) => document.querySelectorAll(s);
-
+const $ = s => document.querySelector(s);
 const searchInput = $('#searchInput');
 const searchClear = $('#searchClear');
 const searchWrapper = $('#searchWrapper');
@@ -1113,308 +817,243 @@ const suggestionsEl = $('#suggestions');
 const resultSection = $('#resultSection');
 const resultInner = $('#resultInner');
 const welcomeSection = $('#welcomeSection');
+const loadingCard = $('#loadingCard');
 const historyChips = $('#historyChips');
 const historyEmpty = $('#historyEmpty');
 const historyClearBtn = $('#historyClear');
 const hotCharsEl = $('#hotChars');
 const toastEl = $('#toast');
-const bgDecor = $('#bgDecor');
+const statusBadge = $('#statusBadge');
 
-/* ========================================
-   Background Decorations
-   ======================================== */
-function createDecorations() {
-  const bubbles = [
-    { size: 60, top: '5%', left: '5%', anim: 'float1', dur: '5s', cls: 'decor-bubble' },
-    { size: 40, top: '15%', right: '8%', anim: 'float2', dur: '6s', cls: 'decor-bubble' },
-    { size: 80, top: '60%', left: '3%', anim: 'float3', dur: '7s', cls: 'decor-bubble' },
-    { size: 50, top: '75%', right: '5%', anim: 'float4', dur: '5.5s', cls: 'decor-bubble' },
-    { size: 35, top: '40%', right: '15%', anim: 'float1', dur: '4.5s', cls: 'decor-star' },
-    { size: 25, top: '20%', left: '15%', anim: 'twinkle', dur: '3s', cls: 'decor-star' },
-    { size: 30, top: '80%', left: '25%', anim: 'twinkle', dur: '3.5s', cls: 'decor-star' },
-    { size: 45, top: '50%', left: '80%', anim: 'float2', dur: '6.5s', cls: 'decor-cloud' },
-    { size: 70, top: '8%', left: '55%', anim: 'drift', dur: '20s', cls: 'decor-cloud' },
-    { size: 55, top: '70%', left: '60%', anim: 'float3', dur: '8s', cls: 'decor-bubble' },
-    { size: 30, top: '30%', left: '90%', anim: 'twinkle', dur: '4s', cls: 'decor-star' },
-    { size: 65, top: '90%', left: '75%', anim: 'float1', dur: '5.8s', cls: 'decor-cloud' },
+// ── Background decorations ──
+(function(){
+  const el=document.getElementById('bgDecor');
+  const cfg=[
+    {s:60,t:'5%',l:'5%',a:'float1',d:'5s',c:'decor-bubble'},
+    {s:40,t:'15%',r:'8%',a:'float2',d:'6s',c:'decor-bubble'},
+    {s:80,t:'60%',l:'3%',a:'float3',d:'7s',c:'decor-bubble'},
+    {s:50,t:'75%',r:'5%',a:'float4',d:'5.5s',c:'decor-bubble'},
+    {s:35,t:'40%',r:'15%',a:'float1',d:'4.5s',c:'decor-star'},
+    {s:25,t:'20%',l:'15%',a:'twinkle',d:'3s',c:'decor-star'},
+    {s:30,t:'80%',l:'25%',a:'twinkle',d:'3.5s',c:'decor-star'},
+    {s:45,t:'50%',l:'80%',a:'float2',d:'6.5s',c:'decor-cloud'},
+    {s:70,t:'8%',l:'55%',a:'drift',d:'20s',c:'decor-cloud'},
+    {s:55,t:'70%',l:'60%',a:'float3',d:'8s',c:'decor-bubble'},
+    {s:30,t:'30%',l:'90%',a:'twinkle',d:'4s',c:'decor-star'},
+    {s:65,t:'90%',l:'75%',a:'float1',d:'5.8s',c:'decor-cloud'},
   ];
-
-  bubbles.forEach((b) => {
-    const el = document.createElement('div');
-    el.className = `decor ${b.cls}`;
-    el.style.cssText = `
-      width:${b.size}px; height:${b.size}px;
-      top:${b.top}; ${b.left ? `left:${b.left}` : ''}; ${b.right ? `right:${b.right}` : ''};
-      animation-name:${b.anim}; animation-duration:${b.dur}; animation-delay:${Math.random() * 3}s;
-    `;
-    bgDecor.appendChild(el);
+  cfg.forEach(b=>{
+    const d=document.createElement('div');
+    d.className='decor '+b.c;
+    d.style.cssText='width:'+b.s+'px;height:'+b.s+'px;top:'+b.t+';'+(b.l?'left:'+b.l:'')+(b.r?'right:'+b.r:'')+';animation-name:'+b.a+';animation-duration:'+b.d+';animation-delay:'+Math.random()*3+'s;';
+    el.appendChild(d);
   });
-}
+})();
 
-/* ========================================
-   Toast
-   ======================================== */
+// ── Toast ──
 let toastTimer;
-function showToast(msg) {
+function showToast(msg){
   clearTimeout(toastTimer);
-  toastEl.textContent = msg;
+  toastEl.textContent=msg;
   toastEl.classList.add('show');
-  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2000);
+  toastTimer=setTimeout(()=>toastEl.classList.remove('show'),2200);
 }
 
-/* ========================================
-   Search Logic
-   ======================================== */
-function searchDict(query) {
-  const q = query.trim().toLowerCase();
-  if (!q) return DICT;
-  return DICT.filter((entry) => {
-    if (entry.char === q) return true;
-    if (entry.pinyin === q || entry.pinyin.startsWith(q)) return true;
-    if (entry.meaning.includes(q)) return true;
-    if (entry.char.includes(q)) return true;
-    if (entry.allusion.includes(q)) return true;
-    if (entry.fairyTale.includes(q)) return true;
-    if (entry.radical === q) return true;
+// ── Data loading ──
+async function loadDictionary(){
+  try{
+    const resp=await fetch(DATA_URL);
+    if(!resp.ok) throw new Error('HTTP '+resp.status);
+    DICT=await resp.json();
+    DICT.forEach(e=>{ DICT_MAP[e.char]=e; });
+    DATA_READY=true;
+    onDataReady();
+  }catch(err){
+    console.error('Load failed:',err);
+    loadingCard.innerHTML='<div style="font-size:2.5rem;margin-bottom:10px;">😢</div><p class="loading-text" style="color:#c07080;">字典加载失败<br><span style="font-size:0.78rem;">请刷新页面重试</span></p><button onclick="location.reload()" style="margin-top:14px;padding:10px 24px;border-radius:24px;border:none;background:rgba(255,255,255,0.4);color:var(--text-primary);font-size:0.85rem;cursor:pointer;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.4);">🔄 重新加载</button>';
+    updateStatus('error','加载失败');
+  }
+}
+
+function updateStatus(state,text){
+  const dot=statusBadge.querySelector('.status-dot');
+  dot.className='status-dot '+state;
+  statusBadge.childNodes[1].textContent=' '+text;
+}
+
+function onDataReady(){
+  updateStatus('ok',DICT.length+'字');
+  loadingCard.style.display='none';
+  welcomeSection.style.display='block';
+  searchInput.disabled=false;
+  searchInput.placeholder='输入汉字、拼音来搜索…（共'+DICT.length+'字丨支持在线查字）';
+  renderHotChars();
+  renderHistory();
+}
+
+// ── Search ──
+function searchDict(query){
+  const q=query.trim().toLowerCase();
+  if(!q) return DICT;
+  return DICT.filter(e=>{
+    if(e.char===q) return true;
+    if(e.pinyin===q||e.pinyin.startsWith(q)) return true;
+    if(e.meaning&&e.meaning.includes(q)) return true;
+    if(e.allusion&&e.allusion.includes(q)) return true;
+    if(e.fairyTale&&e.fairyTale.includes(q)) return true;
+    if(e.radical===q) return true;
     return false;
   });
 }
 
-function renderSuggestions(results) {
-  suggestionsEl.innerHTML = '';
-  if (results.length === 0 || searchInput.value.trim() === '') {
-    suggestionsEl.classList.remove('active');
-    return;
-  }
-  const top = results.slice(0, 8);
-  top.forEach((entry) => {
-    const item = document.createElement('div');
-    item.className = 'suggestion-item';
-    item.innerHTML = `
-      <span class="suggestion-char">${entry.char}</span>
-      <span class="suggestion-pinyin">${entry.pinyin}</span>
-      <span class="suggestion-meaning-preview">${entry.meaning.slice(0, 25)}…</span>
-    `;
-    item.addEventListener('click', () => selectEntry(entry));
+function renderSuggestions(results){
+  suggestionsEl.innerHTML='';
+  if(!results.length||!searchInput.value.trim()){suggestionsEl.classList.remove('active');return;}
+  results.slice(0,10).forEach(e=>{
+    const item=document.createElement('div');
+    item.className='suggestion-item';
+    const m=e.meaning||'';
+    item.innerHTML='<span class="suggestion-char">'+e.char+'</span><span class="suggestion-pinyin">'+e.pinyin+'</span><span class="suggestion-meaning-preview">'+m.slice(0,30)+(m.length>30?'…':'')+'</span>';
+    item.addEventListener('click',()=>selectEntry(e));
     suggestionsEl.appendChild(item);
   });
   suggestionsEl.classList.add('active');
 }
 
-// ── Online API lookup ──────────────────
-async function tryApiLookup(char) {
+// ── Online API fallback ──
+async function tryApiLookup(char){
   showToast('正在在线查询… 🌐');
-  searchInput.disabled = true;
-  try {
-    const resp = await fetch(`/api/char/${encodeURIComponent(char)}`);
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const data = await resp.json();
-    if (data.error) throw new Error(data.error);
-    // Merge with local data if available (for allusions/fairy tales)
-    const local = DICT_MAP[char];
-    if (local) {
-      data.allusion = local.allusion;
-      data.fairyTale = local.fairyTale;
-    } else {
-      data.allusion = '暂无典故（在线查询的字暂无典故数据，可尝试在本地数据中搜索）';
-      data.fairyTale = '暂无童话故事（在线查询的字暂无故事数据）';
-    }
-    data._fromApi = true;
+  searchInput.disabled=true;
+  try{
+    const resp=await fetch(API_URL+encodeURIComponent(char));
+    if(!resp.ok) throw new Error('HTTP '+resp.status);
+    const data=await resp.json();
+    if(data.error) throw new Error(data.error);
+    const local=DICT_MAP[char];
+    if(local){ data.allusion=local.allusion; data.fairyTale=local.fairyTale; }
+    else { data.allusion='暂无典故'; data.fairyTale='暂无童话故事'; }
+    data._fromApi=true;
     selectEntry(data);
     suggestionsEl.classList.remove('active');
     searchInput.blur();
     showToast('已从网络查到 ✨');
-  } catch (err) {
-    console.error('API lookup failed:', err);
-    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+  }catch(err){
+    console.error('API failed:',err);
+    if(location.hostname==='localhost'||location.hostname==='127.0.0.1'){
       showToast('在线查询失败，请确认 python3 server.py 已启动');
-    } else {
-      showToast('在线查询需运行本地服务器：python3 server.py 📖');
+    }else{
+      showToast('在线查询需运行本地服务器：python3 server.py');
     }
-  } finally {
-    searchInput.disabled = false;
-  }
+  }finally{ searchInput.disabled=false; }
 }
 
-function selectEntry(entry) {
-  searchInput.value = entry.char;
+function selectEntry(entry){
+  searchInput.value=entry.char;
   suggestionsEl.classList.remove('active');
   renderResult(entry);
   addToHistory(entry);
-  welcomeSection.style.display = 'none';
+  welcomeSection.style.display='none';
 }
 
-function renderResult(entry) {
-  const m = entry.meaning || '暂无释义';
-  const a = entry.allusion || '暂无典故';
-  const f = entry.fairyTale || '暂无童话故事';
-  const apiBadge = entry._fromApi ? '<div class="api-notice" style="margin-top:12px;padding:8px 14px;background:rgba(160,200,240,0.18);border-radius:14px;border:1px solid rgba(160,200,240,0.25);font-size:0.75rem;color:var(--text-light);text-align:center;">🌐 此字由 zdic.net 在线查询</div>' : '';
-  resultInner.innerHTML = `
-    <div class="char-display">
-      <span class="char-big">${entry.char}</span>
-      <div class="char-pinyin-row"><span class="char-pinyin">🔊 ${entry.pinyin || '—'}</span></div>
-      <div class="char-meta" style="margin-top:8px;">
-        <span class="char-meta-tag">部首：${entry.radical || '—'}</span>
-        <span class="char-meta-tag">笔画：${entry.strokes || '—'}</span>
-      </div>
-    </div>
-    <div class="info-block"><div class="info-block-label"><span class="emoji">💡</span> 释义</div><div class="info-block-text">${m}</div></div>
-    <div class="info-block"><div class="info-block-label"><span class="emoji">📜</span> 历史典故</div><div class="info-block-text">${a}</div></div>
-    <div class="info-block"><div class="info-block-label"><span class="emoji">🧚</span> 童话故事</div><div class="info-block-text">${f}</div></div>
-    ${apiBadge}
-  `;
+function renderResult(entry){
+  const m=entry.meaning||'暂无释义';
+  const a=entry.allusion||'暂无典故';
+  const f=entry.fairyTale||'暂无童话故事';
+  const apiBadge=entry._fromApi?'<div style="margin-top:12px;padding:8px 14px;background:rgba(160,200,240,0.18);border-radius:14px;border:1px solid rgba(160,200,240,0.25);font-size:0.75rem;color:var(--text-light);text-align:center;">🌐 此字由在线接口查询</div>':'';
+  resultInner.innerHTML='<div class="char-display"><span class="char-big">'+entry.char+'</span><div class="char-pinyin-row"><span class="char-pinyin">🔊 '+(entry.pinyin||'—')+'</span></div><div class="char-meta" style="margin-top:8px;"><span class="char-meta-tag">部首：'+(entry.radical||'—')+'</span><span class="char-meta-tag">笔画：'+(entry.strokes||'—')+'</span></div></div><div class="info-block"><div class="info-block-label"><span class="emoji">💡</span> 释义</div><div class="info-block-text">'+m+'</div></div><div class="info-block"><div class="info-block-label"><span class="emoji">📜</span> 历史典故</div><div class="info-block-text">'+a+'</div></div><div class="info-block"><div class="info-block-label"><span class="emoji">🧚</span> 童话故事</div><div class="info-block-text">'+f+'</div></div>'+apiBadge;
   resultSection.classList.add('active');
-  resultSection.style.animation = 'none';
+  resultSection.style.animation='none';
   resultSection.offsetHeight;
-  resultSection.style.animation = '';
+  resultSection.style.animation='';
 }
 
-/* ========================================
-   History Management
-   ======================================== */
-function loadHistory() {
-  try {
-    STATE.history = JSON.parse(localStorage.getItem('xinhua_history') || '[]');
-  } catch { STATE.history = []; }
+// ── History ──
+function loadHistory(){
+  try{return JSON.parse(localStorage.getItem('xinhua_history_v2')||'[]');}catch{return[];}
 }
-
-function saveHistory() {
-  localStorage.setItem('xinhua_history', JSON.stringify(STATE.history));
-}
-
-function addToHistory(entry) {
-  STATE.history = STATE.history.filter((h) => h.char !== entry.char);
-  STATE.history.unshift({ char: entry.char, pinyin: entry.pinyin });
-  if (STATE.history.length > 20) STATE.history.pop();
-  saveHistory();
+function saveHistory(h){localStorage.setItem('xinhua_history_v2',JSON.stringify(h));}
+function addToHistory(entry){
+  let h=loadHistory();
+  h=h.filter(x=>x.char!==entry.char);
+  h.unshift({char:entry.char,pinyin:entry.pinyin});
+  if(h.length>HISTORY_MAX) h.pop();
+  saveHistory(h);
   renderHistory();
 }
-
-function clearHistory() {
-  STATE.history = [];
-  saveHistory();
-  renderHistory();
-  showToast('历史记录已清空 🧹');
-}
-
-function renderHistory() {
-  historyChips.innerHTML = '';
-  if (STATE.history.length === 0) {
-    historyEmpty.style.display = 'block';
-    historyChips.style.display = 'none';
-    historyClearBtn.style.display = 'none';
-  } else {
-    historyEmpty.style.display = 'none';
-    historyChips.style.display = 'flex';
-    historyClearBtn.style.display = 'block';
-    STATE.history.forEach((h, i) => {
-      const chip = document.createElement('div');
-      chip.className = 'history-chip';
-      chip.style.animationDelay = `${i * 0.04}s`;
-      chip.innerHTML = `<span class="history-char">${h.char}</span><span class="history-pinyin">${h.pinyin}</span>`;
-      chip.addEventListener('click', () => {
-        const entry = DICT.find((e) => e.char === h.char);
-        if (entry) {
-          selectEntry(entry);
-          window.scrollTo({ top: resultSection.offsetTop - 20, behavior: 'smooth' });
-        }
+function clearHistory(){saveHistory([]);renderHistory();showToast('历史记录已清空 🧹');}
+function renderHistory(){
+  const h=loadHistory();
+  historyChips.innerHTML='';
+  if(!h.length){
+    historyEmpty.style.display='block';historyChips.style.display='none';historyClearBtn.style.display='none';
+  }else{
+    historyEmpty.style.display='none';historyChips.style.display='flex';historyClearBtn.style.display='block';
+    h.forEach((x,i)=>{
+      const chip=document.createElement('div');
+      chip.className='history-chip';
+      chip.style.animationDelay=(i*0.04)+'s';
+      chip.innerHTML='<span class="history-char">'+x.char+'</span><span class="history-pinyin">'+x.pinyin+'</span>';
+      chip.addEventListener('click',()=>{
+        const e=DICT_MAP[x.char];
+        if(e){selectEntry(e);resultSection.scrollIntoView({behavior:'smooth',block:'start'});}
       });
       historyChips.appendChild(chip);
     });
   }
 }
 
-/* ========================================
-   Hot Characters (random suggestions)
-   ======================================== */
-function renderHotChars() {
-  const hot = ['水','火','龙','梦','星','花','飞','爱','月','宝'];
-  hotCharsEl.innerHTML = '';
-  hot.forEach((ch) => {
-    const chip = document.createElement('div');
-    chip.className = 'hot-char-chip';
-    chip.textContent = ch;
-    chip.addEventListener('click', () => {
-      const entry = DICT.find((e) => e.char === ch);
-      if (entry) selectEntry(entry);
+// ── Hot chars ──
+function renderHotChars(){
+  const hot=['水','火','龙','梦','星','花','飞','爱','月','宝','虎','竹','春','海','雪'];
+  hotCharsEl.innerHTML='';
+  hot.forEach(ch=>{
+    const chip=document.createElement('div');
+    chip.className='hot-char-chip';
+    chip.textContent=ch;
+    chip.addEventListener('click',()=>{
+      const e=DICT_MAP[ch];
+      if(e) selectEntry(e);
     });
     hotCharsEl.appendChild(chip);
   });
 }
 
-/* ========================================
-   Event Bindings
-   ======================================== */
-searchInput.addEventListener('input', () => {
-  const val = searchInput.value;
-  if (val.trim()) {
-    searchClear.classList.add('visible');
-    const results = searchDict(val);
-    STATE.results = results;
-    renderSuggestions(results);
-  } else {
-    searchClear.classList.remove('visible');
-    suggestionsEl.classList.remove('active');
+// ── Events ──
+searchInput.addEventListener('input',()=>{
+  if(!DATA_READY) return;
+  const v=searchInput.value;
+  if(v.trim()){searchClear.classList.add('visible');renderSuggestions(searchDict(v));}
+  else{searchClear.classList.remove('visible');suggestionsEl.classList.remove('active');}
+});
+searchInput.addEventListener('focus',()=>{
+  if(!DATA_READY) return;
+  if(searchInput.value.trim()) renderSuggestions(searchDict(searchInput.value));
+});
+searchInput.addEventListener('keydown',e=>{
+  if(!DATA_READY) return;
+  if(e.key==='Enter'){
+    const v=searchInput.value.trim();
+    if(!v) return;
+    const results=searchDict(v);
+    if(results.length>0){selectEntry(results[0]);suggestionsEl.classList.remove('active');searchInput.blur();}
+    else tryApiLookup(v);
   }
 });
-
-searchInput.addEventListener('focus', () => {
-  if (searchInput.value.trim()) {
-    const results = searchDict(searchInput.value);
-    renderSuggestions(results);
-  }
+searchClear.addEventListener('click',()=>{
+  searchInput.value='';searchClear.classList.remove('visible');
+  suggestionsEl.classList.remove('active');resultSection.classList.remove('active');
+  welcomeSection.style.display='block';searchInput.focus();
 });
-
-searchInput.addEventListener('keydown', (e) => {
-  if (e.key === 'Enter') {
-    const val = searchInput.value.trim();
-    if (!val) return;
-    const results = searchDict(val);
-    if (results.length > 0) {
-      selectEntry(results[0]);
-      suggestionsEl.classList.remove('active');
-      searchInput.blur();
-    } else {
-      // Not found locally → try online API
-      tryApiLookup(val);
-    }
-  }
+historyClearBtn.addEventListener('click',clearHistory);
+document.addEventListener('click',e=>{
+  if(!searchWrapper.contains(e.target)&&!suggestionsEl.contains(e.target)) suggestionsEl.classList.remove('active');
 });
+document.body.addEventListener('touchmove',e=>{if(e.target.closest('.suggestions')) return;},{passive:true});
 
-searchClear.addEventListener('click', () => {
-  searchInput.value = '';
-  searchClear.classList.remove('visible');
-  suggestionsEl.classList.remove('active');
-  resultSection.classList.remove('active');
-  welcomeSection.style.display = 'block';
-  searchInput.focus();
-});
-
-historyClearBtn.addEventListener('click', clearHistory);
-
-// Close suggestions on outside click
-document.addEventListener('click', (e) => {
-  if (!searchWrapper.contains(e.target) && !suggestionsEl.contains(e.target)) {
-    suggestionsEl.classList.remove('active');
-  }
-});
-
-// Prevent body scroll bounce on iOS
-document.body.addEventListener('touchmove', (e) => {
-  if (e.target.closest('.suggestions')) return;
-}, { passive: true });
-
-/* ========================================
-   Init
-   ======================================== */
-function init() {
-  createDecorations();
-  loadHistory();
-  renderHistory();
-  renderHotChars();
-}
-
-init();
+// ── Init ──
+renderHistory();
+loadDictionary();
 </script>
+
 </body>
 </html>
